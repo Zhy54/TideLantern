@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>潮灯港 | TIDELANTERN HARBOR</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header>
+<div class="brand"><div class="mark" aria-hidden="true">◈</div><div><h1>潮灯港</h1><p>港口经营 · 卡牌构筑 · 三季巡航</p></div></div>
+<div class="offline">● 本地离线 · Canvas 2D</div>
+</header>
+<form id="setup" class="setup" aria-label="开局选项">
+<label>种子 <input id="seed" value="潮灯港-试玩-service" maxlength="80"></label>
+<label>玩法 <select id="mode"><option value="single">单季挑战</option><option value="campaign">三季连闯</option></select></label>
+<label>季节 <select id="season"><option value="0">晴夏 · 12天</option><option value="1">雾秋 · 20天</option><option value="2">寒冬 · 24天</option></select></label>
+<label>难度 <select id="difficulty"><option value="easy">简单</option><option selected value="medium">中等</option><option value="hard">困难</option></select></label>
+<label>路线 <select id="route"><option value="service">服务线</option><option value="trade">贸易线</option></select></label>
+<label>目标 1 <select id="target1"></select></label>
+<label>目标 2 <select id="target2"></select></label>
+<button type="submit" class="primary">新开港局</button>
+<button type="button" id="restart">同种子重开</button>
+</form>
+<section class="canvasShell">
+<canvas id="game" width="1440" height="1000" tabindex="0" aria-describedby="hint live" aria-label="潮灯港游戏画布：港景、指标、十二场位、手牌、费用及三日预览"></canvas>
+</section>
+<div class="foot">
+<p id="hint">点手牌选方向，再点空位；或拖动已选方向的手牌到空位。键盘 1–3 选手牌，方向键选朝向，A 自动放置，Z 撤上一步，Esc 取消，Enter 确认。点已有项目，可提前终止或用一张未安排手牌续期。</p>
+<p id="live" role="status" aria-live="polite" aria-atomic="true">初始化中…</p>
+<details><summary>可复核操作记录（JSON）</summary><p>仅本局、本页面数据；不含用户信息。用于复现与验收。</p><button id="export" type="button">导出当前记录</button> <button id="copy" type="button">显示记录</button><pre id="output" hidden></pre></details>
+</div>
+</main>
+<script src="cards.js"></script><script src="rules.js"></script><script src="ui.js"></script>
+</body></html>
