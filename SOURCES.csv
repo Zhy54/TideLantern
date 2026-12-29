@@ -1,0 +1,10 @@
+path,source,description,sha256,rights
+.gitignore,项目快照整理 2026-12-30,排除生成目录,fe56da5f27d174b011ca65d2c1c9be83ca19ce1428e1594f8ed3ca037e8814ed,RIGHTS.md
+README.md,项目快照整理 2026-12-30,版本沿革与操作说明,b69aa1f9fdf944b4178479a8e2b2cfa208ef569be81ef2959ef7bdee20377303,RIGHTS.md
+RIGHTS.md,项目快照整理 2026-12-30,来源与使用边界,66aa0e6a83790ac8e92b49ce6d265243b6cbbb30fbf10a89b9900fda5d87f087,RIGHTS.md
+build.cjs,项目快照整理 2026-12-30,离线构建工具,22158e08ff6a8a6b3321382ea0c174967aa29f58837b063a8258285a11a89817,RIGHTS.md
+src/cards.js,潮灯港 1.0 原版运行源码,卡表与季节参数,fc6b7572dfbca055cf61c58803100056edcfbfb5ce03232ac76b37f1143c3503,RIGHTS.md
+src/index.html,潮灯港 1.0 原版运行源码,离线游戏入口,078192a3a31df4b93d1e8d04422ab35154abd2c24bd759ca095a36563edfb64e,RIGHTS.md
+src/rules.js,潮灯港 1.0 原版运行源码,经营规则与结算,721a9f880864fae3b62b5633bb8c264075f54005f392c53cecd1f968ec66d169,RIGHTS.md
+src/style.css,潮灯港 1.0 原版运行源码,页面样式,0df57f41b48034963e1d3d1344be5e148b41aa2f74e5afd9fdb25997fb95e698,RIGHTS.md
+src/ui.js,潮灯港 1.0 原版运行源码,操作与画布绘制,c15e24bb3650d1a0d51eaf88860a10dcccecea377f442f44955c1a7110b70834,RIGHTS.md
