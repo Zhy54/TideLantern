@@ -1,0 +1,11 @@
+本游戏使用 MiSans 字体。
+This game uses MiSans fonts.
+このゲームでは MiSans フォントを使用しています。
+
+MiSansLatinVF.ttf
+Copyright © 2020-2024 Beijing Xiaomi Mobile Software Co.,Ltd. All Rights Reserved.
+MiSansVF.ttf
+Copyright © 2020-2025 Beijing Xiaomi Mobile Software Co.,Ltd. All Rights Reserved.
+
+MiSans字体知识产权许可协议.pdf
+https://hyperos.mi.com/font/download

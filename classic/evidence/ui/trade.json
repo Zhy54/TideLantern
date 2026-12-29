@@ -1,0 +1,2809 @@
+{
+  "kind": "replay",
+  "formatVersion": 2,
+  "machineVersion": "1.4-beta.5",
+  "edition": "quote",
+  "buildId": "1.4-beta.5-quote",
+  "rulesetVersion": "standard-1.4-beta.5",
+  "language": "zh",
+  "config": {
+    "seed": "5416",
+    "ruleset": "standard",
+    "difficulty": "medium",
+    "season": 0,
+    "campaign": false,
+    "route": "trade",
+    "targets": [
+      "money",
+      "stock"
+    ],
+    "deck": [
+      "buoy",
+      "market",
+      "tax",
+      "grain",
+      "breakwater",
+      "school",
+      "rescue",
+      "ledger",
+      "fire",
+      "exchange",
+      "tower",
+      "coldstore"
+    ]
+  },
+  "operations": [
+    {
+      "type": "day",
+      "actions": [
+        {
+          "type": "place",
+          "card": "market",
+          "slot": 2,
+          "dir": 1
+        },
+        {
+          "type": "renew",
+          "card": "fire",
+          "slot": 0
+        },
+        {
+          "type": "place",
+          "card": "tower",
+          "slot": 3,
+          "dir": 2
+        }
+      ],
+      "resolution": {
+        "season": 0,
+        "day": 1,
+        "ruleset": "standard",
+        "difficulty": "medium",
+        "mode": "normal",
+        "phase": "plan",
+        "control": "all",
+        "summary": "全部手动",
+        "hand": [
+          {
+            "id": "market",
+            "name": "渔市摊位",
+            "drawSource": "dealt",
+            "drawnBy": "开日发牌",
+            "source": "manual",
+            "by": "手动",
+            "type": "place",
+            "action": "落牌",
+            "slot": 2,
+            "slotNumber": 3,
+            "placed": {
+              "id": "market",
+              "name": "渔市摊位",
+              "serial": 3,
+              "dir": 1,
+              "direction": "右",
+              "placedDay": 1,
+              "option": "统一轮换"
+            },
+            "fees": {
+              "money": 1
+            },
+            "gains": {}
+          },
+          {
+            "id": "fire",
+            "name": "防火演练",
+            "drawSource": "dealt",
+            "drawnBy": "开日发牌",
+            "source": "manual",
+            "by": "手动",
+            "type": "renew",
+            "action": "消耗手牌续期",
+            "slot": 0,
+            "slotNumber": 1,
+            "renewalDay": 1,
+            "renewed": {
+              "id": "buoy",
+              "name": "浮标漂移",
+              "serial": 1,
+              "dir": 2,
+              "direction": "下",
+              "placedDay": null,
+              "option": "岸上警示"
+            }
+          },
+          {
+            "id": "tower",
+            "name": "修塔队借船",
+            "drawSource": "dealt",
+            "drawnBy": "开日发牌",
+            "source": "manual",
+            "by": "手动",
+            "type": "place",
+            "action": "落牌",
+            "slot": 3,
+            "slotNumber": 4,
+            "placed": {
+              "id": "tower",
+              "name": "修塔队借船",
+              "serial": 4,
+              "dir": 2,
+              "direction": "下",
+              "placedDay": 1,
+              "option": "保留客渡"
+            },
+            "fees": {},
+            "gains": {
+              "sail": 1
+            }
+          }
+        ],
+        "autoDraws": [],
+        "stops": [],
+        "effective": [
+          {
+            "id": "buoy",
+            "name": "浮标漂移",
+            "serial": 1,
+            "dir": 2,
+            "direction": "下",
+            "placedDay": null,
+            "option": "岸上警示",
+            "day": 1,
+            "slot": 0,
+            "slotNumber": 1
+          },
+          {
+            "id": "tower",
+            "name": "修塔队借船",
+            "serial": 4,
+            "dir": 2,
+            "direction": "下",
+            "placedDay": 1,
+            "option": "保留客渡",
+            "day": 1,
+            "slot": 3,
+            "slotNumber": 4
+          }
+        ],
+        "fees": {
+          "money": 1,
+          "stock": 0,
+          "works": 0,
+          "trust": 0,
+          "order": 0,
+          "sail": 0
+        },
+        "gains": {
+          "money": 0,
+          "stock": 0,
+          "works": 0,
+          "trust": 0,
+          "order": 0,
+          "sail": 1
+        },
+        "daily": {
+          "money": -1,
+          "stock": -1,
+          "works": -1,
+          "trust": 1,
+          "order": 2,
+          "sail": 4
+        },
+        "net": {
+          "money": -2,
+          "stock": -1,
+          "works": -1,
+          "trust": 1,
+          "order": 2,
+          "sail": 5
+        },
+        "values": {
+          "money": 17,
+          "stock": 18,
+          "works": 12,
+          "trust": 14,
+          "order": 15,
+          "sail": 18
+        },
+        "result": null
+      }
+    },
+    {
+      "type": "day",
+      "actions": [
+        {
+          "type": "place",
+          "card": "grain",
+          "slot": 4,
+          "dir": 0
+        },
+        {
+          "type": "place",
+          "card": "coldstore",
+          "slot": 5,
+          "dir": 0
+        },
+        {
+          "type": "place",
+          "card": "tax",
+          "slot": 6,
+          "dir": 0
+        }
+      ],
+      "resolution": {
+        "season": 0,
+        "day": 2,
+        "ruleset": "standard",
+        "difficulty": "medium",
+        "mode": "normal",
+        "phase": "plan",
+        "control": "all",
+        "summary": "全部手动",
+        "hand": [
+          {
+            "id": "grain",
+            "name": "粮船换货",
+            "drawSource": "dealt",
+            "drawnBy": "开日发牌",
+            "source": "manual",
+            "by": "手动",
+            "type": "place",
+            "action": "落牌",
+            "slot": 4,
+            "slotNumber": 5,
+            "placed": {
+              "id": "grain",
+              "name": "粮船换货",
+              "serial": 5,
+              "dir": 0,
+              "direction": "上",
+              "placedDay": 2,
+              "option": "换到粮储"
+            },
+            "fees": {
+              "money": 3
+            },
+            "gains": {}
+          },
+          {
+            "id": "coldstore",
+            "name": "冰库检修",
+            "drawSource": "dealt",
+            "drawnBy": "开日发牌",
+            "source": "manual",
+            "by": "手动",
+            "type": "place",
+            "action": "落牌",
+            "slot": 5,
+            "slotNumber": 6,
+            "placed": {
+              "id": "coldstore",
+              "name": "冰库检修",
+              "serial": 6,
+              "dir": 0,
+              "direction": "上",
+              "placedDay": 2,
+              "option": "修复冰库"
+            },
+            "fees": {
+              "money": 2,
+              "stock": 1
+            },
+            "gains": {}
+          },
+          {
+            "id": "tax",
+            "name": "航税商议",
+            "drawSource": "dealt",
+            "drawnBy": "开日发牌",
+            "source": "manual",
+            "by": "手动",
+            "type": "place",
+            "action": "落牌",
+            "slot": 6,
+            "slotNumber": 7,
+            "placed": {
+              "id": "tax",
+              "name": "航税商议",
+              "serial": 7,
+              "dir": 0,
+              "direction": "上",
+              "placedDay": 2,
+              "option": "公开定额"
+            },
+            "fees": {
+              "money": 1
+            },
+            "gains": {}
+          }
+        ],
+        "autoDraws": [],
+        "stops": [],
+        "effective": [
+          {
+            "id": "buoy",
+            "name": "浮标漂移",
+            "serial": 1,
+            "dir": 2,
+            "direction": "下",
+            "placedDay": null,
+            "option": "岸上警示",
+            "day": 2,
+            "slot": 0,
+            "slotNumber": 1
+          },
+          {
+            "id": "tower",
+            "name": "修塔队借船",
+            "serial": 2,
+            "dir": 1,
+            "direction": "右",
+            "placedDay": null,
+            "option": "改成吊台",
+            "day": 2,
+            "slot": 1,
+            "slotNumber": 2
+          },
+          {
+            "id": "market",
+            "name": "渔市摊位",
+            "serial": 3,
+            "dir": 1,
+            "direction": "右",
+            "placedDay": 1,
+            "option": "统一轮换",
+            "day": 2,
+            "slot": 2,
+            "slotNumber": 3
+          },
+          {
+            "id": "tower",
+            "name": "修塔队借船",
+            "serial": 4,
+            "dir": 2,
+            "direction": "下",
+            "placedDay": 1,
+            "option": "保留客渡",
+            "day": 2,
+            "slot": 3,
+            "slotNumber": 4
+          },
+          {
+            "id": "tax",
+            "name": "航税商议",
+            "serial": 7,
+            "dir": 0,
+            "direction": "上",
+            "placedDay": 2,
+            "option": "公开定额",
+            "day": 2,
+            "slot": 6,
+            "slotNumber": 7
+          }
+        ],
+        "fees": {
+          "money": 6,
+          "stock": 1,
+          "works": 0,
+          "trust": 0,
+          "order": 0,
+          "sail": 0
+        },
+        "gains": {
+          "money": 0,
+          "stock": 0,
+          "works": 0,
+          "trust": 0,
+          "order": 0,
+          "sail": 0
+        },
+        "daily": {
+          "money": 3,
+          "stock": -1,
+          "works": 2,
+          "trust": 6,
+          "order": 4,
+          "sail": 5
+        },
+        "net": {
+          "money": -3,
+          "stock": -2,
+          "works": 2,
+          "trust": 6,
+          "order": 4,
+          "sail": 5
+        },
+        "values": {
+          "money": 14,
+          "stock": 16,
+          "works": 14,
+          "trust": 20,
+          "order": 19,
+          "sail": 23
+        },
+        "result": null
+      }
+    },
+    {
+      "type": "day",
+      "actions": [
+        {
+          "type": "place",
+          "card": "ledger",
+          "slot": 0,
+          "dir": 0
+        },
+        {
+          "type": "place",
+          "card": "buoy",
+          "slot": 3,
+          "dir": 2
+        },
+        {
+          "type": "place",
+          "card": "rescue",
+          "slot": 7,
+          "dir": 2
+        }
+      ],
+      "resolution": {
+        "season": 0,
+        "day": 3,
+        "ruleset": "standard",
+        "difficulty": "medium",
+        "mode": "normal",
+        "phase": "plan",
+        "control": "all",
+        "summary": "全部手动",
+        "hand": [
+          {
+            "id": "ledger",
+            "name": "修订账册",
+            "drawSource": "dealt",
+            "drawnBy": "开日发牌",
+            "source": "manual",
+            "by": "手动",
+            "type": "place",
+            "action": "落牌",
+            "slot": 0,
+            "slotNumber": 1,
+            "placed": {
+              "id": "ledger",
+              "name": "修订账册",
+              "serial": 8,
+              "dir": 0,
+              "direction": "上",
+              "placedDay": 3,
+              "option": "逐单复核"
+            },
+            "fees": {
+              "money": 1
+            },
+            "gains": {}
+          },
+          {
+            "id": "buoy",
+            "name": "浮标漂移",
+            "drawSource": "dealt",
+            "drawnBy": "开日发牌",
+            "source": "manual",
+            "by": "手动",
+            "type": "place",
+            "action": "落牌",
+            "slot": 3,
+            "slotNumber": 4,
+            "placed": {
+              "id": "buoy",
+              "name": "浮标漂移",
+              "serial": 9,
+              "dir": 2,
+              "direction": "下",
+              "placedDay": 3,
+              "option": "岸上警示"
+            },
+            "fees": {},
+            "gains": {
+              "sail": 2,
+              "order": 1
+            }
+          },
+          {
+            "id": "rescue",
+            "name": "风浪救助",
+            "drawSource": "dealt",
+            "drawnBy": "开日发牌",
+            "source": "manual",
+            "by": "手动",
+            "type": "place",
+            "action": "落牌",
+            "slot": 7,
+            "slotNumber": 8,
+            "placed": {
+              "id": "rescue",
+              "name": "风浪救助",
+              "serial": 10,
+              "dir": 2,
+              "direction": "下",
+              "placedDay": 3,
+              "option": "仅供航讯"
+            },
+            "fees": {},
+            "gains": {
+              "sail": 3
+            }
+          }
+        ],
+        "autoDraws": [],
+        "stops": [],
+        "effective": [
+          {
+            "id": "ledger",
+            "name": "修订账册",
+            "serial": 8,
+            "dir": 0,
+            "direction": "上",
+            "placedDay": 3,
+            "option": "逐单复核",
+            "day": 3,
+            "slot": 0,
+            "slotNumber": 1
+          },
+          {
+            "id": "tower",
+            "name": "修塔队借船",
+            "serial": 2,
+            "dir": 1,
+            "direction": "右",
+            "placedDay": null,
+            "option": "改成吊台",
+            "day": 3,
+            "slot": 1,
+            "slotNumber": 2
+          },
+          {
+            "id": "market",
+            "name": "渔市摊位",
+            "serial": 3,
+            "dir": 1,
+            "direction": "右",
+            "placedDay": 1,
+            "option": "统一轮换",
+            "day": 3,
+            "slot": 2,
+            "slotNumber": 3
+          },
+          {
+            "id": "buoy",
+            "name": "浮标漂移",
+            "serial": 9,
+            "dir": 2,
+            "direction": "下",
+            "placedDay": 3,
+            "option": "岸上警示",
+            "day": 3,
+            "slot": 3,
+            "slotNumber": 4
+          },
+          {
+            "id": "grain",
+            "name": "粮船换货",
+            "serial": 5,
+            "dir": 0,
+            "direction": "上",
+            "placedDay": 2,
+            "option": "换到粮储",
+            "day": 3,
+            "slot": 4,
+            "slotNumber": 5
+          },
+          {
+            "id": "coldstore",
+            "name": "冰库检修",
+            "serial": 6,
+            "dir": 0,
+            "direction": "上",
+            "placedDay": 2,
+            "option": "修复冰库",
+            "day": 3,
+            "slot": 5,
+            "slotNumber": 6
+          },
+          {
+            "id": "tax",
+            "name": "航税商议",
+            "serial": 7,
+            "dir": 0,
+            "direction": "上",
+            "placedDay": 2,
+            "option": "公开定额",
+            "day": 3,
+            "slot": 6,
+            "slotNumber": 7
+          },
+          {
+            "id": "rescue",
+            "name": "风浪救助",
+            "serial": 10,
+            "dir": 2,
+            "direction": "下",
+            "placedDay": 3,
+            "option": "仅供航讯",
+            "day": 3,
+            "slot": 7,
+            "slotNumber": 8
+          }
+        ],
+        "fees": {
+          "money": 1,
+          "stock": 0,
+          "works": 0,
+          "trust": 0,
+          "order": 0,
+          "sail": 0
+        },
+        "gains": {
+          "money": 0,
+          "stock": 0,
+          "works": 0,
+          "trust": 0,
+          "order": 1,
+          "sail": 5
+        },
+        "daily": {
+          "money": 8,
+          "stock": 7,
+          "works": 4,
+          "trust": 5,
+          "order": 11,
+          "sail": 3
+        },
+        "net": {
+          "money": 7,
+          "stock": 7,
+          "works": 4,
+          "trust": 5,
+          "order": 12,
+          "sail": 8
+        },
+        "values": {
+          "money": 21,
+          "stock": 23,
+          "works": 18,
+          "trust": 25,
+          "order": 31,
+          "sail": 31
+        },
+        "result": null
+      }
+    },
+    {
+      "type": "day",
+      "actions": [
+        {
+          "type": "renew",
+          "card": "school",
+          "slot": 6
+        },
+        {
+          "type": "renew",
+          "card": "breakwater",
+          "slot": 2
+        },
+        {
+          "type": "place",
+          "card": "exchange",
+          "slot": 8,
+          "dir": 0
+        }
+      ],
+      "resolution": {
+        "season": 0,
+        "day": 4,
+        "ruleset": "standard",
+        "difficulty": "medium",
+        "mode": "normal",
+        "phase": "supply",
+        "control": "all",
+        "summary": "全部手动",
+        "hand": [
+          {
+            "id": "school",
+            "name": "潮汐课堂",
+            "drawSource": "dealt",
+            "drawnBy": "开日发牌",
+            "source": "manual",
+            "by": "手动",
+            "type": "renew",
+            "action": "消耗手牌续期",
+            "slot": 6,
+            "slotNumber": 7,
+            "renewalDay": 4,
+            "renewed": {
+              "id": "tax",
+              "name": "航税商议",
+              "serial": 7,
+              "dir": 0,
+              "direction": "上",
+              "placedDay": 2,
+              "option": "公开定额"
+            }
+          },
+          {
+            "id": "breakwater",
+            "name": "防波堤裂隙",
+            "drawSource": "dealt",
+            "drawnBy": "开日发牌",
+            "source": "manual",
+            "by": "手动",
+            "type": "renew",
+            "action": "消耗手牌续期",
+            "slot": 2,
+            "slotNumber": 3,
+            "renewalDay": 4,
+            "renewed": {
+              "id": "market",
+              "name": "渔市摊位",
+              "serial": 3,
+              "dir": 1,
+              "direction": "右",
+              "placedDay": 1,
+              "option": "统一轮换"
+            }
+          },
+          {
+            "id": "exchange",
+            "name": "港外交换",
+            "drawSource": "dealt",
+            "drawnBy": "开日发牌",
+            "source": "manual",
+            "by": "手动",
+            "type": "place",
+            "action": "落牌",
+            "slot": 8,
+            "slotNumber": 9,
+            "placed": {
+              "id": "exchange",
+              "name": "港外交换",
+              "serial": 11,
+              "dir": 0,
+              "direction": "上",
+              "placedDay": 4,
+              "option": "大批交换"
+            },
+            "fees": {
+              "stock": 3
+            },
+            "gains": {}
+          }
+        ],
+        "autoDraws": [],
+        "stops": [],
+        "effective": [
+          {
+            "id": "ledger",
+            "name": "修订账册",
+            "serial": 8,
+            "dir": 0,
+            "direction": "上",
+            "placedDay": 3,
+            "option": "逐单复核",
+            "day": 4,
+            "slot": 0,
+            "slotNumber": 1
+          },
+          {
+            "id": "tower",
+            "name": "修塔队借船",
+            "serial": 2,
+            "dir": 1,
+            "direction": "右",
+            "placedDay": null,
+            "option": "改成吊台",
+            "day": 4,
+            "slot": 1,
+            "slotNumber": 2
+          },
+          {
+            "id": "market",
+            "name": "渔市摊位",
+            "serial": 3,
+            "dir": 1,
+            "direction": "右",
+            "placedDay": 1,
+            "option": "统一轮换",
+            "day": 4,
+            "slot": 2,
+            "slotNumber": 3
+          },
+          {
+            "id": "buoy",
+            "name": "浮标漂移",
+            "serial": 9,
+            "dir": 2,
+            "direction": "下",
+            "placedDay": 3,
+            "option": "岸上警示",
+            "day": 4,
+            "slot": 3,
+            "slotNumber": 4
+          },
+          {
+            "id": "grain",
+            "name": "粮船换货",
+            "serial": 5,
+            "dir": 0,
+            "direction": "上",
+            "placedDay": 2,
+            "option": "换到粮储",
+            "day": 4,
+            "slot": 4,
+            "slotNumber": 5
+          },
+          {
+            "id": "coldstore",
+            "name": "冰库检修",
+            "serial": 6,
+            "dir": 0,
+            "direction": "上",
+            "placedDay": 2,
+            "option": "修复冰库",
+            "day": 4,
+            "slot": 5,
+            "slotNumber": 6
+          },
+          {
+            "id": "tax",
+            "name": "航税商议",
+            "serial": 7,
+            "dir": 0,
+            "direction": "上",
+            "placedDay": 2,
+            "option": "公开定额",
+            "day": 4,
+            "slot": 6,
+            "slotNumber": 7
+          },
+          {
+            "id": "rescue",
+            "name": "风浪救助",
+            "serial": 10,
+            "dir": 2,
+            "direction": "下",
+            "placedDay": 3,
+            "option": "仅供航讯",
+            "day": 4,
+            "slot": 7,
+            "slotNumber": 8
+          }
+        ],
+        "fees": {
+          "money": 0,
+          "stock": 3,
+          "works": 0,
+          "trust": 0,
+          "order": 0,
+          "sail": 0
+        },
+        "gains": {
+          "money": 0,
+          "stock": 0,
+          "works": 0,
+          "trust": 0,
+          "order": 0,
+          "sail": 0
+        },
+        "daily": {
+          "money": 7,
+          "stock": 7,
+          "works": 4,
+          "trust": 5,
+          "order": 11,
+          "sail": 3
+        },
+        "net": {
+          "money": 7,
+          "stock": 4,
+          "works": 4,
+          "trust": 5,
+          "order": 11,
+          "sail": 3
+        },
+        "values": {
+          "money": 28,
+          "stock": 27,
+          "works": 22,
+          "trust": 30,
+          "order": 42,
+          "sail": 34
+        },
+        "result": null
+      }
+    },
+    {
+      "type": "supply"
+    },
+    {
+      "type": "day",
+      "actions": [
+        {
+          "type": "renew",
+          "card": "buoy",
+          "slot": 4
+        },
+        {
+          "type": "renew",
+          "card": "fire",
+          "slot": 5
+        },
+        {
+          "type": "place",
+          "card": "coldstore",
+          "slot": 1,
+          "dir": 0
+        }
+      ],
+      "resolution": {
+        "season": 0,
+        "day": 5,
+        "ruleset": "standard",
+        "difficulty": "medium",
+        "mode": "normal",
+        "phase": "plan",
+        "control": "all",
+        "summary": "全部手动",
+        "hand": [
+          {
+            "id": "buoy",
+            "name": "浮标漂移",
+            "drawSource": "dealt",
+            "drawnBy": "开日发牌",
+            "source": "manual",
+            "by": "手动",
+            "type": "renew",
+            "action": "消耗手牌续期",
+            "slot": 4,
+            "slotNumber": 5,
+            "renewalDay": 5,
+            "renewed": {
+              "id": "grain",
+              "name": "粮船换货",
+              "serial": 5,
+              "dir": 0,
+              "direction": "上",
+              "placedDay": 2,
+              "option": "换到粮储"
+            }
+          },
+          {
+            "id": "fire",
+            "name": "防火演练",
+            "drawSource": "dealt",
+            "drawnBy": "开日发牌",
+            "source": "manual",
+            "by": "手动",
+            "type": "renew",
+            "action": "消耗手牌续期",
+            "slot": 5,
+            "slotNumber": 6,
+            "renewalDay": 5,
+            "renewed": {
+              "id": "coldstore",
+              "name": "冰库检修",
+              "serial": 6,
+              "dir": 0,
+              "direction": "上",
+              "placedDay": 2,
+              "option": "修复冰库"
+            }
+          },
+          {
+            "id": "coldstore",
+            "name": "冰库检修",
+            "drawSource": "dealt",
+            "drawnBy": "开日发牌",
+            "source": "manual",
+            "by": "手动",
+            "type": "place",
+            "action": "落牌",
+            "slot": 1,
+            "slotNumber": 2,
+            "placed": {
+              "id": "coldstore",
+              "name": "冰库检修",
+              "serial": 12,
+              "dir": 0,
+              "direction": "上",
+              "placedDay": 5,
+              "option": "修复冰库"
+            },
+            "fees": {
+              "money": 2,
+              "stock": 1
+            },
+            "gains": {}
+          }
+        ],
+        "autoDraws": [],
+        "stops": [],
+        "effective": [
+          {
+            "id": "ledger",
+            "name": "修订账册",
+            "serial": 8,
+            "dir": 0,
+            "direction": "上",
+            "placedDay": 3,
+            "option": "逐单复核",
+            "day": 5,
+            "slot": 0,
+            "slotNumber": 1
+          },
+          {
+            "id": "market",
+            "name": "渔市摊位",
+            "serial": 3,
+            "dir": 1,
+            "direction": "右",
+            "placedDay": 1,
+            "option": "统一轮换",
+            "day": 5,
+            "slot": 2,
+            "slotNumber": 3
+          },
+          {
+            "id": "grain",
+            "name": "粮船换货",
+            "serial": 5,
+            "dir": 0,
+            "direction": "上",
+            "placedDay": 2,
+            "option": "换到粮储",
+            "day": 5,
+            "slot": 4,
+            "slotNumber": 5
+          },
+          {
+            "id": "coldstore",
+            "name": "冰库检修",
+            "serial": 6,
+            "dir": 0,
+            "direction": "上",
+            "placedDay": 2,
+            "option": "修复冰库",
+            "day": 5,
+            "slot": 5,
+            "slotNumber": 6
+          },
+          {
+            "id": "tax",
+            "name": "航税商议",
+            "serial": 7,
+            "dir": 0,
+            "direction": "上",
+            "placedDay": 2,
+            "option": "公开定额",
+            "day": 5,
+            "slot": 6,
+            "slotNumber": 7
+          }
+        ],
+        "fees": {
+          "money": 2,
+          "stock": 1,
+          "works": 0,
+          "trust": 0,
+          "order": 0,
+          "sail": 0
+        },
+        "gains": {
+          "money": 0,
+          "stock": 0,
+          "works": 0,
+          "trust": 0,
+          "order": 0,
+          "sail": 0
+        },
+        "daily": {
+          "money": 7,
+          "stock": 7,
+          "works": 2,
+          "trust": 7,
+          "order": 6,
+          "sail": 0
+        },
+        "net": {
+          "money": 5,
+          "stock": 6,
+          "works": 2,
+          "trust": 7,
+          "order": 6,
+          "sail": 0
+        },
+        "values": {
+          "money": 33,
+          "stock": 33,
+          "works": 24,
+          "trust": 37,
+          "order": 48,
+          "sail": 34
+        },
+        "result": null
+      }
+    },
+    {
+      "type": "day",
+      "actions": [
+        {
+          "type": "place",
+          "card": "breakwater",
+          "slot": 0,
+          "dir": 2
+        },
+        {
+          "type": "place",
+          "card": "tower",
+          "slot": 2,
+          "dir": 2
+        },
+        {
+          "type": "place",
+          "card": "rescue",
+          "slot": 3,
+          "dir": 2
+        }
+      ],
+      "resolution": {
+        "season": 0,
+        "day": 6,
+        "ruleset": "standard",
+        "difficulty": "medium",
+        "mode": "normal",
+        "phase": "plan",
+        "control": "all",
+        "summary": "全部手动",
+        "hand": [
+          {
+            "id": "breakwater",
+            "name": "防波堤裂隙",
+            "drawSource": "dealt",
+            "drawnBy": "开日发牌",
+            "source": "manual",
+            "by": "手动",
+            "type": "place",
+            "action": "落牌",
+            "slot": 0,
+            "slotNumber": 1,
+            "placed": {
+              "id": "breakwater",
+              "name": "防波堤裂隙",
+              "serial": 13,
+              "dir": 2,
+              "direction": "下",
+              "placedDay": 6,
+              "option": "标记观察"
+            },
+            "fees": {},
+            "gains": {
+              "order": 3
+            }
+          },
+          {
+            "id": "tower",
+            "name": "修塔队借船",
+            "drawSource": "dealt",
+            "drawnBy": "开日发牌",
+            "source": "manual",
+            "by": "手动",
+            "type": "place",
+            "action": "落牌",
+            "slot": 2,
+            "slotNumber": 3,
+            "placed": {
+              "id": "tower",
+              "name": "修塔队借船",
+              "serial": 14,
+              "dir": 2,
+              "direction": "下",
+              "placedDay": 6,
+              "option": "保留客渡"
+            },
+            "fees": {},
+            "gains": {
+              "sail": 1
+            }
+          },
+          {
+            "id": "rescue",
+            "name": "风浪救助",
+            "drawSource": "dealt",
+            "drawnBy": "开日发牌",
+            "source": "manual",
+            "by": "手动",
+            "type": "place",
+            "action": "落牌",
+            "slot": 3,
+            "slotNumber": 4,
+            "placed": {
+              "id": "rescue",
+              "name": "风浪救助",
+              "serial": 15,
+              "dir": 2,
+              "direction": "下",
+              "placedDay": 6,
+              "option": "仅供航讯"
+            },
+            "fees": {},
+            "gains": {
+              "sail": 3
+            }
+          }
+        ],
+        "autoDraws": [],
+        "stops": [],
+        "effective": [
+          {
+            "id": "breakwater",
+            "name": "防波堤裂隙",
+            "serial": 13,
+            "dir": 2,
+            "direction": "下",
+            "placedDay": 6,
+            "option": "标记观察",
+            "day": 6,
+            "slot": 0,
+            "slotNumber": 1
+          },
+          {
+            "id": "coldstore",
+            "name": "冰库检修",
+            "serial": 12,
+            "dir": 0,
+            "direction": "上",
+            "placedDay": 5,
+            "option": "修复冰库",
+            "day": 6,
+            "slot": 1,
+            "slotNumber": 2
+          },
+          {
+            "id": "tower",
+            "name": "修塔队借船",
+            "serial": 14,
+            "dir": 2,
+            "direction": "下",
+            "placedDay": 6,
+            "option": "保留客渡",
+            "day": 6,
+            "slot": 2,
+            "slotNumber": 3
+          },
+          {
+            "id": "rescue",
+            "name": "风浪救助",
+            "serial": 15,
+            "dir": 2,
+            "direction": "下",
+            "placedDay": 6,
+            "option": "仅供航讯",
+            "day": 6,
+            "slot": 3,
+            "slotNumber": 4
+          },
+          {
+            "id": "grain",
+            "name": "粮船换货",
+            "serial": 5,
+            "dir": 0,
+            "direction": "上",
+            "placedDay": 2,
+            "option": "换到粮储",
+            "day": 6,
+            "slot": 4,
+            "slotNumber": 5
+          },
+          {
+            "id": "coldstore",
+            "name": "冰库检修",
+            "serial": 6,
+            "dir": 0,
+            "direction": "上",
+            "placedDay": 2,
+            "option": "修复冰库",
+            "day": 6,
+            "slot": 5,
+            "slotNumber": 6
+          },
+          {
+            "id": "exchange",
+            "name": "港外交换",
+            "serial": 11,
+            "dir": 0,
+            "direction": "上",
+            "placedDay": 4,
+            "option": "大批交换",
+            "day": 6,
+            "slot": 8,
+            "slotNumber": 9
+          }
+        ],
+        "fees": {
+          "money": 0,
+          "stock": 0,
+          "works": 0,
+          "trust": 0,
+          "order": 0,
+          "sail": 0
+        },
+        "gains": {
+          "money": 0,
+          "stock": 0,
+          "works": 0,
+          "trust": 0,
+          "order": 3,
+          "sail": 4
+        },
+        "daily": {
+          "money": 6,
+          "stock": 10,
+          "works": 4,
+          "trust": 3,
+          "order": 5,
+          "sail": 3
+        },
+        "net": {
+          "money": 6,
+          "stock": 10,
+          "works": 4,
+          "trust": 3,
+          "order": 8,
+          "sail": 7
+        },
+        "values": {
+          "money": 39,
+          "stock": 43,
+          "works": 28,
+          "trust": 40,
+          "order": 56,
+          "sail": 41
+        },
+        "result": null
+      }
+    },
+    {
+      "type": "day",
+      "actions": [
+        {
+          "type": "place",
+          "card": "tax",
+          "slot": 4,
+          "dir": 0
+        },
+        {
+          "type": "place",
+          "card": "ledger",
+          "slot": 5,
+          "dir": 0
+        },
+        {
+          "type": "place",
+          "card": "exchange",
+          "slot": 6,
+          "dir": 0
+        }
+      ],
+      "resolution": {
+        "season": 0,
+        "day": 7,
+        "ruleset": "standard",
+        "difficulty": "medium",
+        "mode": "normal",
+        "phase": "plan",
+        "control": "all",
+        "summary": "全部手动",
+        "hand": [
+          {
+            "id": "tax",
+            "name": "航税商议",
+            "drawSource": "dealt",
+            "drawnBy": "开日发牌",
+            "source": "manual",
+            "by": "手动",
+            "type": "place",
+            "action": "落牌",
+            "slot": 4,
+            "slotNumber": 5,
+            "placed": {
+              "id": "tax",
+              "name": "航税商议",
+              "serial": 16,
+              "dir": 0,
+              "direction": "上",
+              "placedDay": 7,
+              "option": "公开定额"
+            },
+            "fees": {
+              "money": 1
+            },
+            "gains": {}
+          },
+          {
+            "id": "ledger",
+            "name": "修订账册",
+            "drawSource": "dealt",
+            "drawnBy": "开日发牌",
+            "source": "manual",
+            "by": "手动",
+            "type": "place",
+            "action": "落牌",
+            "slot": 5,
+            "slotNumber": 6,
+            "placed": {
+              "id": "ledger",
+              "name": "修订账册",
+              "serial": 17,
+              "dir": 0,
+              "direction": "上",
+              "placedDay": 7,
+              "option": "逐单复核"
+            },
+            "fees": {
+              "money": 1
+            },
+            "gains": {}
+          },
+          {
+            "id": "exchange",
+            "name": "港外交换",
+            "drawSource": "dealt",
+            "drawnBy": "开日发牌",
+            "source": "manual",
+            "by": "手动",
+            "type": "place",
+            "action": "落牌",
+            "slot": 6,
+            "slotNumber": 7,
+            "placed": {
+              "id": "exchange",
+              "name": "港外交换",
+              "serial": 18,
+              "dir": 0,
+              "direction": "上",
+              "placedDay": 7,
+              "option": "大批交换"
+            },
+            "fees": {
+              "stock": 3
+            },
+            "gains": {}
+          }
+        ],
+        "autoDraws": [],
+        "stops": [],
+        "effective": [
+          {
+            "id": "breakwater",
+            "name": "防波堤裂隙",
+            "serial": 13,
+            "dir": 2,
+            "direction": "下",
+            "placedDay": 6,
+            "option": "标记观察",
+            "day": 7,
+            "slot": 0,
+            "slotNumber": 1
+          },
+          {
+            "id": "coldstore",
+            "name": "冰库检修",
+            "serial": 12,
+            "dir": 0,
+            "direction": "上",
+            "placedDay": 5,
+            "option": "修复冰库",
+            "day": 7,
+            "slot": 1,
+            "slotNumber": 2
+          },
+          {
+            "id": "tower",
+            "name": "修塔队借船",
+            "serial": 14,
+            "dir": 2,
+            "direction": "下",
+            "placedDay": 6,
+            "option": "保留客渡",
+            "day": 7,
+            "slot": 2,
+            "slotNumber": 3
+          },
+          {
+            "id": "rescue",
+            "name": "风浪救助",
+            "serial": 15,
+            "dir": 2,
+            "direction": "下",
+            "placedDay": 6,
+            "option": "仅供航讯",
+            "day": 7,
+            "slot": 3,
+            "slotNumber": 4
+          },
+          {
+            "id": "tax",
+            "name": "航税商议",
+            "serial": 16,
+            "dir": 0,
+            "direction": "上",
+            "placedDay": 7,
+            "option": "公开定额",
+            "day": 7,
+            "slot": 4,
+            "slotNumber": 5
+          },
+          {
+            "id": "ledger",
+            "name": "修订账册",
+            "serial": 17,
+            "dir": 0,
+            "direction": "上",
+            "placedDay": 7,
+            "option": "逐单复核",
+            "day": 7,
+            "slot": 5,
+            "slotNumber": 6
+          },
+          {
+            "id": "exchange",
+            "name": "港外交换",
+            "serial": 11,
+            "dir": 0,
+            "direction": "上",
+            "placedDay": 4,
+            "option": "大批交换",
+            "day": 7,
+            "slot": 8,
+            "slotNumber": 9
+          }
+        ],
+        "fees": {
+          "money": 2,
+          "stock": 3,
+          "works": 0,
+          "trust": 0,
+          "order": 0,
+          "sail": 0
+        },
+        "gains": {
+          "money": 0,
+          "stock": 0,
+          "works": 0,
+          "trust": 0,
+          "order": 0,
+          "sail": 0
+        },
+        "daily": {
+          "money": 10,
+          "stock": 2,
+          "works": 2,
+          "trust": 4,
+          "order": 10,
+          "sail": 3
+        },
+        "net": {
+          "money": 8,
+          "stock": -1,
+          "works": 2,
+          "trust": 4,
+          "order": 10,
+          "sail": 3
+        },
+        "values": {
+          "money": 47,
+          "stock": 42,
+          "works": 30,
+          "trust": 44,
+          "order": 66,
+          "sail": 44
+        },
+        "result": null
+      }
+    },
+    {
+      "type": "day",
+      "actions": [
+        {
+          "type": "renew",
+          "card": "school",
+          "slot": 1
+        },
+        {
+          "type": "place",
+          "card": "market",
+          "slot": 0,
+          "dir": 1
+        },
+        {
+          "type": "place",
+          "card": "grain",
+          "slot": 2,
+          "dir": 0
+        }
+      ],
+      "resolution": {
+        "season": 0,
+        "day": 8,
+        "ruleset": "standard",
+        "difficulty": "medium",
+        "mode": "normal",
+        "phase": "supply",
+        "control": "all",
+        "summary": "全部手动",
+        "hand": [
+          {
+            "id": "school",
+            "name": "潮汐课堂",
+            "drawSource": "dealt",
+            "drawnBy": "开日发牌",
+            "source": "manual",
+            "by": "手动",
+            "type": "renew",
+            "action": "消耗手牌续期",
+            "slot": 1,
+            "slotNumber": 2,
+            "renewalDay": 8,
+            "renewed": {
+              "id": "coldstore",
+              "name": "冰库检修",
+              "serial": 12,
+              "dir": 0,
+              "direction": "上",
+              "placedDay": 5,
+              "option": "修复冰库"
+            }
+          },
+          {
+            "id": "market",
+            "name": "渔市摊位",
+            "drawSource": "dealt",
+            "drawnBy": "开日发牌",
+            "source": "manual",
+            "by": "手动",
+            "type": "place",
+            "action": "落牌",
+            "slot": 0,
+            "slotNumber": 1,
+            "placed": {
+              "id": "market",
+              "name": "渔市摊位",
+              "serial": 19,
+              "dir": 1,
+              "direction": "右",
+              "placedDay": 8,
+              "option": "统一轮换"
+            },
+            "fees": {
+              "money": 1
+            },
+            "gains": {}
+          },
+          {
+            "id": "grain",
+            "name": "粮船换货",
+            "drawSource": "dealt",
+            "drawnBy": "开日发牌",
+            "source": "manual",
+            "by": "手动",
+            "type": "place",
+            "action": "落牌",
+            "slot": 2,
+            "slotNumber": 3,
+            "placed": {
+              "id": "grain",
+              "name": "粮船换货",
+              "serial": 20,
+              "dir": 0,
+              "direction": "上",
+              "placedDay": 8,
+              "option": "换到粮储"
+            },
+            "fees": {
+              "money": 3
+            },
+            "gains": {}
+          }
+        ],
+        "autoDraws": [],
+        "stops": [],
+        "effective": [
+          {
+            "id": "coldstore",
+            "name": "冰库检修",
+            "serial": 12,
+            "dir": 0,
+            "direction": "上",
+            "placedDay": 5,
+            "option": "修复冰库",
+            "day": 8,
+            "slot": 1,
+            "slotNumber": 2
+          },
+          {
+            "id": "tax",
+            "name": "航税商议",
+            "serial": 16,
+            "dir": 0,
+            "direction": "上",
+            "placedDay": 7,
+            "option": "公开定额",
+            "day": 8,
+            "slot": 4,
+            "slotNumber": 5
+          },
+          {
+            "id": "ledger",
+            "name": "修订账册",
+            "serial": 17,
+            "dir": 0,
+            "direction": "上",
+            "placedDay": 7,
+            "option": "逐单复核",
+            "day": 8,
+            "slot": 5,
+            "slotNumber": 6
+          },
+          {
+            "id": "exchange",
+            "name": "港外交换",
+            "serial": 11,
+            "dir": 0,
+            "direction": "上",
+            "placedDay": 4,
+            "option": "大批交换",
+            "day": 8,
+            "slot": 8,
+            "slotNumber": 9
+          }
+        ],
+        "fees": {
+          "money": 4,
+          "stock": 0,
+          "works": 0,
+          "trust": 0,
+          "order": 0,
+          "sail": 0
+        },
+        "gains": {
+          "money": 0,
+          "stock": 0,
+          "works": 0,
+          "trust": 0,
+          "order": 0,
+          "sail": 0
+        },
+        "daily": {
+          "money": 9,
+          "stock": 2,
+          "works": 2,
+          "trust": 3,
+          "order": 7,
+          "sail": 0
+        },
+        "net": {
+          "money": 5,
+          "stock": 2,
+          "works": 2,
+          "trust": 3,
+          "order": 7,
+          "sail": 0
+        },
+        "values": {
+          "money": 52,
+          "stock": 44,
+          "works": 32,
+          "trust": 47,
+          "order": 73,
+          "sail": 44
+        },
+        "result": null
+      }
+    },
+    {
+      "type": "supply"
+    },
+    {
+      "type": "day",
+      "actions": [
+        {
+          "type": "place",
+          "card": "grain",
+          "slot": 3,
+          "dir": 0
+        },
+        {
+          "type": "renew",
+          "card": "tower",
+          "slot": 4
+        },
+        {
+          "type": "place",
+          "card": "exchange",
+          "slot": 7,
+          "dir": 0
+        }
+      ],
+      "resolution": {
+        "season": 0,
+        "day": 9,
+        "ruleset": "standard",
+        "difficulty": "medium",
+        "mode": "normal",
+        "phase": "plan",
+        "control": "all",
+        "summary": "全部手动",
+        "hand": [
+          {
+            "id": "grain",
+            "name": "粮船换货",
+            "drawSource": "dealt",
+            "drawnBy": "开日发牌",
+            "source": "manual",
+            "by": "手动",
+            "type": "place",
+            "action": "落牌",
+            "slot": 3,
+            "slotNumber": 4,
+            "placed": {
+              "id": "grain",
+              "name": "粮船换货",
+              "serial": 21,
+              "dir": 0,
+              "direction": "上",
+              "placedDay": 9,
+              "option": "换到粮储"
+            },
+            "fees": {
+              "money": 3
+            },
+            "gains": {}
+          },
+          {
+            "id": "tower",
+            "name": "修塔队借船",
+            "drawSource": "dealt",
+            "drawnBy": "开日发牌",
+            "source": "manual",
+            "by": "手动",
+            "type": "renew",
+            "action": "消耗手牌续期",
+            "slot": 4,
+            "slotNumber": 5,
+            "renewalDay": 9,
+            "renewed": {
+              "id": "tax",
+              "name": "航税商议",
+              "serial": 16,
+              "dir": 0,
+              "direction": "上",
+              "placedDay": 7,
+              "option": "公开定额"
+            }
+          },
+          {
+            "id": "exchange",
+            "name": "港外交换",
+            "drawSource": "dealt",
+            "drawnBy": "开日发牌",
+            "source": "manual",
+            "by": "手动",
+            "type": "place",
+            "action": "落牌",
+            "slot": 7,
+            "slotNumber": 8,
+            "placed": {
+              "id": "exchange",
+              "name": "港外交换",
+              "serial": 22,
+              "dir": 0,
+              "direction": "上",
+              "placedDay": 9,
+              "option": "大批交换"
+            },
+            "fees": {
+              "stock": 3
+            },
+            "gains": {}
+          }
+        ],
+        "autoDraws": [],
+        "stops": [],
+        "effective": [
+          {
+            "id": "market",
+            "name": "渔市摊位",
+            "serial": 19,
+            "dir": 1,
+            "direction": "右",
+            "placedDay": 8,
+            "option": "统一轮换",
+            "day": 9,
+            "slot": 0,
+            "slotNumber": 1
+          },
+          {
+            "id": "coldstore",
+            "name": "冰库检修",
+            "serial": 12,
+            "dir": 0,
+            "direction": "上",
+            "placedDay": 5,
+            "option": "修复冰库",
+            "day": 9,
+            "slot": 1,
+            "slotNumber": 2
+          },
+          {
+            "id": "grain",
+            "name": "粮船换货",
+            "serial": 20,
+            "dir": 0,
+            "direction": "上",
+            "placedDay": 8,
+            "option": "换到粮储",
+            "day": 9,
+            "slot": 2,
+            "slotNumber": 3
+          },
+          {
+            "id": "tax",
+            "name": "航税商议",
+            "serial": 16,
+            "dir": 0,
+            "direction": "上",
+            "placedDay": 7,
+            "option": "公开定额",
+            "day": 9,
+            "slot": 4,
+            "slotNumber": 5
+          },
+          {
+            "id": "ledger",
+            "name": "修订账册",
+            "serial": 17,
+            "dir": 0,
+            "direction": "上",
+            "placedDay": 7,
+            "option": "逐单复核",
+            "day": 9,
+            "slot": 5,
+            "slotNumber": 6
+          },
+          {
+            "id": "exchange",
+            "name": "港外交换",
+            "serial": 18,
+            "dir": 0,
+            "direction": "上",
+            "placedDay": 7,
+            "option": "大批交换",
+            "day": 9,
+            "slot": 6,
+            "slotNumber": 7
+          }
+        ],
+        "fees": {
+          "money": 3,
+          "stock": 3,
+          "works": 0,
+          "trust": 0,
+          "order": 0,
+          "sail": 0
+        },
+        "gains": {
+          "money": 0,
+          "stock": 0,
+          "works": 0,
+          "trust": 0,
+          "order": 0,
+          "sail": 0
+        },
+        "daily": {
+          "money": 12,
+          "stock": 6,
+          "works": 2,
+          "trust": 7,
+          "order": 7,
+          "sail": 0
+        },
+        "net": {
+          "money": 9,
+          "stock": 3,
+          "works": 2,
+          "trust": 7,
+          "order": 7,
+          "sail": 0
+        },
+        "values": {
+          "money": 61,
+          "stock": 47,
+          "works": 34,
+          "trust": 54,
+          "order": 80,
+          "sail": 44
+        },
+        "result": null
+      }
+    },
+    {
+      "type": "day",
+      "actions": [
+        {
+          "type": "place",
+          "card": "ledger",
+          "slot": 1,
+          "dir": 0
+        },
+        {
+          "type": "place",
+          "card": "fire",
+          "slot": 5,
+          "dir": 1
+        },
+        {
+          "type": "place",
+          "card": "tax",
+          "slot": 8,
+          "dir": 0
+        }
+      ],
+      "resolution": {
+        "season": 0,
+        "day": 10,
+        "ruleset": "standard",
+        "difficulty": "medium",
+        "mode": "normal",
+        "phase": "plan",
+        "control": "all",
+        "summary": "全部手动",
+        "hand": [
+          {
+            "id": "ledger",
+            "name": "修订账册",
+            "drawSource": "dealt",
+            "drawnBy": "开日发牌",
+            "source": "manual",
+            "by": "手动",
+            "type": "place",
+            "action": "落牌",
+            "slot": 1,
+            "slotNumber": 2,
+            "placed": {
+              "id": "ledger",
+              "name": "修订账册",
+              "serial": 23,
+              "dir": 0,
+              "direction": "上",
+              "placedDay": 10,
+              "option": "逐单复核"
+            },
+            "fees": {
+              "money": 1
+            },
+            "gains": {}
+          },
+          {
+            "id": "fire",
+            "name": "防火演练",
+            "drawSource": "dealt",
+            "drawnBy": "开日发牌",
+            "source": "manual",
+            "by": "手动",
+            "type": "place",
+            "action": "落牌",
+            "slot": 5,
+            "slotNumber": 6,
+            "placed": {
+              "id": "fire",
+              "name": "防火演练",
+              "serial": 24,
+              "dir": 1,
+              "direction": "右",
+              "placedDay": 10,
+              "option": "分队训练"
+            },
+            "fees": {
+              "money": 1
+            },
+            "gains": {}
+          },
+          {
+            "id": "tax",
+            "name": "航税商议",
+            "drawSource": "dealt",
+            "drawnBy": "开日发牌",
+            "source": "manual",
+            "by": "手动",
+            "type": "place",
+            "action": "落牌",
+            "slot": 8,
+            "slotNumber": 9,
+            "placed": {
+              "id": "tax",
+              "name": "航税商议",
+              "serial": 25,
+              "dir": 0,
+              "direction": "上",
+              "placedDay": 10,
+              "option": "公开定额"
+            },
+            "fees": {
+              "money": 1
+            },
+            "gains": {}
+          }
+        ],
+        "autoDraws": [],
+        "stops": [],
+        "effective": [
+          {
+            "id": "market",
+            "name": "渔市摊位",
+            "serial": 19,
+            "dir": 1,
+            "direction": "右",
+            "placedDay": 8,
+            "option": "统一轮换",
+            "day": 10,
+            "slot": 0,
+            "slotNumber": 1
+          },
+          {
+            "id": "ledger",
+            "name": "修订账册",
+            "serial": 23,
+            "dir": 0,
+            "direction": "上",
+            "placedDay": 10,
+            "option": "逐单复核",
+            "day": 10,
+            "slot": 1,
+            "slotNumber": 2
+          },
+          {
+            "id": "grain",
+            "name": "粮船换货",
+            "serial": 20,
+            "dir": 0,
+            "direction": "上",
+            "placedDay": 8,
+            "option": "换到粮储",
+            "day": 10,
+            "slot": 2,
+            "slotNumber": 3
+          },
+          {
+            "id": "grain",
+            "name": "粮船换货",
+            "serial": 21,
+            "dir": 0,
+            "direction": "上",
+            "placedDay": 9,
+            "option": "换到粮储",
+            "day": 10,
+            "slot": 3,
+            "slotNumber": 4
+          },
+          {
+            "id": "tax",
+            "name": "航税商议",
+            "serial": 16,
+            "dir": 0,
+            "direction": "上",
+            "placedDay": 7,
+            "option": "公开定额",
+            "day": 10,
+            "slot": 4,
+            "slotNumber": 5
+          },
+          {
+            "id": "exchange",
+            "name": "港外交换",
+            "serial": 18,
+            "dir": 0,
+            "direction": "上",
+            "placedDay": 7,
+            "option": "大批交换",
+            "day": 10,
+            "slot": 6,
+            "slotNumber": 7
+          },
+          {
+            "id": "tax",
+            "name": "航税商议",
+            "serial": 25,
+            "dir": 0,
+            "direction": "上",
+            "placedDay": 10,
+            "option": "公开定额",
+            "day": 10,
+            "slot": 8,
+            "slotNumber": 9
+          }
+        ],
+        "fees": {
+          "money": 3,
+          "stock": 0,
+          "works": 0,
+          "trust": 0,
+          "order": 0,
+          "sail": 0
+        },
+        "gains": {
+          "money": 0,
+          "stock": 0,
+          "works": 0,
+          "trust": 0,
+          "order": 0,
+          "sail": 0
+        },
+        "daily": {
+          "money": 18,
+          "stock": 6,
+          "works": 0,
+          "trust": 7,
+          "order": 10,
+          "sail": 0
+        },
+        "net": {
+          "money": 15,
+          "stock": 6,
+          "works": 0,
+          "trust": 7,
+          "order": 10,
+          "sail": 0
+        },
+        "values": {
+          "money": 76,
+          "stock": 53,
+          "works": 34,
+          "trust": 61,
+          "order": 90,
+          "sail": 44
+        },
+        "result": null
+      }
+    },
+    {
+      "type": "day",
+      "actions": [
+        {
+          "type": "renew",
+          "card": "breakwater",
+          "slot": 2
+        },
+        {
+          "type": "renew",
+          "card": "market",
+          "slot": 6
+        },
+        {
+          "type": "renew",
+          "card": "buoy",
+          "slot": 0
+        }
+      ],
+      "resolution": {
+        "season": 0,
+        "day": 11,
+        "ruleset": "standard",
+        "difficulty": "medium",
+        "mode": "normal",
+        "phase": "plan",
+        "control": "all",
+        "summary": "全部手动",
+        "hand": [
+          {
+            "id": "breakwater",
+            "name": "防波堤裂隙",
+            "drawSource": "dealt",
+            "drawnBy": "开日发牌",
+            "source": "manual",
+            "by": "手动",
+            "type": "renew",
+            "action": "消耗手牌续期",
+            "slot": 2,
+            "slotNumber": 3,
+            "renewalDay": 11,
+            "renewed": {
+              "id": "grain",
+              "name": "粮船换货",
+              "serial": 20,
+              "dir": 0,
+              "direction": "上",
+              "placedDay": 8,
+              "option": "换到粮储"
+            }
+          },
+          {
+            "id": "market",
+            "name": "渔市摊位",
+            "drawSource": "dealt",
+            "drawnBy": "开日发牌",
+            "source": "manual",
+            "by": "手动",
+            "type": "renew",
+            "action": "消耗手牌续期",
+            "slot": 6,
+            "slotNumber": 7,
+            "renewalDay": 11,
+            "renewed": {
+              "id": "exchange",
+              "name": "港外交换",
+              "serial": 18,
+              "dir": 0,
+              "direction": "上",
+              "placedDay": 7,
+              "option": "大批交换"
+            }
+          },
+          {
+            "id": "buoy",
+            "name": "浮标漂移",
+            "drawSource": "dealt",
+            "drawnBy": "开日发牌",
+            "source": "manual",
+            "by": "手动",
+            "type": "renew",
+            "action": "消耗手牌续期",
+            "slot": 0,
+            "slotNumber": 1,
+            "renewalDay": 11,
+            "renewed": {
+              "id": "market",
+              "name": "渔市摊位",
+              "serial": 19,
+              "dir": 1,
+              "direction": "右",
+              "placedDay": 8,
+              "option": "统一轮换"
+            }
+          }
+        ],
+        "autoDraws": [],
+        "stops": [],
+        "effective": [
+          {
+            "id": "market",
+            "name": "渔市摊位",
+            "serial": 19,
+            "dir": 1,
+            "direction": "右",
+            "placedDay": 8,
+            "option": "统一轮换",
+            "day": 11,
+            "slot": 0,
+            "slotNumber": 1
+          },
+          {
+            "id": "ledger",
+            "name": "修订账册",
+            "serial": 23,
+            "dir": 0,
+            "direction": "上",
+            "placedDay": 10,
+            "option": "逐单复核",
+            "day": 11,
+            "slot": 1,
+            "slotNumber": 2
+          },
+          {
+            "id": "grain",
+            "name": "粮船换货",
+            "serial": 20,
+            "dir": 0,
+            "direction": "上",
+            "placedDay": 8,
+            "option": "换到粮储",
+            "day": 11,
+            "slot": 2,
+            "slotNumber": 3
+          },
+          {
+            "id": "grain",
+            "name": "粮船换货",
+            "serial": 21,
+            "dir": 0,
+            "direction": "上",
+            "placedDay": 9,
+            "option": "换到粮储",
+            "day": 11,
+            "slot": 3,
+            "slotNumber": 4
+          },
+          {
+            "id": "fire",
+            "name": "防火演练",
+            "serial": 24,
+            "dir": 1,
+            "direction": "右",
+            "placedDay": 10,
+            "option": "分队训练",
+            "day": 11,
+            "slot": 5,
+            "slotNumber": 6
+          },
+          {
+            "id": "exchange",
+            "name": "港外交换",
+            "serial": 18,
+            "dir": 0,
+            "direction": "上",
+            "placedDay": 7,
+            "option": "大批交换",
+            "day": 11,
+            "slot": 6,
+            "slotNumber": 7
+          },
+          {
+            "id": "exchange",
+            "name": "港外交换",
+            "serial": 22,
+            "dir": 0,
+            "direction": "上",
+            "placedDay": 9,
+            "option": "大批交换",
+            "day": 11,
+            "slot": 7,
+            "slotNumber": 8
+          },
+          {
+            "id": "tax",
+            "name": "航税商议",
+            "serial": 25,
+            "dir": 0,
+            "direction": "上",
+            "placedDay": 10,
+            "option": "公开定额",
+            "day": 11,
+            "slot": 8,
+            "slotNumber": 9
+          }
+        ],
+        "fees": {
+          "money": 0,
+          "stock": 0,
+          "works": 0,
+          "trust": 0,
+          "order": 0,
+          "sail": 0
+        },
+        "gains": {
+          "money": 0,
+          "stock": 0,
+          "works": 0,
+          "trust": 0,
+          "order": 0,
+          "sail": 0
+        },
+        "daily": {
+          "money": 20,
+          "stock": 5,
+          "works": 1,
+          "trust": 6,
+          "order": 13,
+          "sail": 1
+        },
+        "net": {
+          "money": 20,
+          "stock": 5,
+          "works": 1,
+          "trust": 6,
+          "order": 13,
+          "sail": 1
+        },
+        "values": {
+          "money": 96,
+          "stock": 58,
+          "works": 35,
+          "trust": 67,
+          "order": 103,
+          "sail": 45
+        },
+        "result": null
+      }
+    },
+    {
+      "type": "day",
+      "actions": [
+        {
+          "type": "place",
+          "card": "school",
+          "slot": 4,
+          "dir": 1
+        },
+        {
+          "type": "place",
+          "card": "rescue",
+          "slot": 9,
+          "dir": 2
+        },
+        {
+          "type": "place",
+          "card": "coldstore",
+          "slot": 10,
+          "dir": 1
+        }
+      ],
+      "resolution": {
+        "season": 0,
+        "day": 12,
+        "ruleset": "standard",
+        "difficulty": "medium",
+        "mode": "normal",
+        "phase": "end",
+        "control": "all",
+        "summary": "全部手动",
+        "hand": [
+          {
+            "id": "school",
+            "name": "潮汐课堂",
+            "drawSource": "dealt",
+            "drawnBy": "开日发牌",
+            "source": "manual",
+            "by": "手动",
+            "type": "place",
+            "action": "落牌",
+            "slot": 4,
+            "slotNumber": 5,
+            "placed": {
+              "id": "school",
+              "name": "潮汐课堂",
+              "serial": 26,
+              "dir": 1,
+              "direction": "右",
+              "placedDay": 12,
+              "option": "船长轮讲"
+            },
+            "fees": {
+              "money": 1
+            },
+            "gains": {}
+          },
+          {
+            "id": "rescue",
+            "name": "风浪救助",
+            "drawSource": "dealt",
+            "drawnBy": "开日发牌",
+            "source": "manual",
+            "by": "手动",
+            "type": "place",
+            "action": "落牌",
+            "slot": 9,
+            "slotNumber": 10,
+            "placed": {
+              "id": "rescue",
+              "name": "风浪救助",
+              "serial": 27,
+              "dir": 2,
+              "direction": "下",
+              "placedDay": 12,
+              "option": "仅供航讯"
+            },
+            "fees": {},
+            "gains": {
+              "sail": 3
+            }
+          },
+          {
+            "id": "coldstore",
+            "name": "冰库检修",
+            "drawSource": "dealt",
+            "drawnBy": "开日发牌",
+            "source": "manual",
+            "by": "手动",
+            "type": "place",
+            "action": "落牌",
+            "slot": 10,
+            "slotNumber": 11,
+            "placed": {
+              "id": "coldstore",
+              "name": "冰库检修",
+              "serial": 28,
+              "dir": 1,
+              "direction": "右",
+              "placedDay": 12,
+              "option": "划出备用区"
+            },
+            "fees": {
+              "money": 1
+            },
+            "gains": {}
+          }
+        ],
+        "autoDraws": [],
+        "stops": [],
+        "effective": [
+          {
+            "id": "market",
+            "name": "渔市摊位",
+            "serial": 19,
+            "dir": 1,
+            "direction": "右",
+            "placedDay": 8,
+            "option": "统一轮换",
+            "day": 12,
+            "slot": 0,
+            "slotNumber": 1
+          },
+          {
+            "id": "ledger",
+            "name": "修订账册",
+            "serial": 23,
+            "dir": 0,
+            "direction": "上",
+            "placedDay": 10,
+            "option": "逐单复核",
+            "day": 12,
+            "slot": 1,
+            "slotNumber": 2
+          },
+          {
+            "id": "grain",
+            "name": "粮船换货",
+            "serial": 20,
+            "dir": 0,
+            "direction": "上",
+            "placedDay": 8,
+            "option": "换到粮储",
+            "day": 12,
+            "slot": 2,
+            "slotNumber": 3
+          },
+          {
+            "id": "grain",
+            "name": "粮船换货",
+            "serial": 21,
+            "dir": 0,
+            "direction": "上",
+            "placedDay": 9,
+            "option": "换到粮储",
+            "day": 12,
+            "slot": 3,
+            "slotNumber": 4
+          },
+          {
+            "id": "fire",
+            "name": "防火演练",
+            "serial": 24,
+            "dir": 1,
+            "direction": "右",
+            "placedDay": 10,
+            "option": "分队训练",
+            "day": 12,
+            "slot": 5,
+            "slotNumber": 6
+          },
+          {
+            "id": "exchange",
+            "name": "港外交换",
+            "serial": 18,
+            "dir": 0,
+            "direction": "上",
+            "placedDay": 7,
+            "option": "大批交换",
+            "day": 12,
+            "slot": 6,
+            "slotNumber": 7
+          },
+          {
+            "id": "exchange",
+            "name": "港外交换",
+            "serial": 22,
+            "dir": 0,
+            "direction": "上",
+            "placedDay": 9,
+            "option": "大批交换",
+            "day": 12,
+            "slot": 7,
+            "slotNumber": 8
+          },
+          {
+            "id": "tax",
+            "name": "航税商议",
+            "serial": 25,
+            "dir": 0,
+            "direction": "上",
+            "placedDay": 10,
+            "option": "公开定额",
+            "day": 12,
+            "slot": 8,
+            "slotNumber": 9
+          },
+          {
+            "id": "rescue",
+            "name": "风浪救助",
+            "serial": 27,
+            "dir": 2,
+            "direction": "下",
+            "placedDay": 12,
+            "option": "仅供航讯",
+            "day": 12,
+            "slot": 9,
+            "slotNumber": 10
+          },
+          {
+            "id": "coldstore",
+            "name": "冰库检修",
+            "serial": 28,
+            "dir": 1,
+            "direction": "右",
+            "placedDay": 12,
+            "option": "划出备用区",
+            "day": 12,
+            "slot": 10,
+            "slotNumber": 11
+          }
+        ],
+        "fees": {
+          "money": 2,
+          "stock": 0,
+          "works": 0,
+          "trust": 0,
+          "order": 0,
+          "sail": 0
+        },
+        "gains": {
+          "money": 0,
+          "stock": 0,
+          "works": 0,
+          "trust": 0,
+          "order": 0,
+          "sail": 3
+        },
+        "daily": {
+          "money": 19,
+          "stock": 8,
+          "works": 2,
+          "trust": 5,
+          "order": 15,
+          "sail": 2
+        },
+        "net": {
+          "money": 17,
+          "stock": 8,
+          "works": 2,
+          "trust": 5,
+          "order": 15,
+          "sail": 5
+        },
+        "values": {
+          "money": 113,
+          "stock": 66,
+          "works": 37,
+          "trust": 72,
+          "order": 118,
+          "sail": 50
+        },
+        "result": {
+          "win": true,
+          "day": 12,
+          "checks": [
+            {
+              "metric": "money",
+              "goal": 70,
+              "value": 113,
+              "pass": true
+            },
+            {
+              "metric": "stock",
+              "goal": 63,
+              "value": 66,
+              "pass": true
+            }
+          ],
+          "reason": "victory",
+          "description": "双目标达成"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "files": [
+    {
+      "file": "fonts/NOTICE.txt",
+      "source": "MiSans/NOTICE.txt",
+      "sha256": "f570646bcdc8b478d3969fae2ded6c59ac9470ef49146829acf0ae328d79c554"
+    },
+    {
+      "file": "fonts/NotoSansJP[wght].ttf",
+      "source": "NotoSansJP/NotoSansJP[wght].ttf",
+      "sha256": "c2f3b4d463500a2ddcd3849cded1fceeb9fd6d1c32e6cbecd568453ba50fc68f"
+    },
+    {
+      "file": "fonts/OFL.txt",
+      "source": "NotoSansJP/OFL.txt",
+      "sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9"
+    },
+    {
+      "file": "fonts/MiSans字体知识产权许可协议.pdf",
+      "source": "MiSans/MiSans字体知识产权许可协议.pdf",
+      "sha256": "4a93a27cd2bd81b3b5ecfd0a853144a876fa26938a93a68443c67d74172fcb86"
+    }
+  ],
+  "notice": "本游戏使用 MiSans 字体。",
+  "embedded": [
+    {
+      "stylesheet": "harbor-font-assets.css",
+      "family": "Harbor Latin",
+      "source": "MiSans/MiSansLatinVF.ttf",
+      "format": "font/ttf",
+      "encoding": "base64",
+      "bytes": 481220,
+      "sha256": "0e9cd4d867fa61cecd7b6a315bc67a54bee91bd1c693d865cbbcc9e030b051db"
+    },
+    {
+      "stylesheet": "harbor-font-assets.css",
+      "family": "Harbor MiSans",
+      "source": "MiSans/MiSansVF.ttf",
+      "format": "font/ttf",
+      "encoding": "base64",
+      "bytes": 20093424,
+      "sha256": "0ddef90648998900175cfdca9a6f087a2544c182f130b0ad4f7e94a03a115e79"
+    }
+  ],
+  "hashScope": "files 为独立文件。embedded 为样式中的原版字库，其字节数和 SHA-256 按编码前的字体文件计算。"
+}

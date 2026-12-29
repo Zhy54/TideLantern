@@ -1,0 +1,4624 @@
+[
+  {
+    "name": "service-clear",
+    "config": {
+      "seed": "潮灯港-秋季基准-01",
+      "season": 1,
+      "difficulty": "medium",
+      "ruleset": "standard",
+      "campaign": false,
+      "route": "service",
+      "targets": [
+        "trust",
+        "sail"
+      ],
+      "deck": [
+        "clinic",
+        "fire",
+        "fuel",
+        "market",
+        "warehouse",
+        "tax",
+        "exchange",
+        "school",
+        "tower",
+        "ledger",
+        "ferry",
+        "pilot"
+      ]
+    },
+    "initial": {
+      "values": {
+        "money": 20,
+        "stock": 18,
+        "works": 13,
+        "trust": 13,
+        "order": 14,
+        "sail": 12
+      },
+      "hand": [
+        "exchange",
+        "ledger",
+        "tax"
+      ],
+      "goals": {
+        "trust": 136,
+        "sail": 136
+      },
+      "slots": [
+        {
+          "id": "buoy",
+          "dir": 2,
+          "placed": -1,
+          "start": 0,
+          "end": 1,
+          "serial": 1,
+          "renewed": false
+        },
+        {
+          "id": "tower",
+          "dir": 1,
+          "placed": 0,
+          "start": 2,
+          "end": 4,
+          "serial": 2,
+          "renewed": false
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "operations": [
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "exchange",
+            "slot": 2,
+            "dir": 1
+          },
+          {
+            "type": "place",
+            "card": "ledger",
+            "slot": 3,
+            "dir": 1
+          },
+          {
+            "type": "place",
+            "card": "tax",
+            "slot": 4,
+            "dir": 1
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "pilot",
+            "slot": 0,
+            "dir": 0
+          },
+          {
+            "type": "place",
+            "card": "school",
+            "slot": 5,
+            "dir": 0
+          },
+          {
+            "type": "place",
+            "card": "market",
+            "slot": 6,
+            "dir": 0
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "fire",
+            "slot": 7,
+            "dir": 3
+          },
+          {
+            "type": "place",
+            "card": "warehouse",
+            "slot": 8,
+            "dir": 0
+          },
+          {
+            "type": "place",
+            "card": "fuel",
+            "slot": 9,
+            "dir": 1
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "ferry",
+            "slot": 10,
+            "dir": 0
+          },
+          {
+            "type": "place",
+            "card": "tower",
+            "slot": 11,
+            "dir": 2
+          },
+          {
+            "type": "retire",
+            "slot": 0
+          },
+          {
+            "type": "place",
+            "card": "clinic",
+            "slot": 0,
+            "dir": 0
+          }
+        ]
+      },
+      {
+        "type": "supply",
+        "newCard": "buoy",
+        "oldCard": "warehouse"
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "school",
+            "slot": 1,
+            "dir": 0
+          },
+          {
+            "type": "place",
+            "card": "ledger",
+            "slot": 2,
+            "dir": 1
+          },
+          {
+            "type": "renew",
+            "card": "exchange",
+            "slot": 11
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "renew",
+            "card": "fire",
+            "slot": 10
+          },
+          {
+            "type": "place",
+            "card": "ferry",
+            "slot": 3,
+            "dir": 0
+          },
+          {
+            "type": "place",
+            "card": "tower",
+            "slot": 4,
+            "dir": 2
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "clinic",
+            "slot": 0,
+            "dir": 3
+          },
+          {
+            "type": "renew",
+            "card": "fuel",
+            "slot": 4
+          },
+          {
+            "type": "place",
+            "card": "pilot",
+            "slot": 5,
+            "dir": 0
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "buoy",
+            "slot": 1,
+            "dir": 0
+          },
+          {
+            "type": "place",
+            "card": "tax",
+            "slot": 6,
+            "dir": 1
+          },
+          {
+            "type": "renew",
+            "card": "market",
+            "slot": 3
+          }
+        ]
+      },
+      {
+        "type": "supply",
+        "newCard": "dock",
+        "oldCard": "exchange"
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "dock",
+            "slot": 0,
+            "dir": 0
+          },
+          {
+            "type": "place",
+            "card": "ferry",
+            "slot": 2,
+            "dir": 0
+          },
+          {
+            "type": "renew",
+            "card": "market",
+            "slot": 5
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "tower",
+            "slot": 3,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "tax",
+            "slot": 4,
+            "dir": 1
+          },
+          {
+            "type": "place",
+            "card": "school",
+            "slot": 7,
+            "dir": 1
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "fuel",
+            "slot": 1,
+            "dir": 1
+          },
+          {
+            "type": "renew",
+            "card": "fire",
+            "slot": 2
+          },
+          {
+            "type": "renew",
+            "card": "ledger",
+            "slot": 3
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "pilot",
+            "slot": 0,
+            "dir": 0
+          },
+          {
+            "type": "place",
+            "card": "buoy",
+            "slot": 5,
+            "dir": 0
+          },
+          {
+            "type": "place",
+            "card": "clinic",
+            "slot": 6,
+            "dir": 3
+          }
+        ]
+      },
+      {
+        "type": "supply",
+        "newCard": "breakwater",
+        "oldCard": "fuel"
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "tower",
+            "slot": 2,
+            "dir": 2
+          },
+          {
+            "type": "renew",
+            "card": "fire",
+            "slot": 7
+          },
+          {
+            "type": "place",
+            "card": "school",
+            "slot": 3,
+            "dir": 0
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "renew",
+            "card": "dock",
+            "slot": 0
+          },
+          {
+            "type": "renew",
+            "card": "buoy",
+            "slot": 2
+          },
+          {
+            "type": "place",
+            "card": "tax",
+            "slot": 1,
+            "dir": 1
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "renew",
+            "card": "breakwater",
+            "slot": 3
+          },
+          {
+            "type": "place",
+            "card": "pilot",
+            "slot": 4,
+            "dir": 0
+          },
+          {
+            "type": "place",
+            "card": "clinic",
+            "slot": 5,
+            "dir": 2
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "ledger",
+            "slot": 0,
+            "dir": 1
+          },
+          {
+            "type": "place",
+            "card": "ferry",
+            "slot": 2,
+            "dir": 0
+          },
+          {
+            "type": "place",
+            "card": "market",
+            "slot": 6,
+            "dir": 1
+          }
+        ]
+      },
+      {
+        "type": "supply",
+        "newCard": "patrol",
+        "oldCard": "fire"
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "dock",
+            "slot": 3,
+            "dir": 0
+          },
+          {
+            "type": "place",
+            "card": "clinic",
+            "slot": 5,
+            "dir": 0
+          },
+          {
+            "type": "place",
+            "card": "breakwater",
+            "slot": 7,
+            "dir": 1
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "tower",
+            "slot": 1,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "pilot",
+            "slot": 4,
+            "dir": 0
+          },
+          {
+            "type": "renew",
+            "card": "buoy",
+            "slot": 2
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "school",
+            "slot": 8,
+            "dir": 0
+          },
+          {
+            "type": "place",
+            "card": "tax",
+            "slot": 9,
+            "dir": 2
+          },
+          {
+            "type": "renew",
+            "card": "patrol",
+            "slot": 1
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "ferry",
+            "slot": 0,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "ledger",
+            "slot": 2,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "market",
+            "slot": 3,
+            "dir": 0
+          }
+        ]
+      }
+    ],
+    "expected": {
+      "values": {
+        "money": 12,
+        "stock": 0,
+        "works": 56,
+        "trust": 340,
+        "order": 122,
+        "sail": 203
+      },
+      "result": {
+        "win": true,
+        "checks": [
+          {
+            "metric": "trust",
+            "goal": 136,
+            "value": 340,
+            "pass": true
+          },
+          {
+            "metric": "sail",
+            "goal": 136,
+            "value": 203,
+            "pass": true
+          }
+        ],
+        "day": 20
+      },
+      "day": 20,
+      "phase": "end"
+    }
+  },
+  {
+    "name": "trade-clear",
+    "config": {
+      "seed": "潮灯港-秋季基准-01",
+      "season": 1,
+      "difficulty": "medium",
+      "ruleset": "standard",
+      "campaign": false,
+      "route": "trade",
+      "targets": [
+        "money",
+        "stock"
+      ],
+      "deck": [
+        "clinic",
+        "fire",
+        "fuel",
+        "market",
+        "warehouse",
+        "tax",
+        "exchange",
+        "school",
+        "tower",
+        "ledger",
+        "ferry",
+        "pilot"
+      ]
+    },
+    "initial": {
+      "values": {
+        "money": 20,
+        "stock": 18,
+        "works": 13,
+        "trust": 13,
+        "order": 14,
+        "sail": 12
+      },
+      "hand": [
+        "exchange",
+        "ledger",
+        "tax"
+      ],
+      "goals": {
+        "money": 105,
+        "stock": 94
+      },
+      "slots": [
+        {
+          "id": "buoy",
+          "dir": 2,
+          "placed": -1,
+          "start": 0,
+          "end": 1,
+          "serial": 1,
+          "renewed": false
+        },
+        {
+          "id": "tower",
+          "dir": 1,
+          "placed": 0,
+          "start": 2,
+          "end": 4,
+          "serial": 2,
+          "renewed": false
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "operations": [
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "exchange",
+            "slot": 2,
+            "dir": 1
+          },
+          {
+            "type": "place",
+            "card": "ledger",
+            "slot": 3,
+            "dir": 0
+          },
+          {
+            "type": "place",
+            "card": "tax",
+            "slot": 4,
+            "dir": 0
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "pilot",
+            "slot": 0,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "school",
+            "slot": 5,
+            "dir": 1
+          },
+          {
+            "type": "place",
+            "card": "market",
+            "slot": 6,
+            "dir": 2
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "renew",
+            "card": "fire",
+            "slot": 4
+          },
+          {
+            "type": "place",
+            "card": "warehouse",
+            "slot": 7,
+            "dir": 1
+          },
+          {
+            "type": "place",
+            "card": "fuel",
+            "slot": 8,
+            "dir": 1
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "ferry",
+            "slot": 0,
+            "dir": 0
+          },
+          {
+            "type": "renew",
+            "card": "tower",
+            "slot": 2
+          },
+          {
+            "type": "place",
+            "card": "clinic",
+            "slot": 3,
+            "dir": 2
+          }
+        ]
+      },
+      {
+        "type": "supply",
+        "newCard": "merchant",
+        "oldCard": "fire"
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "renew",
+            "card": "school",
+            "slot": 8
+          },
+          {
+            "type": "place",
+            "card": "ledger",
+            "slot": 1,
+            "dir": 0
+          },
+          {
+            "type": "place",
+            "card": "exchange",
+            "slot": 4,
+            "dir": 2
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "merchant",
+            "slot": 2,
+            "dir": 2
+          },
+          {
+            "type": "renew",
+            "card": "ferry",
+            "slot": 0
+          },
+          {
+            "type": "renew",
+            "card": "tower",
+            "slot": 7
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "clinic",
+            "slot": 3,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "fuel",
+            "slot": 4,
+            "dir": 0
+          },
+          {
+            "type": "renew",
+            "card": "pilot",
+            "slot": 1
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "warehouse",
+            "slot": 0,
+            "dir": 1
+          },
+          {
+            "type": "place",
+            "card": "tax",
+            "slot": 2,
+            "dir": 0
+          },
+          {
+            "type": "place",
+            "card": "market",
+            "slot": 5,
+            "dir": 2
+          }
+        ]
+      },
+      {
+        "type": "supply",
+        "newCard": "coldstore",
+        "oldCard": "school"
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "exchange",
+            "slot": 1,
+            "dir": 2
+          },
+          {
+            "type": "renew",
+            "card": "ferry",
+            "slot": 5
+          },
+          {
+            "type": "place",
+            "card": "market",
+            "slot": 3,
+            "dir": 2
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "renew",
+            "card": "tower",
+            "slot": 4
+          },
+          {
+            "type": "place",
+            "card": "tax",
+            "slot": 6,
+            "dir": 0
+          },
+          {
+            "type": "place",
+            "card": "coldstore",
+            "slot": 7,
+            "dir": 1
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "fuel",
+            "slot": 1,
+            "dir": 1
+          },
+          {
+            "type": "place",
+            "card": "merchant",
+            "slot": 2,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "ledger",
+            "slot": 3,
+            "dir": 0
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "renew",
+            "card": "pilot",
+            "slot": 2
+          },
+          {
+            "type": "place",
+            "card": "warehouse",
+            "slot": 0,
+            "dir": 2
+          },
+          {
+            "type": "renew",
+            "card": "clinic",
+            "slot": 6
+          }
+        ]
+      },
+      {
+        "type": "supply",
+        "newCard": "grain",
+        "oldCard": "ferry"
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "renew",
+            "card": "tower",
+            "slot": 1
+          },
+          {
+            "type": "place",
+            "card": "merchant",
+            "slot": 4,
+            "dir": 1
+          },
+          {
+            "type": "place",
+            "card": "coldstore",
+            "slot": 5,
+            "dir": 2
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "exchange",
+            "slot": 0,
+            "dir": 1
+          },
+          {
+            "type": "place",
+            "card": "warehouse",
+            "slot": 2,
+            "dir": 3
+          },
+          {
+            "type": "place",
+            "card": "tax",
+            "slot": 3,
+            "dir": 0
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "fuel",
+            "slot": 1,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "pilot",
+            "slot": 5,
+            "dir": 0
+          },
+          {
+            "type": "renew",
+            "card": "clinic",
+            "slot": 2
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "ledger",
+            "slot": 6,
+            "dir": 0
+          },
+          {
+            "type": "place",
+            "card": "grain",
+            "slot": 7,
+            "dir": 1
+          },
+          {
+            "type": "renew",
+            "card": "market",
+            "slot": 4
+          }
+        ]
+      },
+      {
+        "type": "supply",
+        "newCard": null,
+        "oldCard": null
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "exchange",
+            "slot": 1,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "clinic",
+            "slot": 2,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "fuel",
+            "slot": 3,
+            "dir": 0
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "renew",
+            "card": "tower",
+            "slot": 6
+          },
+          {
+            "type": "renew",
+            "card": "pilot",
+            "slot": 7
+          },
+          {
+            "type": "place",
+            "card": "warehouse",
+            "slot": 0,
+            "dir": 1
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "coldstore",
+            "slot": 1,
+            "dir": 1
+          },
+          {
+            "type": "place",
+            "card": "tax",
+            "slot": 2,
+            "dir": 0
+          },
+          {
+            "type": "place",
+            "card": "merchant",
+            "slot": 4,
+            "dir": 2
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "grain",
+            "slot": 5,
+            "dir": 1
+          },
+          {
+            "type": "place",
+            "card": "ledger",
+            "slot": 6,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "market",
+            "slot": 7,
+            "dir": 2
+          }
+        ]
+      }
+    ],
+    "expected": {
+      "values": {
+        "money": 125,
+        "stock": 143,
+        "works": 57,
+        "trust": 106,
+        "order": 140,
+        "sail": 43
+      },
+      "result": {
+        "win": true,
+        "checks": [
+          {
+            "metric": "money",
+            "goal": 105,
+            "value": 125,
+            "pass": true
+          },
+          {
+            "metric": "stock",
+            "goal": 94,
+            "value": 143,
+            "pass": true
+          }
+        ],
+        "day": 20
+      },
+      "day": 20,
+      "phase": "end"
+    }
+  },
+  {
+    "name": "failure",
+    "config": {
+      "seed": "潮灯港-秋季基准-01",
+      "season": 1,
+      "difficulty": "medium",
+      "ruleset": "standard",
+      "campaign": false,
+      "route": "service",
+      "targets": [
+        "trust",
+        "sail"
+      ],
+      "deck": [
+        "clinic",
+        "fire",
+        "fuel",
+        "market",
+        "warehouse",
+        "tax",
+        "exchange",
+        "school",
+        "tower",
+        "ledger",
+        "ferry",
+        "pilot"
+      ]
+    },
+    "initial": {
+      "values": {
+        "money": 20,
+        "stock": 18,
+        "works": 13,
+        "trust": 13,
+        "order": 14,
+        "sail": 12
+      },
+      "hand": [
+        "exchange",
+        "ledger",
+        "tax"
+      ],
+      "goals": {
+        "trust": 136,
+        "sail": 136
+      },
+      "slots": [
+        {
+          "id": "buoy",
+          "dir": 2,
+          "placed": -1,
+          "start": 0,
+          "end": 1,
+          "serial": 1,
+          "renewed": false
+        },
+        {
+          "id": "tower",
+          "dir": 1,
+          "placed": 0,
+          "start": 2,
+          "end": 4,
+          "serial": 2,
+          "renewed": false
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "operations": [
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "exchange",
+            "slot": 2,
+            "dir": 3
+          },
+          {
+            "type": "place",
+            "card": "ledger",
+            "slot": 3,
+            "dir": 0
+          },
+          {
+            "type": "place",
+            "card": "tax",
+            "slot": 4,
+            "dir": 2
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "pilot",
+            "slot": 0,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "school",
+            "slot": 5,
+            "dir": 3
+          },
+          {
+            "type": "place",
+            "card": "market",
+            "slot": 6,
+            "dir": 3
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "renew",
+            "card": "fire",
+            "slot": 3
+          },
+          {
+            "type": "place",
+            "card": "warehouse",
+            "slot": 2,
+            "dir": 3
+          },
+          {
+            "type": "place",
+            "card": "fuel",
+            "slot": 4,
+            "dir": 0
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "ferry",
+            "slot": 0,
+            "dir": 3
+          },
+          {
+            "type": "place",
+            "card": "tower",
+            "slot": 5,
+            "dir": 2
+          },
+          {
+            "type": "renew",
+            "card": "clinic",
+            "slot": 2
+          }
+        ]
+      },
+      {
+        "type": "supply",
+        "newCard": "buoy",
+        "oldCard": "warehouse"
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "school",
+            "slot": 1,
+            "dir": 0
+          },
+          {
+            "type": "place",
+            "card": "ledger",
+            "slot": 3,
+            "dir": 2
+          },
+          {
+            "type": "renew",
+            "card": "exchange",
+            "slot": 5
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "fire",
+            "slot": 2,
+            "dir": 0
+          },
+          {
+            "type": "renew",
+            "card": "ferry",
+            "slot": 3
+          },
+          {
+            "type": "renew",
+            "card": "tower",
+            "slot": 0
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "clinic",
+            "slot": 4,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "fuel",
+            "slot": 5,
+            "dir": 2
+          },
+          {
+            "type": "renew",
+            "card": "pilot",
+            "slot": 1
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "renew",
+            "card": "buoy",
+            "slot": 4
+          },
+          {
+            "type": "place",
+            "card": "tax",
+            "slot": 0,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "market",
+            "slot": 3,
+            "dir": 1
+          }
+        ]
+      },
+      {
+        "type": "supply",
+        "newCard": "dock",
+        "oldCard": "exchange"
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "dock",
+            "slot": 1,
+            "dir": 0
+          },
+          {
+            "type": "place",
+            "card": "ferry",
+            "slot": 2,
+            "dir": 1
+          },
+          {
+            "type": "place",
+            "card": "market",
+            "slot": 5,
+            "dir": 3
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "tower",
+            "slot": 0,
+            "dir": 1
+          },
+          {
+            "type": "place",
+            "card": "tax",
+            "slot": 4,
+            "dir": 1
+          },
+          {
+            "type": "place",
+            "card": "school",
+            "slot": 6,
+            "dir": 2
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "fuel",
+            "slot": 7,
+            "dir": 2
+          },
+          {
+            "type": "renew",
+            "card": "fire",
+            "slot": 1
+          },
+          {
+            "type": "renew",
+            "card": "ledger",
+            "slot": 3
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "pilot",
+            "slot": 5,
+            "dir": 0
+          },
+          {
+            "type": "place",
+            "card": "buoy",
+            "slot": 6,
+            "dir": 1
+          },
+          {
+            "type": "place",
+            "card": "clinic",
+            "slot": 8,
+            "dir": 2
+          }
+        ]
+      },
+      {
+        "type": "supply",
+        "newCard": "breakwater",
+        "oldCard": "fuel"
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "renew",
+            "card": "tower",
+            "slot": 8
+          },
+          {
+            "type": "place",
+            "card": "fire",
+            "slot": 1,
+            "dir": 1
+          },
+          {
+            "type": "place",
+            "card": "school",
+            "slot": 2,
+            "dir": 1
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "renew",
+            "card": "dock",
+            "slot": 5
+          },
+          {
+            "type": "place",
+            "card": "buoy",
+            "slot": 0,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "tax",
+            "slot": 3,
+            "dir": 0
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "breakwater",
+            "slot": 4,
+            "dir": 3
+          },
+          {
+            "type": "place",
+            "card": "pilot",
+            "slot": 7,
+            "dir": 0
+          },
+          {
+            "type": "renew",
+            "card": "clinic",
+            "slot": 6
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "renew",
+            "card": "ledger",
+            "slot": 2
+          },
+          {
+            "type": "place",
+            "card": "ferry",
+            "slot": 0,
+            "dir": 3
+          },
+          {
+            "type": "place",
+            "card": "market",
+            "slot": 5,
+            "dir": 0
+          }
+        ]
+      },
+      {
+        "type": "supply",
+        "newCard": "patrol",
+        "oldCard": "fire"
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "dock",
+            "slot": 1,
+            "dir": 3
+          },
+          {
+            "type": "place",
+            "card": "clinic",
+            "slot": 3,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "breakwater",
+            "slot": 4,
+            "dir": 2
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "renew",
+            "card": "tower",
+            "slot": 4
+          },
+          {
+            "type": "renew",
+            "card": "pilot",
+            "slot": 5
+          },
+          {
+            "type": "place",
+            "card": "buoy",
+            "slot": 2,
+            "dir": 3
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "school",
+            "slot": 0,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "tax",
+            "slot": 1,
+            "dir": 3
+          },
+          {
+            "type": "place",
+            "card": "patrol",
+            "slot": 3,
+            "dir": 2
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "renew",
+            "card": "ferry",
+            "slot": 1
+          },
+          {
+            "type": "place",
+            "card": "ledger",
+            "slot": 2,
+            "dir": 1
+          },
+          {
+            "type": "place",
+            "card": "market",
+            "slot": 4,
+            "dir": 3
+          }
+        ]
+      }
+    ],
+    "expected": {
+      "values": {
+        "money": 22,
+        "stock": 0,
+        "works": 87,
+        "trust": 214,
+        "order": 142,
+        "sail": 104
+      },
+      "result": {
+        "win": false,
+        "checks": [
+          {
+            "metric": "trust",
+            "goal": 136,
+            "value": 214,
+            "pass": true
+          },
+          {
+            "metric": "sail",
+            "goal": 136,
+            "value": 104,
+            "pass": false
+          }
+        ],
+        "day": 20
+      },
+      "day": 20,
+      "phase": "end"
+    }
+  },
+  {
+    "name": "failure-restart",
+    "config": {
+      "seed": "潮灯港-秋季基准-01",
+      "season": 1,
+      "difficulty": "medium",
+      "ruleset": "standard",
+      "campaign": false,
+      "route": "service",
+      "targets": [
+        "trust",
+        "sail"
+      ],
+      "deck": [
+        "clinic",
+        "fire",
+        "fuel",
+        "market",
+        "warehouse",
+        "tax",
+        "exchange",
+        "school",
+        "tower",
+        "ledger",
+        "ferry",
+        "pilot"
+      ]
+    },
+    "initial": {
+      "values": {
+        "money": 20,
+        "stock": 18,
+        "works": 13,
+        "trust": 13,
+        "order": 14,
+        "sail": 12
+      },
+      "hand": [
+        "exchange",
+        "ledger",
+        "tax"
+      ],
+      "goals": {
+        "trust": 136,
+        "sail": 136
+      },
+      "slots": [
+        {
+          "id": "buoy",
+          "dir": 2,
+          "placed": -1,
+          "start": 0,
+          "end": 1,
+          "serial": 1,
+          "renewed": false
+        },
+        {
+          "id": "tower",
+          "dir": 1,
+          "placed": 0,
+          "start": 2,
+          "end": 4,
+          "serial": 2,
+          "renewed": false
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "operations": [
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "exchange",
+            "slot": 2,
+            "dir": 3
+          },
+          {
+            "type": "place",
+            "card": "ledger",
+            "slot": 3,
+            "dir": 0
+          },
+          {
+            "type": "place",
+            "card": "tax",
+            "slot": 4,
+            "dir": 2
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "pilot",
+            "slot": 0,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "school",
+            "slot": 5,
+            "dir": 3
+          },
+          {
+            "type": "place",
+            "card": "market",
+            "slot": 6,
+            "dir": 3
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "renew",
+            "card": "fire",
+            "slot": 3
+          },
+          {
+            "type": "place",
+            "card": "warehouse",
+            "slot": 2,
+            "dir": 3
+          },
+          {
+            "type": "place",
+            "card": "fuel",
+            "slot": 4,
+            "dir": 0
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "ferry",
+            "slot": 0,
+            "dir": 3
+          },
+          {
+            "type": "place",
+            "card": "tower",
+            "slot": 5,
+            "dir": 2
+          },
+          {
+            "type": "renew",
+            "card": "clinic",
+            "slot": 2
+          }
+        ]
+      },
+      {
+        "type": "supply",
+        "newCard": "buoy",
+        "oldCard": "warehouse"
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "school",
+            "slot": 1,
+            "dir": 0
+          },
+          {
+            "type": "place",
+            "card": "ledger",
+            "slot": 3,
+            "dir": 2
+          },
+          {
+            "type": "renew",
+            "card": "exchange",
+            "slot": 5
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "fire",
+            "slot": 2,
+            "dir": 0
+          },
+          {
+            "type": "renew",
+            "card": "ferry",
+            "slot": 3
+          },
+          {
+            "type": "renew",
+            "card": "tower",
+            "slot": 0
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "clinic",
+            "slot": 4,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "fuel",
+            "slot": 5,
+            "dir": 2
+          },
+          {
+            "type": "renew",
+            "card": "pilot",
+            "slot": 1
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "renew",
+            "card": "buoy",
+            "slot": 4
+          },
+          {
+            "type": "place",
+            "card": "tax",
+            "slot": 0,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "market",
+            "slot": 3,
+            "dir": 1
+          }
+        ]
+      },
+      {
+        "type": "supply",
+        "newCard": "dock",
+        "oldCard": "exchange"
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "dock",
+            "slot": 1,
+            "dir": 0
+          },
+          {
+            "type": "place",
+            "card": "ferry",
+            "slot": 2,
+            "dir": 1
+          },
+          {
+            "type": "place",
+            "card": "market",
+            "slot": 5,
+            "dir": 3
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "tower",
+            "slot": 0,
+            "dir": 1
+          },
+          {
+            "type": "place",
+            "card": "tax",
+            "slot": 4,
+            "dir": 1
+          },
+          {
+            "type": "place",
+            "card": "school",
+            "slot": 6,
+            "dir": 2
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "fuel",
+            "slot": 7,
+            "dir": 2
+          },
+          {
+            "type": "renew",
+            "card": "fire",
+            "slot": 1
+          },
+          {
+            "type": "renew",
+            "card": "ledger",
+            "slot": 3
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "pilot",
+            "slot": 5,
+            "dir": 0
+          },
+          {
+            "type": "place",
+            "card": "buoy",
+            "slot": 6,
+            "dir": 1
+          },
+          {
+            "type": "place",
+            "card": "clinic",
+            "slot": 8,
+            "dir": 2
+          }
+        ]
+      },
+      {
+        "type": "supply",
+        "newCard": "breakwater",
+        "oldCard": "fuel"
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "renew",
+            "card": "tower",
+            "slot": 8
+          },
+          {
+            "type": "place",
+            "card": "fire",
+            "slot": 1,
+            "dir": 1
+          },
+          {
+            "type": "place",
+            "card": "school",
+            "slot": 2,
+            "dir": 1
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "renew",
+            "card": "dock",
+            "slot": 5
+          },
+          {
+            "type": "place",
+            "card": "buoy",
+            "slot": 0,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "tax",
+            "slot": 3,
+            "dir": 0
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "breakwater",
+            "slot": 4,
+            "dir": 3
+          },
+          {
+            "type": "place",
+            "card": "pilot",
+            "slot": 7,
+            "dir": 0
+          },
+          {
+            "type": "renew",
+            "card": "clinic",
+            "slot": 6
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "renew",
+            "card": "ledger",
+            "slot": 2
+          },
+          {
+            "type": "place",
+            "card": "ferry",
+            "slot": 0,
+            "dir": 3
+          },
+          {
+            "type": "place",
+            "card": "market",
+            "slot": 5,
+            "dir": 0
+          }
+        ]
+      },
+      {
+        "type": "supply",
+        "newCard": "patrol",
+        "oldCard": "fire"
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "dock",
+            "slot": 1,
+            "dir": 3
+          },
+          {
+            "type": "place",
+            "card": "clinic",
+            "slot": 3,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "breakwater",
+            "slot": 4,
+            "dir": 2
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "renew",
+            "card": "tower",
+            "slot": 4
+          },
+          {
+            "type": "renew",
+            "card": "pilot",
+            "slot": 5
+          },
+          {
+            "type": "place",
+            "card": "buoy",
+            "slot": 2,
+            "dir": 3
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "school",
+            "slot": 0,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "tax",
+            "slot": 1,
+            "dir": 3
+          },
+          {
+            "type": "place",
+            "card": "patrol",
+            "slot": 3,
+            "dir": 2
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "renew",
+            "card": "ferry",
+            "slot": 1
+          },
+          {
+            "type": "place",
+            "card": "ledger",
+            "slot": 2,
+            "dir": 1
+          },
+          {
+            "type": "place",
+            "card": "market",
+            "slot": 4,
+            "dir": 3
+          }
+        ]
+      },
+      {
+        "type": "restart"
+      }
+    ],
+    "expected": {
+      "values": {
+        "money": 20,
+        "stock": 18,
+        "works": 13,
+        "trust": 13,
+        "order": 14,
+        "sail": 12
+      },
+      "result": null,
+      "day": 1,
+      "phase": "plan"
+    }
+  },
+  {
+    "name": "service-decision-win",
+    "config": {
+      "seed": "潮灯港-秋季基准-03",
+      "season": 1,
+      "difficulty": "medium",
+      "ruleset": "standard",
+      "campaign": false,
+      "route": "service",
+      "targets": [
+        "trust",
+        "sail"
+      ],
+      "deck": [
+        "merchant",
+        "exchange",
+        "clinic",
+        "market",
+        "breakwater",
+        "tower",
+        "fuel",
+        "rescue",
+        "ferry",
+        "grain",
+        "pilot",
+        "patrol"
+      ]
+    },
+    "initial": {
+      "values": {
+        "money": 20,
+        "stock": 18,
+        "works": 13,
+        "trust": 13,
+        "order": 14,
+        "sail": 12
+      },
+      "hand": [
+        "breakwater",
+        "clinic",
+        "fuel"
+      ],
+      "goals": {
+        "trust": 136,
+        "sail": 136
+      },
+      "slots": [
+        {
+          "id": "buoy",
+          "dir": 2,
+          "placed": -1,
+          "start": 0,
+          "end": 1,
+          "serial": 1,
+          "renewed": false
+        },
+        {
+          "id": "tower",
+          "dir": 1,
+          "placed": 0,
+          "start": 2,
+          "end": 4,
+          "serial": 2,
+          "renewed": false
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "operations": [
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "breakwater",
+            "slot": 2,
+            "dir": 0
+          },
+          {
+            "type": "place",
+            "card": "clinic",
+            "slot": 3,
+            "dir": 1
+          },
+          {
+            "type": "place",
+            "card": "fuel",
+            "slot": 4,
+            "dir": 1
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "ferry",
+            "slot": 0,
+            "dir": 1
+          },
+          {
+            "type": "place",
+            "card": "market",
+            "slot": 5,
+            "dir": 3
+          },
+          {
+            "type": "place",
+            "card": "merchant",
+            "slot": 6,
+            "dir": 0
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "rescue",
+            "slot": 7,
+            "dir": 1
+          },
+          {
+            "type": "renew",
+            "card": "grain",
+            "slot": 4
+          },
+          {
+            "type": "place",
+            "card": "patrol",
+            "slot": 8,
+            "dir": 2
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "renew",
+            "card": "pilot",
+            "slot": 2
+          },
+          {
+            "type": "renew",
+            "card": "exchange",
+            "slot": 1
+          },
+          {
+            "type": "place",
+            "card": "tower",
+            "slot": 9,
+            "dir": 2
+          }
+        ]
+      },
+      {
+        "type": "supply",
+        "newCard": "buoy",
+        "oldCard": "exchange"
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "market",
+            "slot": 3,
+            "dir": 0
+          },
+          {
+            "type": "place",
+            "card": "breakwater",
+            "slot": 4,
+            "dir": 0
+          },
+          {
+            "type": "renew",
+            "card": "clinic",
+            "slot": 9
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "grain",
+            "slot": 0,
+            "dir": 0
+          },
+          {
+            "type": "place",
+            "card": "tower",
+            "slot": 1,
+            "dir": 2
+          },
+          {
+            "type": "renew",
+            "card": "buoy",
+            "slot": 7
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "fuel",
+            "slot": 2,
+            "dir": 1
+          },
+          {
+            "type": "place",
+            "card": "rescue",
+            "slot": 5,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "patrol",
+            "slot": 6,
+            "dir": 0
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "pilot",
+            "slot": 1,
+            "dir": 0
+          },
+          {
+            "type": "place",
+            "card": "merchant",
+            "slot": 3,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "ferry",
+            "slot": 7,
+            "dir": 2
+          }
+        ]
+      },
+      {
+        "type": "supply",
+        "newCard": "coldstore",
+        "oldCard": "fuel"
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "renew",
+            "card": "pilot",
+            "slot": 2
+          },
+          {
+            "type": "place",
+            "card": "breakwater",
+            "slot": 4,
+            "dir": 2
+          },
+          {
+            "type": "renew",
+            "card": "clinic",
+            "slot": 3
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "tower",
+            "slot": 0,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "grain",
+            "slot": 5,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "buoy",
+            "slot": 6,
+            "dir": 3
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "merchant",
+            "slot": 1,
+            "dir": 0
+          },
+          {
+            "type": "renew",
+            "card": "rescue",
+            "slot": 6
+          },
+          {
+            "type": "renew",
+            "card": "market",
+            "slot": 0
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "ferry",
+            "slot": 2,
+            "dir": 1
+          },
+          {
+            "type": "place",
+            "card": "coldstore",
+            "slot": 3,
+            "dir": 0
+          },
+          {
+            "type": "place",
+            "card": "patrol",
+            "slot": 4,
+            "dir": 2
+          }
+        ]
+      },
+      {
+        "type": "supply",
+        "newCard": "tax",
+        "oldCard": "merchant"
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "tax",
+            "slot": 0,
+            "dir": 3
+          },
+          {
+            "type": "place",
+            "card": "ferry",
+            "slot": 5,
+            "dir": 0
+          },
+          {
+            "type": "place",
+            "card": "rescue",
+            "slot": 6,
+            "dir": 1
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "tower",
+            "slot": 4,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "clinic",
+            "slot": 7,
+            "dir": 3
+          },
+          {
+            "type": "place",
+            "card": "market",
+            "slot": 8,
+            "dir": 2
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "renew",
+            "card": "coldstore",
+            "slot": 1
+          },
+          {
+            "type": "place",
+            "card": "patrol",
+            "slot": 0,
+            "dir": 3
+          },
+          {
+            "type": "renew",
+            "card": "pilot",
+            "slot": 8
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "breakwater",
+            "slot": 2,
+            "dir": 1
+          },
+          {
+            "type": "place",
+            "card": "buoy",
+            "slot": 3,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "grain",
+            "slot": 4,
+            "dir": 1
+          }
+        ]
+      },
+      {
+        "type": "supply",
+        "newCard": "ledger",
+        "oldCard": "coldstore"
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "tax",
+            "slot": 0,
+            "dir": 3
+          },
+          {
+            "type": "place",
+            "card": "grain",
+            "slot": 1,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "pilot",
+            "slot": 5,
+            "dir": 2
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "breakwater",
+            "slot": 3,
+            "dir": 1
+          },
+          {
+            "type": "renew",
+            "card": "patrol",
+            "slot": 5
+          },
+          {
+            "type": "place",
+            "card": "clinic",
+            "slot": 6,
+            "dir": 3
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "rescue",
+            "slot": 0,
+            "dir": 1
+          },
+          {
+            "type": "place",
+            "card": "tower",
+            "slot": 1,
+            "dir": 0
+          },
+          {
+            "type": "place",
+            "card": "ferry",
+            "slot": 2,
+            "dir": 3
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "renew",
+            "card": "buoy",
+            "slot": 3
+          },
+          {
+            "type": "place",
+            "card": "ledger",
+            "slot": 4,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "market",
+            "slot": 5,
+            "dir": 3
+          }
+        ]
+      }
+    ],
+    "expected": {
+      "values": {
+        "money": 26,
+        "stock": 31,
+        "works": 102,
+        "trust": 145,
+        "order": 131,
+        "sail": 141
+      },
+      "result": {
+        "win": true,
+        "checks": [
+          {
+            "metric": "trust",
+            "goal": 136,
+            "value": 145,
+            "pass": true
+          },
+          {
+            "metric": "sail",
+            "goal": 136,
+            "value": 141,
+            "pass": true
+          }
+        ],
+        "day": 20
+      },
+      "day": 20,
+      "phase": "end"
+    }
+  },
+  {
+    "name": "service-decision-lose",
+    "config": {
+      "seed": "潮灯港-秋季基准-03",
+      "season": 1,
+      "difficulty": "medium",
+      "ruleset": "standard",
+      "campaign": false,
+      "route": "service",
+      "targets": [
+        "trust",
+        "sail"
+      ],
+      "deck": [
+        "merchant",
+        "exchange",
+        "clinic",
+        "market",
+        "breakwater",
+        "tower",
+        "fuel",
+        "rescue",
+        "ferry",
+        "grain",
+        "pilot",
+        "patrol"
+      ]
+    },
+    "initial": {
+      "values": {
+        "money": 20,
+        "stock": 18,
+        "works": 13,
+        "trust": 13,
+        "order": 14,
+        "sail": 12
+      },
+      "hand": [
+        "breakwater",
+        "clinic",
+        "fuel"
+      ],
+      "goals": {
+        "trust": 136,
+        "sail": 136
+      },
+      "slots": [
+        {
+          "id": "buoy",
+          "dir": 2,
+          "placed": -1,
+          "start": 0,
+          "end": 1,
+          "serial": 1,
+          "renewed": false
+        },
+        {
+          "id": "tower",
+          "dir": 1,
+          "placed": 0,
+          "start": 2,
+          "end": 4,
+          "serial": 2,
+          "renewed": false
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "operations": [
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "breakwater",
+            "slot": 2,
+            "dir": 0
+          },
+          {
+            "type": "place",
+            "card": "clinic",
+            "slot": 3,
+            "dir": 1
+          },
+          {
+            "type": "place",
+            "card": "fuel",
+            "slot": 4,
+            "dir": 1
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "ferry",
+            "slot": 0,
+            "dir": 1
+          },
+          {
+            "type": "place",
+            "card": "market",
+            "slot": 5,
+            "dir": 3
+          },
+          {
+            "type": "place",
+            "card": "merchant",
+            "slot": 6,
+            "dir": 0
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "rescue",
+            "slot": 7,
+            "dir": 1
+          },
+          {
+            "type": "renew",
+            "card": "grain",
+            "slot": 4
+          },
+          {
+            "type": "place",
+            "card": "patrol",
+            "slot": 8,
+            "dir": 2
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "renew",
+            "card": "pilot",
+            "slot": 2
+          },
+          {
+            "type": "renew",
+            "card": "exchange",
+            "slot": 1
+          },
+          {
+            "type": "place",
+            "card": "tower",
+            "slot": 9,
+            "dir": 2
+          }
+        ]
+      },
+      {
+        "type": "supply",
+        "newCard": "buoy",
+        "oldCard": "exchange"
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "market",
+            "slot": 3,
+            "dir": 0
+          },
+          {
+            "type": "place",
+            "card": "breakwater",
+            "slot": 4,
+            "dir": 0
+          },
+          {
+            "type": "renew",
+            "card": "clinic",
+            "slot": 9
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "grain",
+            "slot": 0,
+            "dir": 0
+          },
+          {
+            "type": "place",
+            "card": "tower",
+            "slot": 1,
+            "dir": 2
+          },
+          {
+            "type": "renew",
+            "card": "buoy",
+            "slot": 7
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "fuel",
+            "slot": 2,
+            "dir": 1
+          },
+          {
+            "type": "place",
+            "card": "rescue",
+            "slot": 5,
+            "dir": 3
+          },
+          {
+            "type": "place",
+            "card": "patrol",
+            "slot": 6,
+            "dir": 0
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "pilot",
+            "slot": 1,
+            "dir": 0
+          },
+          {
+            "type": "place",
+            "card": "merchant",
+            "slot": 3,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "ferry",
+            "slot": 7,
+            "dir": 2
+          }
+        ]
+      },
+      {
+        "type": "supply",
+        "newCard": "coldstore",
+        "oldCard": "fuel"
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "renew",
+            "card": "pilot",
+            "slot": 2
+          },
+          {
+            "type": "place",
+            "card": "breakwater",
+            "slot": 4,
+            "dir": 2
+          },
+          {
+            "type": "renew",
+            "card": "clinic",
+            "slot": 3
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "tower",
+            "slot": 0,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "grain",
+            "slot": 5,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "buoy",
+            "slot": 6,
+            "dir": 3
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "merchant",
+            "slot": 1,
+            "dir": 0
+          },
+          {
+            "type": "renew",
+            "card": "rescue",
+            "slot": 6
+          },
+          {
+            "type": "renew",
+            "card": "market",
+            "slot": 0
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "ferry",
+            "slot": 2,
+            "dir": 1
+          },
+          {
+            "type": "place",
+            "card": "coldstore",
+            "slot": 3,
+            "dir": 0
+          },
+          {
+            "type": "place",
+            "card": "patrol",
+            "slot": 4,
+            "dir": 2
+          }
+        ]
+      },
+      {
+        "type": "supply",
+        "newCard": "tax",
+        "oldCard": "merchant"
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "tax",
+            "slot": 0,
+            "dir": 3
+          },
+          {
+            "type": "place",
+            "card": "ferry",
+            "slot": 5,
+            "dir": 0
+          },
+          {
+            "type": "place",
+            "card": "rescue",
+            "slot": 6,
+            "dir": 1
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "tower",
+            "slot": 4,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "clinic",
+            "slot": 7,
+            "dir": 3
+          },
+          {
+            "type": "place",
+            "card": "market",
+            "slot": 8,
+            "dir": 2
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "renew",
+            "card": "coldstore",
+            "slot": 1
+          },
+          {
+            "type": "place",
+            "card": "patrol",
+            "slot": 0,
+            "dir": 3
+          },
+          {
+            "type": "renew",
+            "card": "pilot",
+            "slot": 8
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "breakwater",
+            "slot": 2,
+            "dir": 1
+          },
+          {
+            "type": "place",
+            "card": "buoy",
+            "slot": 3,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "grain",
+            "slot": 4,
+            "dir": 1
+          }
+        ]
+      },
+      {
+        "type": "supply",
+        "newCard": "ledger",
+        "oldCard": "coldstore"
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "tax",
+            "slot": 0,
+            "dir": 3
+          },
+          {
+            "type": "place",
+            "card": "grain",
+            "slot": 1,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "pilot",
+            "slot": 5,
+            "dir": 2
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "breakwater",
+            "slot": 3,
+            "dir": 1
+          },
+          {
+            "type": "renew",
+            "card": "patrol",
+            "slot": 5
+          },
+          {
+            "type": "place",
+            "card": "clinic",
+            "slot": 6,
+            "dir": 3
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "rescue",
+            "slot": 0,
+            "dir": 1
+          },
+          {
+            "type": "place",
+            "card": "tower",
+            "slot": 1,
+            "dir": 0
+          },
+          {
+            "type": "place",
+            "card": "ferry",
+            "slot": 2,
+            "dir": 3
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "renew",
+            "card": "buoy",
+            "slot": 3
+          },
+          {
+            "type": "place",
+            "card": "ledger",
+            "slot": 4,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "market",
+            "slot": 5,
+            "dir": 3
+          }
+        ]
+      }
+    ],
+    "expected": {
+      "values": {
+        "money": 26,
+        "stock": 29,
+        "works": 104,
+        "trust": 151,
+        "order": 127,
+        "sail": 132
+      },
+      "result": {
+        "win": false,
+        "checks": [
+          {
+            "metric": "trust",
+            "goal": 136,
+            "value": 151,
+            "pass": true
+          },
+          {
+            "metric": "sail",
+            "goal": 136,
+            "value": 132,
+            "pass": false
+          }
+        ],
+        "day": 20
+      },
+      "day": 20,
+      "phase": "end"
+    }
+  },
+  {
+    "name": "trade-decision-win",
+    "config": {
+      "seed": "潮灯港-秋季基准-15",
+      "season": 1,
+      "difficulty": "medium",
+      "ruleset": "standard",
+      "campaign": false,
+      "route": "trade",
+      "targets": [
+        "money",
+        "stock"
+      ],
+      "deck": [
+        "school",
+        "patrol",
+        "coldstore",
+        "market",
+        "tower",
+        "buoy",
+        "grain",
+        "ferry",
+        "ledger",
+        "exchange",
+        "merchant",
+        "rescue"
+      ]
+    },
+    "initial": {
+      "values": {
+        "money": 20,
+        "stock": 18,
+        "works": 13,
+        "trust": 13,
+        "order": 14,
+        "sail": 12
+      },
+      "hand": [
+        "coldstore",
+        "tower",
+        "market"
+      ],
+      "goals": {
+        "money": 105,
+        "stock": 94
+      },
+      "slots": [
+        {
+          "id": "buoy",
+          "dir": 2,
+          "placed": -1,
+          "start": 0,
+          "end": 1,
+          "serial": 1,
+          "renewed": false
+        },
+        {
+          "id": "tower",
+          "dir": 1,
+          "placed": 0,
+          "start": 2,
+          "end": 4,
+          "serial": 2,
+          "renewed": false
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "operations": [
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "coldstore",
+            "slot": 2,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "tower",
+            "slot": 3,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "market",
+            "slot": 4,
+            "dir": 2
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "ferry",
+            "slot": 0,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "merchant",
+            "slot": 5,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "patrol",
+            "slot": 6,
+            "dir": 2
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "ledger",
+            "slot": 2,
+            "dir": 2
+          },
+          {
+            "type": "renew",
+            "card": "school",
+            "slot": 0
+          },
+          {
+            "type": "place",
+            "card": "rescue",
+            "slot": 3,
+            "dir": 2
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "grain",
+            "slot": 4,
+            "dir": 1
+          },
+          {
+            "type": "place",
+            "card": "buoy",
+            "slot": 5,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "exchange",
+            "slot": 6,
+            "dir": 2
+          }
+        ]
+      },
+      {
+        "type": "supply",
+        "newCard": "tax",
+        "oldCard": "school"
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "exchange",
+            "slot": 0,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "grain",
+            "slot": 1,
+            "dir": 1
+          },
+          {
+            "type": "place",
+            "card": "tower",
+            "slot": 2,
+            "dir": 2
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "ferry",
+            "slot": 3,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "merchant",
+            "slot": 5,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "patrol",
+            "slot": 6,
+            "dir": 2
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "market",
+            "slot": 0,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "coldstore",
+            "slot": 2,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "rescue",
+            "slot": 4,
+            "dir": 2
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "tax",
+            "slot": 1,
+            "dir": 0
+          },
+          {
+            "type": "place",
+            "card": "ledger",
+            "slot": 3,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "buoy",
+            "slot": 5,
+            "dir": 2
+          }
+        ]
+      },
+      {
+        "type": "supply",
+        "newCard": "fuel",
+        "oldCard": "buoy"
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "market",
+            "slot": 0,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "ledger",
+            "slot": 2,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "patrol",
+            "slot": 4,
+            "dir": 2
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "rescue",
+            "slot": 3,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "coldstore",
+            "slot": 5,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "tax",
+            "slot": 6,
+            "dir": 0
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "exchange",
+            "slot": 0,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "tower",
+            "slot": 1,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "merchant",
+            "slot": 2,
+            "dir": 2
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "fuel",
+            "slot": 3,
+            "dir": 1
+          },
+          {
+            "type": "place",
+            "card": "grain",
+            "slot": 4,
+            "dir": 1
+          },
+          {
+            "type": "place",
+            "card": "ferry",
+            "slot": 5,
+            "dir": 2
+          }
+        ]
+      },
+      {
+        "type": "supply",
+        "newCard": null,
+        "oldCard": null
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "ledger",
+            "slot": 0,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "merchant",
+            "slot": 1,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "market",
+            "slot": 2,
+            "dir": 2
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "patrol",
+            "slot": 5,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "grain",
+            "slot": 6,
+            "dir": 1
+          },
+          {
+            "type": "place",
+            "card": "tax",
+            "slot": 7,
+            "dir": 0
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "exchange",
+            "slot": 0,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "fuel",
+            "slot": 1,
+            "dir": 1
+          },
+          {
+            "type": "place",
+            "card": "ferry",
+            "slot": 2,
+            "dir": 2
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "rescue",
+            "slot": 3,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "coldstore",
+            "slot": 4,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "tower",
+            "slot": 5,
+            "dir": 2
+          }
+        ]
+      },
+      {
+        "type": "supply",
+        "newCard": null,
+        "oldCard": null
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "coldstore",
+            "slot": 0,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "tax",
+            "slot": 2,
+            "dir": 0
+          },
+          {
+            "type": "place",
+            "card": "exchange",
+            "slot": 6,
+            "dir": 2
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "rescue",
+            "slot": 1,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "tower",
+            "slot": 3,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "fuel",
+            "slot": 4,
+            "dir": 1
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "patrol",
+            "slot": 0,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "market",
+            "slot": 5,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "merchant",
+            "slot": 6,
+            "dir": 2
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "ferry",
+            "slot": 1,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "ledger",
+            "slot": 2,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "grain",
+            "slot": 3,
+            "dir": 1
+          }
+        ]
+      }
+    ],
+    "expected": {
+      "values": {
+        "money": 106,
+        "stock": 102,
+        "works": 23,
+        "trust": 61,
+        "order": 98,
+        "sail": 136
+      },
+      "result": {
+        "win": true,
+        "checks": [
+          {
+            "metric": "money",
+            "goal": 105,
+            "value": 106,
+            "pass": true
+          },
+          {
+            "metric": "stock",
+            "goal": 94,
+            "value": 102,
+            "pass": true
+          }
+        ],
+        "day": 20
+      },
+      "day": 20,
+      "phase": "end"
+    }
+  },
+  {
+    "name": "trade-decision-lose",
+    "config": {
+      "seed": "潮灯港-秋季基准-15",
+      "season": 1,
+      "difficulty": "medium",
+      "ruleset": "standard",
+      "campaign": false,
+      "route": "trade",
+      "targets": [
+        "money",
+        "stock"
+      ],
+      "deck": [
+        "school",
+        "patrol",
+        "coldstore",
+        "market",
+        "tower",
+        "buoy",
+        "grain",
+        "ferry",
+        "ledger",
+        "exchange",
+        "merchant",
+        "rescue"
+      ]
+    },
+    "initial": {
+      "values": {
+        "money": 20,
+        "stock": 18,
+        "works": 13,
+        "trust": 13,
+        "order": 14,
+        "sail": 12
+      },
+      "hand": [
+        "coldstore",
+        "tower",
+        "market"
+      ],
+      "goals": {
+        "money": 105,
+        "stock": 94
+      },
+      "slots": [
+        {
+          "id": "buoy",
+          "dir": 2,
+          "placed": -1,
+          "start": 0,
+          "end": 1,
+          "serial": 1,
+          "renewed": false
+        },
+        {
+          "id": "tower",
+          "dir": 1,
+          "placed": 0,
+          "start": 2,
+          "end": 4,
+          "serial": 2,
+          "renewed": false
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "operations": [
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "coldstore",
+            "slot": 2,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "tower",
+            "slot": 3,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "market",
+            "slot": 4,
+            "dir": 2
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "ferry",
+            "slot": 0,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "merchant",
+            "slot": 5,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "patrol",
+            "slot": 6,
+            "dir": 2
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "ledger",
+            "slot": 2,
+            "dir": 2
+          },
+          {
+            "type": "renew",
+            "card": "school",
+            "slot": 0
+          },
+          {
+            "type": "place",
+            "card": "rescue",
+            "slot": 3,
+            "dir": 2
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "grain",
+            "slot": 4,
+            "dir": 1
+          },
+          {
+            "type": "place",
+            "card": "buoy",
+            "slot": 5,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "exchange",
+            "slot": 6,
+            "dir": 2
+          }
+        ]
+      },
+      {
+        "type": "supply",
+        "newCard": "tax",
+        "oldCard": "school"
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "exchange",
+            "slot": 0,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "grain",
+            "slot": 1,
+            "dir": 1
+          },
+          {
+            "type": "place",
+            "card": "tower",
+            "slot": 2,
+            "dir": 2
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "ferry",
+            "slot": 3,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "merchant",
+            "slot": 5,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "patrol",
+            "slot": 6,
+            "dir": 2
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "market",
+            "slot": 0,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "coldstore",
+            "slot": 2,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "rescue",
+            "slot": 4,
+            "dir": 2
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "tax",
+            "slot": 1,
+            "dir": 0
+          },
+          {
+            "type": "place",
+            "card": "ledger",
+            "slot": 3,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "buoy",
+            "slot": 5,
+            "dir": 2
+          }
+        ]
+      },
+      {
+        "type": "supply",
+        "newCard": "fuel",
+        "oldCard": "buoy"
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "market",
+            "slot": 0,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "ledger",
+            "slot": 2,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "patrol",
+            "slot": 4,
+            "dir": 2
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "rescue",
+            "slot": 3,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "coldstore",
+            "slot": 5,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "tax",
+            "slot": 6,
+            "dir": 0
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "exchange",
+            "slot": 0,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "tower",
+            "slot": 1,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "merchant",
+            "slot": 2,
+            "dir": 2
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "fuel",
+            "slot": 3,
+            "dir": 1
+          },
+          {
+            "type": "place",
+            "card": "grain",
+            "slot": 4,
+            "dir": 1
+          },
+          {
+            "type": "place",
+            "card": "ferry",
+            "slot": 5,
+            "dir": 2
+          }
+        ]
+      },
+      {
+        "type": "supply",
+        "newCard": null,
+        "oldCard": null
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "ledger",
+            "slot": 0,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "merchant",
+            "slot": 1,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "market",
+            "slot": 2,
+            "dir": 2
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "patrol",
+            "slot": 5,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "grain",
+            "slot": 6,
+            "dir": 1
+          },
+          {
+            "type": "place",
+            "card": "tax",
+            "slot": 7,
+            "dir": 0
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "exchange",
+            "slot": 0,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "fuel",
+            "slot": 1,
+            "dir": 1
+          },
+          {
+            "type": "place",
+            "card": "ferry",
+            "slot": 2,
+            "dir": 2
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "rescue",
+            "slot": 3,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "coldstore",
+            "slot": 4,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "tower",
+            "slot": 5,
+            "dir": 2
+          }
+        ]
+      },
+      {
+        "type": "supply",
+        "newCard": null,
+        "oldCard": null
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "coldstore",
+            "slot": 0,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "tax",
+            "slot": 2,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "exchange",
+            "slot": 6,
+            "dir": 2
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "rescue",
+            "slot": 1,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "tower",
+            "slot": 3,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "fuel",
+            "slot": 4,
+            "dir": 1
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "patrol",
+            "slot": 0,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "market",
+            "slot": 5,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "merchant",
+            "slot": 6,
+            "dir": 2
+          }
+        ]
+      },
+      {
+        "type": "day",
+        "actions": [
+          {
+            "type": "place",
+            "card": "ferry",
+            "slot": 1,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "ledger",
+            "slot": 2,
+            "dir": 2
+          },
+          {
+            "type": "place",
+            "card": "grain",
+            "slot": 3,
+            "dir": 1
+          }
+        ]
+      }
+    ],
+    "expected": {
+      "values": {
+        "money": 96,
+        "stock": 102,
+        "works": 23,
+        "trust": 64,
+        "order": 94,
+        "sail": 136
+      },
+      "result": {
+        "win": false,
+        "checks": [
+          {
+            "metric": "money",
+            "goal": 105,
+            "value": 96,
+            "pass": false
+          },
+          {
+            "metric": "stock",
+            "goal": 94,
+            "value": 102,
+            "pass": true
+          }
+        ],
+        "day": 20
+      },
+      "day": 20,
+      "phase": "end"
+    }
+  }
+]

@@ -1,0 +1,19 @@
+requirement,precondition,action,expected,verification,rubric,evidence
+R01,新目录且离线的 Windows Chrome 或 Edge,单独复制起始目录启动后另开成品并查看牌面和日期,起始画布与接口可独立使用；成品可离线操作且港景卡面时间带均用 Canvas 2D,T01/T13/T14/试玩A与C,B5,starter/README.md;evidence/test-output.txt;evidence/browser-status.md;evidence/screens/service-initial.png
+R02,新进度及有通关记录的进度,单季过夏后切难度并另开连续局核夏秋冬承接,初始仅夏；12／20／24 日；获胜依次开放；新季保留实际牌组且重置场上；入秋可换线入冬保持,T02/T10/T14/试玩D与E,B1,evidence/test-output.txt;evidence/operations.md;rubric.md
+R03,三季三档及每季十五对目标,任取两项目标并对照起点和末日实值,六项均值 20／15／10；同季同指标绝对线相同；季末两项同时达到且未破产才赢,T02/T09/T10/试玩A与D,B4,starter/classic-data.js;evidence/test-output.txt;evidence/operations.md
+R04,经典合并牌表和题面附表,按方向编号及屏幕方向核费用、所得和每日指标,20 件四向共 80 项；每向恰三项非零日效果；下向零费有立即所得；整池两种背各十张,T01/T13/试玩A与B,B2,starter/classic-data.js;brief.md;evidence/test-output.txt
+R05,晴夏简单民生种子 443 原组,核两件旧事与前三次手换及恢复并记录四手牌；另测每天手排零至三张,旧事 D1 到期与 D2 生效；手换按最终差额；四日十二张各一次；含代办每日恰三张,T02/T03/T04/T14/试玩A与B,B1,evidence/test-output.txt;tests/ui-smoke.js;rubric.md
+R06,443 第四日将商船向上放 03；另用换牌-454 指定牌组,用冰库换出商船；指定组用防火换出商船；另局保留原组,两张不同组外候选；最多替换一张；D5 至 D8 新一次旧零次；旧船 D6 至 D8 在岗,T03/T14/试玩B与D,B1,evidence/test-output.txt;tests/ui-smoke.js;rubric.md;evidence/operations.md
+R07,晴夏首日手牌及空位 03 与 04,点按拖放自动放置并倒序安排；试无效拖动及撤销,同安排同日程和账本；取消无费用；硬核不撤已用手牌但能恢复单独终止后未复用场位的旧事,T04/T14/试玩C,B2,evidence/test-output.txt;rubric.md
+R08,有筹备项目及钱货各 2 的受限局面,试占等待位及超预算组合；检查满场可撤换与续期,十二位共用；等待 0 至 2 天且有效 2 至 3 天；非法无部分提交；可撤换不跳牌,T01/T04/T05/T08/T14/试玩C,B2,evidence/test-output.txt;rubric.md;evidence/screens/trade-renew.png
+R09,简单和中等首日预留部分手牌；硬核作对照,反复预览后用相同安排结束本日并回放,费用不超过开日储备；即时收付一次；含代办的当日账相符；最多三天且不改状态；硬核禁预览,T04/T05/T14/试玩B与C,B2,evidence/test-output.txt;rubric.md
+R10,商船上向 D6 开工；引航与货栈右向 D5 开工,核 D5 至 D8 商船资金笔；另叠两引航两货栈并查附表支援,依次无笔及单笔 9／9／4；双重加乘为 18；七个受支援方向只在指定同日在岗时各加一次,T01/T03/T06/T14/试玩B及附表,B3,evidence/test-output.txt;starter/classic-data.js;rubric.md
+R11,昨日有港建新开工,今日修塔和木栈同时开工；次日只延续；对照中间隔日,今日只加一次基建 1；无连续两天新开工则无此奖励,T07/试玩C,B3,evidence/test-output.txt;rubric.md
+R12,十二位满且 01 今天最后一天；另有等待旧事,消耗手牌续一天再试二次续期；另终止筹备项目同位换入,原项目限续一次不占新位不付该牌费；终止当日起停效无退款且可复用,T08/T14/试玩C,B3,evidence/test-output.txt;evidence/screens/trade-renew.png;rubric.md
+R13,末日一项达标或有季后才开工的事务；另查 173 钱货双零,结束本日核账及胜负；同种子重开,最后一日照算；季外无日收益；双零先败；商贸 118／62 判负；首手余额和项目重置,T09/T10/T14/试玩C与D,B3/B4,evidence/test-output.txt;evidence/operations.md;evidence/screens/loss-end.png;evidence/screens/loss-restart.png
+R14,5416 晴夏中等单季三局及雾秋规则输入,按表走民生商贸和失利重开并检查存读与导出；重算各局,民生目标实值 131／93；商贸 113／66；失败 118／62；首日复原；规则记录终值及日期可对照,T11/T12/T14/T15/试玩C与D,B4/B5,evidence/operations.md;evidence/browser-status.md;evidence/ui/service.json;evidence/ui/trade.json;evidence/ui/loss.json;evidence/replays-beta5.json;evidence/test-output.txt
+R15,完整题包和 Node.js 22,运行三份程序并按评分表另行试玩和逐项核查,失败报告编号步骤预期实值且非零退出；十八项可追踪；全部必验通过且试玩至少 85 分,T01-T15/BAL/AUDIT/试玩A至E,B1/B2/B3/B4/B5,rubric.md;evidence/test-output.txt;evidence/browser-status.md;tests/audit.js
+R16,全部文件及权利材料,核文件清单、摘要、授权限制、来源和隐私；核开发轨迹与反馈,无缺项或无权交付的内容；核实训练评测改写及再分发边界；记录区分验证方式,AUDIT/人工核对E,必验,SOURCES.csv;RIGHTS.md;engineering/开发轨迹.md;evidence/browser-status.md
+R17,中等雾秋单季同批三十个种子,两路线各用随机合法、当日收益、三日规划复算并核公开视图,共 180 条；组内条件相同；不读隐藏牌序；逐局胜负与分组胜局胜率及目标差额可复核,T11/BAL/核对E,必验,evidence/balance-seeds.csv;evidence/balance-games.csv;evidence/balance-summary.csv;evidence/策略对照.md;evidence/balance-output.txt
+R18,雾秋民生种子尾号 03 及商贸尾号 15,分别改 D7 风浪救助与 D17 航税商议的一个方向并重放,每组仅一次选择不同；同组一胜一负；民生通航 141 对 132；商贸资金 106 对 96；逐日与当场收支可查,T12/T15/核对E,必验,evidence/decision-comparisons.json;evidence/replays-beta5.json;evidence/策略对照.md;evidence/test-output.txt

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>潮灯港 · 经典版操作说明</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#082836;color:#ffefd0;font:17px/1.7 system-ui,sans-serif}
+main{max-width:45em;margin:auto;padding:clamp(18px,4vw,46px)}header,footer{display:flex;flex-wrap:wrap;align-items:center;gap:.6em 1.2em}
+header{justify-content:space-between;color:#9fe8ed}a{color:#9fe8ed;text-underline-offset:.2em}
+h1,h2{color:#ffdf95;line-height:1.4;margin:1.35em 0 .4em}h1{font-size:1.65em}h2{font-size:1.2em}
+p{margin:.5em 0}footer{margin-top:1.8em;padding:1em 0;border-top:1px solid #80b9b9}
+#resume{border-left:3px solid #ffdf95;padding-left:1em}
+</style>
+</head>
+<body><main>
+<header><span>潮灯港 · 经典版</span><span>1.4 Beta 5</span></header>
+<h1>从晴夏接手港口</h1>
+<p id="resume" hidden>游戏仍在原标签页。关闭本页即可回到原局。</p>
+<p id="start"><a href="reference/index.html">打开经典版</a></p>
+<p>完整解压题包，在浏览器里打开根目录的 index.html。选择晴夏和难度，点「开始经营」。想自己定双目标、换牌或署名，可先进入「自选目标和牌组」。</p>
+<p>想换一组开局牌，可点种子框旁的「随机」。要复现同一局，输入原种子，保持相同的关卡、难度、目标和开局牌组。</p>
+<h2>第一天先看已有的项目</h2>
+<p>港里已经有一项事务快到期，另一项还在筹备。点场位看工期。每日发三张牌，点手牌选方向，再点空位、点「自动放置」或从牌边拖到空位。向下无需付费，有一次即时收益。项目落位后仍按工期结算。</p>
+<p>简单和中等可在结束本日前撤销。硬核一旦用牌，放置和续期就不能撤销。点「结束本日」，系统会代办余牌。每四天抽完一轮，补给时可用一张组外候选换掉牌库中的一张牌，或保留原牌组。已经上场的项目仍按原日程运行。</p>
+<h2>从夏到冬</h2>
+<p>晴夏 12 天、雾秋 20 天、寒冬 24 天。季末两项目标都达标才算通过。通过前一季后可以重玩已开放的关卡，也可以继续挑战下一季。连续经营可以带着改组后的牌库过季。已开放的关卡在各难度共享。</p>
+<h2>续玩与核对</h2>
+<p>在设置或结局页下载存档，之后在同版本经典版读取。存档含署名、当天安排和必要的前季操作，请自行保管。导出的操作记录供复盘使用，不能当作存档。游戏不会自动上传文件。</p>
+<p>开发者从 <a href="README.md">题包说明</a> 查看题面、起始工程、参考实现与验证步骤。</p>
+<footer><a href="RIGHTS.md">来源与使用范围</a><a href="SOURCES.csv">文件清单</a><a href="CHANGES.md">设计变更</a></footer>
+</main>
+<script>
+if(new URLSearchParams(location.search).get('from')==='game'){
+ document.getElementById('resume').hidden=false;
+ document.getElementById('start').hidden=true;
+}
+</script>
+</body></html>

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>潮灯港 · 经典版起始工程</title>
+<style>
+body{margin:0;background:#101e30;color:#efe6d5;font:16px/1.6 system-ui,sans-serif}
+main{max-width:1120px;margin:auto;padding:1rem}
+h1{font-size:1.55rem;margin:.25rem 0}
+canvas{width:100%;height:auto;display:block}
+label,button{display:inline-block;margin:.3rem .6rem .3rem 0}
+button,input,select{font:inherit;padding:.2rem .5rem;border:1px solid #7295a7;border-radius:.3rem}
+input{max-width:10rem}
+button{background:#f7ce88;color:#162534;cursor:pointer}
+p{color:#cddde7;margin:.5rem 0}
+#status{color:#ffd18a;min-height:1.6em}
+</style>
+</head>
+<body>
+<main>
+<h1>潮灯港 · 经典版起始工程</h1>
+<p>开发用画布。三季都可直接查看第一天。当前用同一副示例牌，种子控制发牌顺序。</p>
+<label>种子 <input id="seed" value="潮灯港"></label>
+<label>季节 <select id="season"><option value="0">晴夏</option><option value="1">雾秋</option><option value="2">寒冬</option></select></label>
+<label>难度 <select id="difficulty"><option value="easy">简单</option><option value="medium" selected>中等</option><option value="hard">硬核</option></select></label>
+<label>路线 <select id="route"><option value="service">服务</option><option value="trade">贸易</option></select></label>
+<button id="start">初始化</button>
+<button id="step">结束本日（待实现）</button>
+<p id="status" role="status"></p>
+<canvas id="scene" width="1120" height="650" aria-label="第一天的六项储备、十二个场位和三张手牌"></canvas>
+</main>
+<script src="cards.js"></script>
+<script src="classic-data.js"></script>
+<script src="rules.js"></script>
+<script src="starter.js"></script>
+</body>
+</html>

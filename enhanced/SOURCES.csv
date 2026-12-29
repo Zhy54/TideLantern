@@ -1,0 +1,616 @@
+path,source,method,summary,sha256,authorization
+CHANGES.md,潮灯港项目〔A〕,按本版玩法和资源整理更新说明,增强版 1.4 Beta 5 更新说明,81d2e07665b380b13076d43fb1c103483ea0a95bdbc010230473b9cf1d30bf04,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+index.html,潮灯港项目〔C〕,项目开发与装配〔A〕,增强版 离线启动转向与备用链接,99e8d16f324f0b72d727993ca04e329042d725e407aa54d124393098c4f4aa46,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+PLAYTEST.html,潮灯港项目〔C〕,增强版随包说明整理〔A〕,增强版三语游戏说明与资料入口,c9555461f279801802106d39562c63073516643efb868a55840f604f6a371598,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+README.md,潮灯港项目〔C〕,增强版随包说明整理〔A〕,增强版 README.md,0abf764ebc6c62eff251690954fa233ce3c815beaa27d441c7839b0e074ee15e,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/advance/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,9fbc08541e99424222591339724bd686e967d06007ff3438bfbd81d7e2b4528a,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/advance/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,4bec0a32d4aeaf9c1824e2324c1a58de1c6d2a692f0d789a540063ca277dd7b0,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/advance/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,b4059a2f233232a4d1aa97a4a5a88a1c79c81670a9cddcdae5a428fb72f685f8,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/advance/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,00f89e27248dfce20980f8be515e720623dc11a4383361de7656b4a6f52bc6fe,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/advance/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,037269219d86571c6f094cfb522b52d43a42ca41b134a79eb79b39f690b0de7c,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/anchorage/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,3a1fa6110591fed2367aacac3d104387c15766ef1ff33fc35dd1c20c25e2c0e6,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/anchorage/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,7cc310e0ab3c9c747e36c76c4fb929b985e69b148b11e7061ce3304dae6a50e1,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/anchorage/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,0fe2194c031ae52830d64fe8d1f18e69bd56adefedb331ecfe783d9e73efd4ee,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/anchorage/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,e6acdf47cd6b69040b9c66d87e567996abc6cf69c5168135bd7d1e49b61eb0be,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/anchorage/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,1a203c27f9e9457aedbadef0307bb83bf39e5604428fe44fe3b914cf69850215,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/apprentice/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,3a0683f713bbcbbcb3055c407b49682edb582474e0ea488d4aee9540d4410b02,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/apprentice/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,cf88560038d7ebb6d73ebb7724206e743233999b84fe3150e2944079332b77ac,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/apprentice/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,b92d138f5203f6851ec4acebaa355cd3ce0eeefeccf6e174bd3eca19d3f6e264,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/apprentice/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,34290687b58dc11cc38cb19a4657422a13db800c289a3b734cd4ff7bc9e6c914,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/apprentice/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,a8b89072ede73e66087efb1a5ccd096eb394ef50252061b80029f0ce0d7e2284,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/archive/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,3568199476079b6af8b543001afd40ad76a541ced94afec35de8ced15325fb25,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/archive/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,04145d191fd8001756e7d1b14917c142c7279746543cee68ede090b5c83150ba,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/archive/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,3ac7f5d08046f06fe6a26b86b2dd83749d707ad3c603c3f24ea0e5f121cca675,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/archive/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,de61c7f3f15ab9249531e2fbf5032269a7193870ab5f288fb86ca50f0e009c73,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/archive/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,df415161005dacbd2720f95aef908c01395a8a6cd11e097d143d2824f6f134f2,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/auction/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,286bd87143abd019268c903d307bad488e258b52da24f8c3122c0be457c148c8,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/auction/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,34ba2333bb57050c1630c77feb6479b86ec45742d8659585cb454dddd2f6e6e6,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/auction/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,adfd83072bd38551038a51eb349fd76ff136c95d1b9b1cfda5e3aa4bdd547f57,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/auction/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,d7be9e24d1b65119129a6c625d021e7ac544b6619bacebcef89537d1eca2ab07,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/auction/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,2350db48d9245916e8ca17fb2593240bdce5a3cfd410c0afe4b1a6606a41aeb3,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/awning/0.webp,项目协作,OpenAI ImageGen 专门制作，WebP Q90,方向变体,f25770383ea21b92131b985d783b2aa8a773eb8d4784ae5def6ad63d97e7d472,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/awning/1.webp,项目协作,OpenAI ImageGen 专门制作，WebP Q90,方向变体,dd2861b8180b01757cb7c2fd78100fc5cc78b46d5e4f9516bff8b71fc47a2e04,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/awning/2.webp,项目协作,OpenAI ImageGen 专门制作，WebP Q90,方向变体,0403ec4c719dc5ea6de21c9fc0aaead410af62f39e8f96414a233d20b6b19b6f,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/awning/3.webp,项目协作,OpenAI ImageGen 专门制作，WebP Q90,方向变体,c108c57fef03c39f707636d4e6ae5ac763099c97d881f74c2893f847b841a1ca,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/awning/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,ca83e3c9b1e286e5aa421808e4ff2f8d5342fd5094aad68e93643f30a75c3a96,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/backs/01-commerce.webp,项目协作,原生 SVG 经 Inkscape 导出，WebP 无损,程序绘制的项目卡背,d8dd26c7925929fdfb5367a0262d307ee518f4bb393cb9252fa0033aa14b247f,项目图形按 RIGHTS.md 的订单条件许可，不适用音乐 CC0
+reference/art/backs/01-community.webp,项目协作,原生 SVG 经 Inkscape 导出，WebP 无损,程序绘制的项目卡背,11e9f392f40338874d1a127db2433b74be3ca5bf44780e8c4463c1c084e6c4a0,项目图形按 RIGHTS.md 的订单条件许可，不适用音乐 CC0
+reference/art/barrels/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,4327a58f89af404e79f810670ee884f1c3ba04abe58fbca38b5c8cbca351f275,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/barrels/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,f0b1e04310786e4f0852206b3de658f6cebc4387a61a61c8507f39546d7fab91,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/barrels/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,4e154e80ec2fe6c5721ed41f2661260335071f2116fb44122c8023a3e70096c4,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/barrels/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,3f63e2344f2c822b192f0a10469d69734f6e923a22bf5e4cae14f0182cc69f1a,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/barrels/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,d481f538fd5564522a9add76278827d9e26844181bdf2506241907850c4e61c3,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/bells/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,6edbf413fd318b0947eeabd8f296a1e226cc060362b1170e9b55a45218b16393,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/bells/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,835ae7be8da47acc16141064ef5fad6edb65b8087fc25c10844de96932682cca,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/bells/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,d7afd2be3ae2d85c11636cf4b2a6ee7e092bd68d754e8e7fba8d1a3fb2907b40,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/bells/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,f2d76b650006776a33b9df943841f716f69a43e2d31e345f78a4658637ddcc3f,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/bells/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,c07fdd9ae701e6737707e5c463b2190bc61412ddb93560a06affe82b243ef663,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/boatyard/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,4d35031e1ad26b6a8e1b5e0f79e45a394f7547ddcad93fac9fd30af78198e3a7,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/boatyard/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,18498b1751f118bbe16f3db90ea4666109da2245a5a67405e3e4ed17ed333c1c,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/boatyard/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,d7f5122a59cb196aa60d617fd36cf9cd57ee129519a9c3fadaacc5e39ddefa86,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/boatyard/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,e8e3b4ff61dab5b7a63518cf1b2cb692c8baf0b2c46bfd03c9e0a8a0e2b3ea34,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/boatyard/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,979553b1de0a2bbf54a5abb237ed116735605bb7c88ee5457bf430eb639abe90,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/bond/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,f9524eb0dde121dfebe1209b8243b17c1377d058a9f12efbe0b415290d543269,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/bond/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,c4a0393890bca1acac9c4062ee6dd6b5ff7ed2e78734210c073b6b930dc95b16,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/bond/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,e215aa6424e4f25150132253fa228efb908c935a5f86fd0075bf79494584e509,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/bond/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,e06dd9705be618b83a6c88e377bdeb6f49670d8f60a4052be15a5bcf0fc477ab,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/bond/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,be79b872dc6f9b3af4fec8e7e70f7ff34e599c060a1cdef64175f9788b9bb8a8,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/boundary/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,eeaefbc37cca6da29797a5174c45f18f68a83668db4be126e88b33a17e7b2599,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/boundary/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,67ba561281aee60515979eb06e4a061199d7e45d34474a6bcd3a3841cc85a924,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/boundary/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,b28f269131ff926f8c6d38eb920a7a19dc76771465293ebc8368e7c7a91968ed,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/boundary/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,8f811b2a2b4d3cd226c958a255081174c022d7718e7ac98d0eb4ecda7ac9c152,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/boundary/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,8be94b0018d2ea45317d2f7c2b7027bf1c7f1f5d5e4b3f787cf688f525abfe08,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/breakwater/0.webp,项目协作,OpenAI ImageGen 专门制作，WebP Q90,方向变体,f52d04f4baa98f202d1119258f9355da0ffb248a90fb31531110b7de7fdcca14,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/breakwater/1.webp,项目协作,OpenAI ImageGen 专门制作，WebP Q90,方向变体,db36ce75eaf5b111db6c7481d7ec89c915fb62a01a90f6044a4c6c55b7a26707,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/breakwater/2.webp,项目协作,OpenAI ImageGen 专门制作，WebP Q90,方向变体,b6db01c15862a87e17d1de07dc67ef79543e2e125a6e2b8883884987c31ca981,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/breakwater/3.webp,项目协作,OpenAI ImageGen 专门制作，WebP Q90,方向变体,7aa0295aa9e54f2035e560cadc4e3d9448150ee633171dda8f7c024dc8bde212,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/breakwater/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,7bfe9ccfa73429c381cd06df3d5a83dedd9e8d62daec7f20ca23ddbf9e6717eb,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/broker/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,29fa313de21e1d2d09902cf2e965a51a3eaf68c720b4e291f820e49f30bdc84b,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/broker/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,c627923bdbbb117fae6c4f43f6fe9573ad48016cb722b6b3f199eacecb7baa22,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/broker/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,dca92a85174f6d07bef37a42f84a96221388e7b388a664d07cebc6ebf6cb2b76,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/broker/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,bcf9acea9e8fdc241ce3160040fbbd982bb06966a0ff244558f9f507557633f5,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/broker/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,3b7ce037a859c53fb51c5847c9e219849037b4edd23bfdfc419bc560900664d9,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/buoy/0.webp,项目协作,OpenAI ImageGen 专门制作，WebP Q90,方向变体,4fb55698213ce9a74265328f125f6c4ae338a61f329d67a1f9506c6eeffb9e1f,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/buoy/1.webp,项目协作,OpenAI ImageGen 专门制作，WebP Q90,方向变体,14becfb3eeeee6a6639f2ceacf442f6e90199ae044ee5f3d595e1479f2017ac0,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/buoy/2.webp,项目协作,OpenAI ImageGen 专门制作，WebP Q90,方向变体,7f8c4f7df8cb13da6ec1fc531ddad3894caabcb55039fee4c6fbf12e7fd075fa,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/buoy/3.webp,项目协作,OpenAI ImageGen 专门制作，WebP Q90,方向变体,f2dce0a124973995a76ffd503f2e92801ffdc48b8602ba75c29a68a09ddea66c,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/buoy/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,909ca0353f77bee8977c4af04e412da7e54f852e6fe91dc0de23aef3f79d46e8,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/canal/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,af18d151a1a84d31c04a309a7cf042bd511ffe58d64e294ac4a7ce772947091f,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/canal/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,18172295445232d0f531be028937bb1c1cf81c2a593f1574c47bcc1b09db7936,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/canal/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,123ed75dd348b283968396939762f351c971579532a0ae43aaaf4af227800c30,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/canal/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,87963d132f0888328012e274e48ff08af12561e617d192a83293aedab2547251,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/canal/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,4b69cbebeafa08aaccd4fad9c9ac0711881f447aec27407f5444d5c4b4c16f31,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/capstan/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,b6260ee8f82d1c07759cde946d8d705e601ad056338553f607b5cbd472f70c21,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/capstan/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,80d3e9496d95247828ea2b5c077f4c9e8209af93a2b6db6efdbea1f0db41241f,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/capstan/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,6832ce8420557bea132e8d0d43e5f612ba5bcf7b975535b956cfab9536b57415,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/capstan/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,36e7af196c532525adc62ef8adf8c875eb0d0733f16f6ca9d9ab01c086b56ee3,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/capstan/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,a44940fe2a51355193b086ed248e05b3a0d7ec05244f1d59d5a17a446a81a457,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/charter/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,9622c6af6e8a654e95de060d1cf8b480282ccda71d4327e03a0817ecbaaab5a2,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/charter/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,96ead41e53c01fec8758ffde2c56112702edc3af9f741898c0053db0d86f71f1,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/charter/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,62fde88886b2c2a71361ee3cd52180f1a1ffff887e1785f8ab36d7402695a706,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/charter/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,6e1af35f90a25fb01996acbe7c75b76a659f0fe8f323c53ecdea1cc2a1002391,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/charter/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,3eaed12df4389ee1144618001fa255d7ba5632b699324107cb7210f682006647,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/charts/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,cf3ce67e12bd3f332f79e2b3861bb3571fc1da87feaafcdd3313868d7d6e097c,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/charts/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,9498ae5946ff1f32af464a6cf8b4d943b8c9fdb307bdc5b62a8b66f30933c2b8,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/charts/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,9a06a32e506ba7025db77e80828c19cbd067a885b9eed2b2c2289d623390e0e6,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/charts/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,0de6eb38e65e591c0064f0ea5c3d41bc76b429b1e9a73b297332c7250a54fd44,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/charts/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,5dad2e560bb2e9e0ed5265a10d79403ee10e8fadebb285028a97f793f6a770e3,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/clinic/0.webp,项目协作,OpenAI ImageGen 专门制作，WebP Q90,方向变体,e6e0b28709f744e3d43f17f07df0443ad31d36d7b8d9f5495854b74a58887611,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/clinic/1.webp,项目协作,OpenAI ImageGen 专门制作，WebP Q90,方向变体,c96a7175fd72abd59ef8cd18eaacb6eb454bb736a386877f5f0ade9e89d3a1db,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/clinic/2.webp,项目协作,OpenAI ImageGen 专门制作，WebP Q90,方向变体,c78e83c2306515fb7f79d1503b2b714cbd2029bd5223b97f988db71d62902603,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/clinic/3.webp,项目协作,OpenAI ImageGen 专门制作，WebP Q90,方向变体,49ee03332bc7256505fa1701c33ab071ef029a7dfe7014691ed815b23b57c4f1,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/clinic/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,009ac76954f5c004d4c819573183c4daf2f764434fb250b7a09df89eafae97e5,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/coldstore/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,9a49628c8032ea15a60fbda8e9e23e97d58daf69c9fe2c225cea6b661ff1f522,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/coldstore/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,d712c6d32cad2255cbc392976346d6d9b48ba71e96a695ff130d07b26c745b0d,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/coldstore/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,43ecdf1b84f5e9ca3a692cdb8342d07de94e04850696d99c2507e8dc0f54da3c,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/coldstore/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,acf4f9daa2666a7f6f88fbdb82b9d5433e179b9318003f9c5880a9d4e4374e62,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/coldstore/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,62e8a615c118465d61204251d7a2d21646108fd70760a4b0293a9172b54050ce,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/convoy/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,8aa9b77cea7bec4c07dc4f68c9801a1c286d1776d110ffd667f2d35af6d95292,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/convoy/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,e40fabfaa94a8d6e1efe865c66fc1904b3d163898294e7a64d215100d6d0ef8d,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/convoy/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,cbada2dc1b4137582af7ec49f38d3d651c0136c02e17080040032bff4a538866,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/convoy/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,538fb0ba8992ab4e1ac052cf53dd2163c42ce3a00dde895a3e23b82d6ae3839a,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/convoy/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,ca4314fff04f98d924a01102ea4f6bf45bb9f9e195e5d6c46e5093996958dd6b,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/council/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,0d680b9ca6d88699aa8b196971f07b0d8d78a6ecbfab41335fc386d7fa5c68b5,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/council/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,0b6ef12d4976a7fc724e39493fecd4071ab7eca43f145a422990190befddfef1,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/council/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,de101246303347b238a9749672219dbd69499b72c46f47ccbb7e34a29ba2a2ba,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/council/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,65e2c2ac04e757c893463097e731818bf9e7368a812e9654568d24af9b9335a0,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/council/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,18008454a5f52c5c80a972be207b802c46cb93c6fc9d950d0520f362e408dc0a,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/credit/0.webp,项目协作,OpenAI ImageGen 专门制作，WebP Q90,方向变体,2f5bcfb054fb3c7fd39a15ee9188610b3962f2b26faf37dba10c0f7946c65170,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/credit/1.webp,项目协作,OpenAI ImageGen 专门制作，WebP Q90,方向变体,95dbe7940d8418b773947f1a1424b78cd948618bded83722122dbaf7851f9110,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/credit/2.webp,项目协作,OpenAI ImageGen 专门制作，WebP Q90,方向变体,d01675c57be9d69fbb8ce954f8a2066438d3b34f45f2553e8526279beaf6fb34,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/credit/3.webp,项目协作,OpenAI ImageGen 专门制作，WebP Q90,方向变体,b9136273ec7f9a55c372fb7cf587de919a2b6169313fb7d0350df1c3004806be,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/credit/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,89e21b6ba597779f2583f170aa4b9accd3d8adc2404b99cdf346d8d33c866661,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/curfew/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,1739915b5d52a6223d63b1dcd9a6e4f3f00677108ce424df30ede043da4e1d7f,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/curfew/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,26944e39a9c34bcf8a861a4561ddbb1f303dc6cf03b8c1d40ff838b5c21a589f,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/curfew/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,5c6e13e9cfd40eac98caefb73b4b56d4c84c7eb3a2ec1345297892c5570ce65b,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/curfew/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,04e06f78c024f73ffeb8eb250dadd266075ebf9bec3e68945165b3d12164fdb9,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/curfew/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,79094df4a86561b320fac63b07bc021d77ce8731a19735236108ea3914e92177,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/dice/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,5db41cef8cfffa2bc21568595e0709cf4296509729c0bf9bb26663b9a68cff02,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/dice/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,ff30d34710f1253ad921d7c3f2d38b187ac34ddddb34d6d70ed2f2f47023b1ad,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/dice/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,2bd959d0b443d1262f2f10f5926536e912b83e7726362943da2b19f738dddab8,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/dice/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,f21c02ee25f3041e32149953d5e04bb4bc5ec3b83f7af30cd78e79b4e357f459,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/dice/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,631c4bbfeaf7682ae0231ea05a58f9ec121fa7efccecf87b646ce256e318408b,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/dock/0.webp,项目美术,Imagegen 生成，WebP Q90,木栈 · 换新木板,7efcf08eeb52dadcb4bacb8c96ebda51976348fd38ea3e40678bd96de5157531,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/dock/1.webp,项目美术,Imagegen 生成，WebP Q90,木栈 · 修补单块木板,56c57b4a8b6177a018afee1dbf53a9be39edafc8a591216238dc6889b05ff7e1,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/dock/2.webp,项目美术,Imagegen 生成，WebP Q90,木栈 · 限流围栏,5e8f2a0162bd0ff16334abe2c58eafc89adf4f695798098e5980357a63b2a82e,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/dock/3.webp,项目美术,Imagegen 生成，WebP Q90,木栈 · 修整主路,01d3aa45dc7ea708cb0b5a014208f976bc761463312f077476b6dd2c55edcacd,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/dock/base.webp,项目美术,Imagegen 生成，WebP Q90,木栈 · 初始破口,fb7001ff36a2e0fc2b81d8cb05dbdb73a9886b8aa22c14e7d8870df7abbab312,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/driftwood/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,c79c3118bc83214e9110cdad3833ebfa2f0a2721a73a165cada2eccfbb50db1b,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/driftwood/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,77f908d88565e86d3a5d175b69c1305295f4aa5bf4114d3cf2d250064c0913cc,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/driftwood/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,024527d8b03c55d2fe106c8577ba1d50bbadeba41abb86cf834c87b2f648ea5a,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/driftwood/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,beb1570dba920aca1f42d5505e7000f9bd511f84adcd23dea512d350dd9c3e7f,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/driftwood/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,f8daf1f2de6ebe48b76611558b2ec435c85e8ad4d1f29e876f91b403e0d0ca52,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/drywall/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,753808bec2d098c875c35710641b8d7fa37876b9f80f3d8545dea7aff7ddab9e,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/drywall/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,16a33411c540debf7a50dbc0ccedf75f0b700472942526c60e1ca1eea98f9180,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/drywall/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,76689f98900601ab658b3799914deb2a6c3b411b8fc2bd61d98d5ba67684e45e,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/drywall/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,a46376e81c6daa9682102d87a8bbc8e0ffb80199395334d41fe8ce4639cdc11f,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/drywall/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,d08651f443d7b1ee8aeb935332897190ffccc03f521c66d264934a80ff217b53,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/dye/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,7467a710231361405a869526dfeb784d36f227e92be35362ce18805b98f008cb,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/dye/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,fe70ab6a2cbb9ba20cfd1ec8c89b664279e68abe3a8cf32dde0ac1dbd9ce7f17,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/dye/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,a3fb7c11371cadd121f87719323a131ab7c49af98791968accf1f82915a2812b,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/dye/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,2e125e7517e367770e78ab53a64955d5c288853ec394ac9fcfdf3bec7208dc9b,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/dye/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,0d6240f624de79ca10b7a07f25b1f6f1477156ea7ad40ed97eb5a6b1876352af,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/exchange/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,88437b0857cc8a920c4e7eb9b5b85cb98dee5a627f48d6c347d699b4758c94a5,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/exchange/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,f29666fc626597b65fcd8fd63a9217d75af8e7ed284353b68e09d7f2981881da,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/exchange/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,40e0a5b205f629a69798ad3f5b5564107db5071eb1a21955014b4e35a0d574b2,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/exchange/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,9b1f59e4640f285ced8b4def7b8e3e4543ceeebf009a568eeef766278163145b,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/exchange/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,29299180f597ad6daedb7ab66a8ba7dee8ca50892ae411d750c673a7dfef5556,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/ferry/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,2f1b7a0313c148015d2e5b2b502b8fb4b938521d28795474dad98f74ef40536e,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/ferry/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,7a40b4a7c7f4706bd872b2a6fb73bc709f1a09cec3084b46b6c6b67f74742bf3,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/ferry/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,f3653019c2d0839501d3222a31d6edef12e599dfd1a5dd36f95007c536ac7edf,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/ferry/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,2ed0e0772844327511a0d88a3bf3d142656cfebe3cbe7025b4232aab995c6e06,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/ferry/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,5fafb19fc52d3678b70a88072fffd99b2f128d3a3649279f4b22298ef54e2bdc,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/fire/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,d68f735a2250067eae05d83cdd1b793271dc3165a4c5dbd3529aa7a96d6ceb15,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/fire/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,d7f02cd50b44abe211cfe5e0d5efab97db9a1bdcd81612d286906e21629c5f88,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/fire/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,b21cf44145df54140333c237e015bc5eb9196e927f7321258627fbd722649273,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/fire/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,55937a13959fc1817954858a17dc6697c60e96b2eecdd2745ba92ae4ce89a009,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/fire/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,bc7339e6b84950cf0a47f6a2d11c273e8d804e6032cba6c0613ba56cf634ec11,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/fishrun/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,5152e502d1df3bcc227f436e0e67d880a5159a39e8772c5963d25a7dd5611bea,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/fishrun/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,9004c04fa95b48c1511de59f7001beb74c9619b58edd96eb1ccc1bcccf682497,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/fishrun/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,931ea9353e4d8629c2ba32cd37fa49d6deee8edac6559278c59f648996b484ef,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/fishrun/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,4aa2e1863f523bf005500e6c6e6aef4215cfec961504141a30fd405f2270d206,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/fishrun/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,c41b930997402a2d4118992a66bd17010bb54e53f7ac61cfaa679fc1424fa280,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/flags/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,d5ce0a0d97cc9d28d24fafe07cb77cddde420882a02b2143437159c7dd49f80b,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/flags/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,d8cf6c5c068110758bd8408dc94050704c5fae51951f951b4edab7137d64f076,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/flags/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,ddbb2218c33da1f63af57d0a05801788632e14c118883fed3f9e3e104bdc6356,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/flags/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,988905e89fdea8701d010326a314dd5371b4ca985dae96d0a47231f529813270,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/flags/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,7a2a38570106fc920ee4b94c95bb797135365e689ddbcdedd22b2615bdd12747,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/foundry/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,b60e9946202f5eb91cf79d3183ccdcb9aa5127047ae98cf743d70bc169b178d6,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/foundry/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,dc61b291a2bbb3af66ed7cb2c93f9b377dee82ba3f517c5196b7f58a4a7dedf6,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/foundry/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,56bf7a8fab37137225d84dff41a38efbbd63d4a42fd3853054b3fbc424765edc,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/foundry/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,6346fa4d9afd545ddcb038c5ed15ff7ebebdbd6b0425f1252fb66927872cbecc,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/foundry/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,298b0536207306194445b9551d92da473f335095f8475a0d3a7f6634c847c037,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/fuel/0.webp,项目协作,OpenAI ImageGen 专门制作，WebP Q90,方向变体,449d995f2e99f17d30428efe1915b58eaa0b2fa1d404b531048ce3a59fcba582,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/fuel/1.webp,项目协作,OpenAI ImageGen 专门制作，WebP Q90,方向变体,bee2ea2f9959d3a3dc14b12e1a16c0231fb5ec2138cd24d36eb88c16c53bdf2c,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/fuel/2.webp,项目协作,OpenAI ImageGen 专门制作，WebP Q90,方向变体,34a0e6c4cd6284eefa1a4112bb3d80afdefd3aac83d64750fcf1f651aed6348d,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/fuel/3.webp,项目协作,OpenAI ImageGen 专门制作，WebP Q90,方向变体,9cd4af9d9aaee7bff37f972b6f07aaffacaf68fc91760ffcdfbb1db2450b5773,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/fuel/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,59d4725991d652500496389594180db3446325a054c6b28b685601fb848458df,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/grain/0.webp,项目协作,OpenAI ImageGen 专门制作，WebP Q90,方向变体,8cbe9a9a630e19e752c173502010b9607c754b0af9fc6ceef7cd0a146a7c06cf,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/grain/1.webp,项目协作,OpenAI ImageGen 专门制作，WebP Q90,方向变体,e9decaa9f3fc97a6b958cba95aa00d9fd7dc800a8450dee5d9458db0d162f787,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/grain/2.webp,项目协作,OpenAI ImageGen 专门制作，WebP Q90,方向变体,624e5ff3964186e384c759bbbf9347e379b3f6ba51e34655d240d0c7f2c7d4b8,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/grain/3.webp,项目协作,OpenAI ImageGen 专门制作，WebP Q90,方向变体,61191e7bd5a49cf0e559761d8660c016dbe5d2ccce20b45f6ba79fafa146c508,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/grain/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,88a265ddb2a0d9d368ccb4101d2cc9ce941748ef44d6a6b88f8af21053425bc3,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/granary/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,0703129e4bb7d4d0639e5ee13898da5db77c911b4f1a0f9157fe4e1a6aad744a,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/granary/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,47595ce404928537b1cfe8a719fa3ccccfa1595508aa678f8cf9380913670006,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/granary/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,98b0e68c8588d2ec52054ce49ea51dd6d4ec074ddb4d98de460367733b039a36,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/granary/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,9880aff2db28641a81c06552d14db96d21034f802cddd83c25ed3fc565b707ee,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/granary/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,fd6af64b860962596c1e85f8a6823795c4980faf68aeeba32e0ad9ebb266f384,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/gutter/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,7d2fdc478c645c422b98b9b826c197c79b8798dd17223c51aee35bc138e3b738,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/gutter/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,ce9c70e549f625ff445a1262cebae941faa2f1c616ebe5fede657b09cad94cf6,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/gutter/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,65f9379a5060924e2e56db79d6438932d939c9c833713073f5bebef5c77b2eeb,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/gutter/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,1bbc038cc4adb7d2576e5da73916ad74669eb0b778775e7c4464473c61c855fa,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/gutter/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,39dde81be21708e3cfcee18cf684585123d71986e1247900d382271c3c4d4b10,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/hay/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,9d111334f479e34e9e861d93ec1ea39f35b7cc65c5bc45f173c76d8cbefb15d9,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/hay/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,c09a9880b3dba9778f548493c2b0fdddaba8b2cf9fa9b261a83d3b412be4187a,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/hay/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,3c560bfdd05ed54aa2f16c77a7f3a8bd9696b9837e37a5229790d29a54e90f56,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/hay/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,1cec1228aef3090bf7fa6ef129d9452f65e617a4c9d2b712d597c9584837e814,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/hay/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,af0f94daaa8dd100a2dcb4d3d0aa2389f3f87ec44cd6668e3c81bd6a48749c15,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/heavyload/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,a7e3bddd677c0918591c043df14b5bffb6ae2f23a5716bfe928f19f849d4d3ff,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/heavyload/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,951491aa10e0fd51dce4670d8cc4860fd0791eb884bab9350c7e0d1d09a314af,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/heavyload/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,39c40b21a90fa8ade03e95687964e8dacf55c60b52f081523814153d45be29fe,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/heavyload/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,f62e55f92a799d190a62e3a0ab8fbfe095d8dd4cd8ea111517e55bea73be0e16,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/heavyload/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,bae60cd92dab23ef5ea319763ab246ac93b26f8ded54694872b431a007c2ed05,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/infirmary/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,af792ced1da035135924f6cbb9542cd209dd3d54d15bd56a635aa55701a1dbb0,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/infirmary/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,6eda77a82407b10f18853579b668ac1d84386af0b6b9a3c4cf5e3a7e50bc1fb2,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/infirmary/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,d83e467c591329d684485843e27103c87130e6ebd127e5755fec8cdeeaec0920,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/infirmary/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,5c25af1d4efde0baf9a98119c42419c279c3ec1d50ca68ded7fc26696588b2a5,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/infirmary/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,1b696f908492b3e00ef47789f4735116b60301ca8648d91021c4913600104011,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/insurance/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,7a1c9a3adcb865c1c7f6e061626c54ce8456c1a663e1c32743010b2b3082d8da,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/insurance/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,f1013f2db399035bd98be6b34983f578e0f6eaf1cdf2dc088c4fd4f1d210a976,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/insurance/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,0286aa9f346523909f8dfcacbf18539eb898ee73f503ffe6ad58c8ecca9c8397,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/insurance/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,bb31082adca27d0b60eee92012c3b1c06b02d8b1e91f2c47dca4024105daedef,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/insurance/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,1f720eda18bf01363d886e480d5948543fbb205eebd60ac8d39fdc0bc1fe27eb,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/keys/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,95bfd3189be7188789d4048577c53d05c42bcf030a6eb875862ad2330280f52c,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/keys/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,2e0e8d434e0cbc75f5d737468641c8b5aa4f2f7093cee6a9e8ac3f92247d8a97,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/keys/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,5e37777f75c322d5d38de7eb3ec99200f4876b5eeb71c1da07272302b9ae31c2,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/keys/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,4c840fa93c5d104b3a296c4bbb997526beecab761823aa79b5b7cfd18cf95d00,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/keys/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,4a7b75b98c4b8053a123b606b2bfbff60f5ffdb8a1b7d30dfb9865402afa05d2,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/kiln/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,08a336d2876de20e7f325a91b6ec2f9556829fc3557cc9b2a5c9e45ddfa4b3af,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/kiln/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,7ddaeaa98567e9599e0d1bc4dfbbf8796d692ee8074d1e9d501e36ffa4da0d99,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/kiln/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,ee62b50beab95d9c1a8624bb26deafe0d263d10eddab975abed5e5f34cbf3bfe,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/kiln/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,fa62f6dd76668452638048e21ae9e4403ed33ce391e31de661d5e15bc5e9d9bb,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/kiln/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,d3a607c0e3f592cbc8847369c190bf8d5f10b0cfcc02c8572b7e03d7cbce8e3f,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/ledger/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,1c0fb41756a5caccf32914c081f9ac20ebb12e9f9d00417784fb28bad5978938,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/ledger/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,772d1f3e93bf8585ef88ee5929e444031aa4905b2b7f814340377c07cb720fbb,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/ledger/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,2b22cdbc5850855f6cbf0114b2526e23f76eff0f063fc38f54bfa30bb7b94572,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/ledger/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,0ef03fcc0d7e62f01a5bdafd09c46fc637ab70dfc88b7b677e5e4ca805566847,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/ledger/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,54748335af386d0465def79d4026970fcfcea8e20195512d41e8538ae9875d84,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/lettersack/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,11858352d6de19cd59a8b8de56d94d1a3ebde402f8261e8f6c00af26f4e059c6,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/lettersack/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,6cbcc2f6fc773279d7fb7c8beb3111a1135aad60411432c9946ff0b4bebc8837,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/lettersack/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,64ae8fdb21fbef79c3624305c82fdf2fa12b0ceea12029e0fbe9870784833e2c,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/lettersack/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,24b35f66728bc9f74cdc27b8e22e77bfa60b0a6c090c3493d8796e0537e7ca06,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/lettersack/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,8b8389903bc734733ef23baa5293b3b0a7cb485f01d6f152c53c40668a3b4f63,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/lighter/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,d03727f5da8f01dfe688deb2609809242efe2b5d3a3aa6744d763d5701b646cf,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/lighter/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,64701540aed83babe2479994d0c35ca0d5e3481b21f80fa5dc9f9c5b19969957,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/lighter/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,1169aec7c81e6652934fe5a56520f4b940b73e7103774ac53a7ef8c0e2333a37,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/lighter/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,947afea4e4eecda996143db335a5e57b474b63c373f0885e46ec8b4c590965ba,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/lighter/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,480e01e93d131692f67270cc18748f8f4f7f256a0dddf03150954c470ac6e7ae,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/lime/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,fedd81d547c747c8433329f166095bac951d8f425df4b9e9c15148f26f965dd7,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/lime/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,b6807ae8efa1ed8cc6c80363abfac6f231c44c9a56087783ef963d9024bbd06a,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/lime/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,5c9a0794dbdf8a06508aad5341d8a082ab97fb9c9acbc0947a4168aaff991ccb,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/lime/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,d07274d82e6107094911b5f0928a35b7c1e6bc8ac87418653f023c89a877d799,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/lime/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,dc3aba1497713def4e43fa465536d4c00819294f09b1286dd9f877fd5153cf2c,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/lodging/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,03a1afb516e701254198a21767de18d0d355773def14253c380aeab4a1da0df4,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/lodging/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,70dd657b9ccc335224f64fcdc9034686eb2476785526af740895479d279e9c9d,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/lodging/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,c617034a6f114d5ed218cce51b4e21768648bf6bd14e33299b2dc45590f14b25,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/lodging/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,da2bbc79f852217a7f470741cdf25d9cfa67aa1c5565a090e38cbc991b4b57ae,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/lodging/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,8880eabd60e9bef96f217cba78d2814086c3f247b8e947ed001b6f9aab9a0924,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/lostfound/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,a3d19eea3ad6f07b5f68923e8118b479f0032ec91c89dafaeb6cdf46928e86ec,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/lostfound/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,2b3659cf958bcc72668a6c953113481a970f5168ac90ef23569e08accc7980a6,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/lostfound/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,b2df93fb9feadb0e13ef7b7ecdccf2df83e3a529bedd9b90005c11f647620d11,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/lostfound/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,37fa79bb26b29ae31879289762c975a3b08195066d9e06ecfb590002c897b248,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/lostfound/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,4a929f41f7ba26e87833093922c90bcc563158612464fd687b5bfb4514630910,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/mail/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,5b3bd39e60c0cfcdff3345a9ebe2b515439871948df7ded9e625bce6384bf813,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/mail/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,388c15987005655505fc15805b01cdb5fd1f4311ed6f2601c7f9ae3a076c52a4,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/mail/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,9b7051fb8989ac3ec993333b58c5fa7072ea9d2794573b7a84f0c707e82bb1c8,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/mail/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,b15c21bdbb9d68f66c1a55dc49af04b51990e74e50755f0048a205eec2b94cde,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/mail/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,838eeb4eb4ff6d8ed43b49be2fb6ff1bc32e3312596e41db5d4b6fc3570563e4,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/market/0.webp,项目协作,OpenAI ImageGen 专门制作，WebP Q90,方向变体,7e6028f61fb9e6898e03a623278c7789c2684cfaf903477824fe1dc01c2ae110,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/market/1.webp,项目协作,OpenAI ImageGen 专门制作，WebP Q90,方向变体,4cb6ab8b6e8600f6abb0bcde3b584861e6e696d528431591227c8572de48f8c7,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/market/2.webp,项目协作,OpenAI ImageGen 专门制作，WebP Q90,方向变体,a6a69c3b3e57cb5e05d4c8466dda94769c5188a350e8e9e78670772414dbee3e,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/market/3.webp,项目协作,OpenAI ImageGen 专门制作，WebP Q90,方向变体,3e41f7852f4804ca5d88d82a1a0bdff357bdabae49db2a282df51576794c0d7c,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/market/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,82c1a87eb7e361ac2ab5af36a8b3ad69620e192f9262b2f29d2288a934cf30e3,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/materials/paper.webp,项目制作,程序生成，WebP 无损,卡纸纹理,8e03bba6a9abd360cd8853f383d6ec4808240b10494cb9ea9f74d520c0e3e3ac,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/merchant/0.webp,项目协作,OpenAI ImageGen 专门制作，WebP Q90,方向变体,20747de1484a6539fb107f5fe40c8b132691a66b0e7b04e0693ed3910cf2d732,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/merchant/1.webp,项目协作,OpenAI ImageGen 专门制作，WebP Q90,方向变体,a56289b8b6ad6b6daa341f4d3ef1659e98ac66c30cd39f929c3b43583b655a72,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/merchant/2.webp,项目协作,OpenAI ImageGen 专门制作，WebP Q90,方向变体,7bcbecccb25fe0f4fc9ced4028f0a3243d9a4f7aafe6176f1477e1a592b60c12,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/merchant/3.webp,项目协作,OpenAI ImageGen 专门制作，WebP Q90,方向变体,159bd2e0c8e671015a89e0033650813557e0b5da04f9a78ffb8774776295f728,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/merchant/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,859a38ec54d9c5849829dd4d4bdba34386170d6845626f1eadf63d0ff8ff7197,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/mirror/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,61b861fc449dad4bb7b597386ae1e6c02cc560f87aa4b687479b1e7f354e9e0a,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/mirror/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,f58d87f2542a66bcbb17f541c469f4af422431e05f133f0f0bc8eb767f680ad6,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/mirror/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,531073b9f9a82338cbe1d53c3150b1fdf89fa587c0d7644c5599bd2112527336,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/mirror/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,3518b4e7988580fc3a9446e6c1e389f0ccdd3a4c4b7d1ce0e090b9e6d6b2b6f6,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/mirror/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,9ddc43559a22fe13232eb4a6884dd564eb07215d4d89a03423f5700d3de0cb39,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/missingnets/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,3f6c44e29763e038ac4241faffaa802bc52875d830ec2e8300519e5259286a57,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/missingnets/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,4d1e825f51e1a7ba9d924c3a6bd0ed8ddc303405a328e0ed24d6a1349cb522ef,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/missingnets/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,6b9f2c8b5f25d57a52d27814dd755af0748fdccdbe242c216ce23597cf6047d5,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/missingnets/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,7cc23074fd5fe3652a82c280b4f43e4dbead100c64e0e04e17169b9068960181,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/missingnets/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,ffca7ee044eedee15e63bb644071c306fe50bfc280ceece19e8b8001dc3b64f6,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/mooring/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,7dd1968da53e85dd9bfa5992741bdc7b77a47b9d2e76206a999df0aad55b62ac,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/mooring/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,807db611b76ead37825fd3312c3d35ece90fc6dfae43b03a965853c153349a76,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/mooring/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,3a00efa67499f2694cdb8b3511b30cd9f4bf646fcb5cf554a64167e4e579969c,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/mooring/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,546af472c40003771f47bf9c994ad724e0f1fa11e0149f61a029786539298dd3,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/mooring/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,e7456844ed9a4e2c3e2a2876c2bda8af0125a361dd4f0f0fa56c1e3956e13917,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/nursery/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,c214399bd49b58f7404b9389367ae9e5bf96d177e3bca7cd725c9f8e86542f2b,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/nursery/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,d58be3d3d6b835b84e6202cdef0331149c69ccbb9d7e8ce2469da6338b17dd60,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/nursery/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,67886199dac2ae11e95d3742caa4276e1df1248b39b6ad38a75b12a79c938257,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/nursery/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,81d6b8226163a0d75229772a00c4786fa62a01518bc9f29baf389686cc931793,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/nursery/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,7a9812960b9fc5975c48c4cb4aa0b169ee7478443db790b2b78838be997e4560,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/overtime/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,0ec7b66b1a8f0cc2a9c37d9d638c0e2d863411eda2e51c345407f8b0bc851668,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/overtime/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,e2e1b51505483bf56ef9b0b5ac34ec8c5c816bb0ccd13179ab9b111b86e03e8f,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/overtime/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,6d2d9cef3d5aa802a4c475502a8760df26df4a48fbfa8e2b21bb4ff915a1e393,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/overtime/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,305d5e6abba4cb13f632199a1a4defb7d78d1a694e5762bf31e20fa22e697391,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/overtime/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,9fd6302889d3dc771e45d34a5f48f4df89bc4fc3e4c45b404741f76ddd7f37a1,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/parade/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,7cd66878b61af28bcad8852ee9ef0e25eee006eb45681495ae7bfe2a62b6123d,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/parade/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,60e773349244bb29f59b077d806c57d49dac612dac5a8e60cd6355710bdea54d,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/parade/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,3e910b68e5dfa9982b13f70406c47a60cae1007e74d13a2aa843835d16288b2f,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/parade/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,38cfe5b34d4338ce033277f10f7b7bcfbd40cc14d8a082dc112ffd6ff5fc4a10,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/parade/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,10dc085321a8dceadcb74fd30b4584a8319d3914da8fc19a9b763fee5cac263a,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/patrol/0.webp,项目协作,OpenAI ImageGen 专门制作，WebP Q90,方向变体,98817d71ad898db0cf5f08a556c654ee1c9dc3e80c9c9c011ed34d536240787e,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/patrol/1.webp,项目协作,OpenAI ImageGen 专门制作，WebP Q90,方向变体,5dba52ac99bfb8f9835189f646685b4c2fc3e01d1181654bf7cae5ac05bba710,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/patrol/2.webp,项目协作,OpenAI ImageGen 专门制作，WebP Q90,方向变体,b20507b195ce76a428022dba928835a3edf8256a3fe66048e0cc1b85b93b4384,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/patrol/3.webp,项目协作,OpenAI ImageGen 专门制作，WebP Q90,方向变体,86eea38ce51bdaa671ad099b27d412983081b338872e8aa3a94cc894dfdc27af,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/patrol/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,86bca625c7dd4a0c004b574a7ce1e30a3c00d24f9705f10e960caccdfc2fb1e0,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/pension/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,23a6fa3b9b3a4ae4b4ef8b04e95358de0b78d64072686d369eecefddba29c690,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/pension/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,e66fe58dae4378378029cde16292379f8989f2b76aef29cfd7f4f4916b0f10a8,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/pension/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,459807d7dfc89cb94cd90a34c5a7ffed114b11c1b2c75c44789089c0fb7e85ef,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/pension/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,c2a25c274ecdcaa01c6c2b7b4a6bcc49cd76277f19fcd50930efbcbb7c768b7d,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/pension/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,011d017065f38ac88011000c1a2072d659c0039560532c5e4940bbfc1adc8f16,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/pilot/0.webp,项目协作,OpenAI ImageGen 专门制作，WebP Q90,方向变体,2817493a06880df58b19336a130d493da72a2dee64d0b87d47fbf4ad87d7a8d2,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/pilot/1.webp,项目协作,OpenAI ImageGen 专门制作，WebP Q90,方向变体,66584bff44a46888e1a0e0a65334c311343e35c0495d363c7845b0d33a6214d5,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/pilot/2.webp,项目协作,OpenAI ImageGen 专门制作，WebP Q90,方向变体,55012dd6882faca01074b264581411bd0ad56783d8a91405fa67be83e428be94,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/pilot/3.webp,项目协作,OpenAI ImageGen 专门制作，WebP Q90,方向变体,1b06de08e70a26381cb2630381dc1aa683e2d8c2add84a4044a9c83a1051ce88,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/pilot/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,73329b62fc01c47554b38eb10d93f1c1f2e111254792a1a8d6689f0438f36349,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/ration/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,eccbc49255b038c71dcae1d987fd5f829116fa940968f976a1873c566accb0bf,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/ration/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,01d59be4b74a78aaa511c2ccafbbc2f7781e4fd6312bc7d0735b087407637ab2,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/ration/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,8dd98d7f4fa112817b3f24a8cc0358451cdf2ff9112f6753e73bbfe8acfef3ee,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/ration/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,ab3a601e4b096e32e4f41a868b77b1d0097026cd58be9b5b421bab128008c9d7,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/ration/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,6a2a9c48dcbd60e7a3f8859791dc733ae7b7c16bf3010ec2a763673c3bc41255,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/rats/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,e09da46eaa0eed6c75e4904df290c56a0e42def3e59e5cbc82e0e0bc7b2c4c6b,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/rats/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,c804a4aad784c53bf736b0f3719612424d5b3963b80acc9c57b10b0de3279456,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/rats/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,3564f413313a782986cc53e8f4fbeac286a2f06ae738321abd756964095fffbb,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/rats/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,67eee145605454e8122d0cf2ae7bf81a4a52f563549eb9e0030003cf9b69db4d,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/rats/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,2dbb13a35f494194f305c31c762e0f42a4da82105943759a4490812a2c59bb83,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/recruits/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,0649466af8a84a00867514f41699b6c7b0b12b381a3ef2a81be3d9cd29acdb68,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/recruits/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,655b09a5525cca2fa554d8b4209c60485dfeec4be5698c4e33afd85fadf01594,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/recruits/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,c0cc4d824849d18c4e7d2c5bd8befbf49376003e6b58f3ba64cf811f6ac38685,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/recruits/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,48e1a0487274256eea84e1cc9ce7030dcbd058421495bd822de3ccaf4372b1fb,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/recruits/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,537e8ffacd5632258ba4641fdb8522fd99737b5abb088e78d24e9882751ae458,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/relay/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,feaf3ffd70fee9e54c5d807bbcf30910d6852eff0c0930c114397f6155b331b4,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/relay/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,804be575cc0171e8a9522326147003addb82d3795a6629d6441808bc30ed1dd9,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/relay/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,4e6d830c7473b849ed2cfb621d73750756074c4c5ce00cb65f19cbcf8f170d07,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/relay/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,ca1d5ef7f9703d7900db3b5d888c09061f3c33fc969c0be0f0c414bb3c02ec0f,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/relay/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,84aeb01c86dd86cf581782322d9fbe58db969a8db55370add8497ee89062d7db,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/rescue/0.webp,项目协作,OpenAI ImageGen 专门制作，WebP Q90,方向变体,c4251f1057829602d39f600f8c3e6a3e82771bca60a3f08f0980c092d3efe645,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/rescue/1.webp,项目协作,OpenAI ImageGen 专门制作，WebP Q90,方向变体,bd6d4f968d2bf29e964a4e40dd8c76e4cfe57107cd542ee2bab89e6059283ea8,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/rescue/2.webp,项目协作,OpenAI ImageGen 专门制作，WebP Q90,方向变体,56f43bcfd3e3a193a355b92ef2df1b7b8aa22995b4fdfb8ae31d4f09f413fe49,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/rescue/3.webp,项目协作,OpenAI ImageGen 专门制作，WebP Q90,方向变体,058be7ed11ea9b998faf3d4fe213437deb528ffe667c7d0fee63aa802a585243,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/rescue/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,234051d14d5f3c46fdc013f71ffb718e89856f31ae767307c720cb79a9e144cf,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/reserve/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,5ce0a08ad907990ad527fb39b9b55671fd31ab36ae7faffe4a8213fc0ecc833a,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/reserve/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,20d7b93d2efc745eb46d25bdc176f85ec478c19f1518cf74134153edc7c18d98,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/reserve/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,9777e2d33df6793acb9a16c8ac14f138b010ed725de426f8cac2e0c4e6dc5b32,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/reserve/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,6505319c198a38b6c52902117703fc625115915a1b700ec36d7803e2da5922d8,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/reserve/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,d5f2b81e92b61ac5a4c2467bb492d595e63dbc0d3d3c104bb8f83edbb6f0a20a,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/resin/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,2c5b8235e2fa0c216a978a8c67e2abb1095e30f9e823801eb00dae5458d0e297,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/resin/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,2853f1b3b8f21e07d429d5661e86ab49458d3159bc60967e60a54045ea4d367e,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/resin/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,2cf6d39854eb7176550129c38be6134675e0b057035d58a5efd7d0d88c8b91d5,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/resin/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,3c451e50ffc8468c2b8864a77259aa9c63292e5ac362f10b1309a1b39c970593,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/resin/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,6cef3a958298415cdb9868fd430b7fc93629fb98254ff1d109765df9aac0198f,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/saltpan/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,513f2868a221b7b4570699d2aedf8d246f38035945cde679909a61a5f25b2652,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/saltpan/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,bcc4db6ce1b27461db1c240ec4d854357bd9c75ece1f3f16c756b211631b6da8,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/saltpan/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,29c8b017503b7802810fbde2fc401201b0692acf38aaefad770aaee353b128be,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/saltpan/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,228701e182c3e81b255936539f6f824b6b06f2bd3a75b955b3f1120b4a11cb72,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/saltpan/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,0bc48dfe2c6bf8501129351688b4e71bd6cfa18b2439f3e974e386a30f463ef6,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/salvage/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,59815f820a398edd448396e6673293c842c8508f1185af89a4ecbec9bc850a5e,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/salvage/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,a026fa8f7735df0ecee7ee0b0de1e657b46e80c416a49a6a3949930cb39ed77e,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/salvage/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,488280aac33b9b7d2e91c735f8fd92db66809ed4876d33c9f1669c7804e39956,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/salvage/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,ad2d615e58e263a95522c9ad0b2d65d4e22d3e035ae9e934d5a81c8a1e2a928c,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/salvage/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,3582a354726ea31326c8cd6c162fc49d7ec039657e7909e064e96656739c0a7f,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/sample/0.webp,项目协作,OpenAI ImageGen 专门制作，WebP Q90,方向变体,08fbec5891b5e38a0aea9ca96d84b4c97823720cae0fe35b1910a69922c1b2c2,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/sample/1.webp,项目协作,OpenAI ImageGen 专门制作，WebP Q90,方向变体,f8da1429008307f5af13ef367f677993c119cfc2c385e6d4ee816d2450328aa2,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/sample/2.webp,项目协作,OpenAI ImageGen 专门制作，WebP Q90,方向变体,f89d0d58425567108e22d71446bc38a1838b0fa810b31d5f1aaf43ecade5099c,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/sample/3.webp,项目协作,OpenAI ImageGen 专门制作，WebP Q90,方向变体,58f996d9ef8d5e46b4282938f05c8140f1d1bacf72ebbd3cbd5cee370d4da758,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/sample/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,fbc6cdefe4ea05d09e049c652d4d6a3b1e0ee3b6a2e9a46d363bf94ddd53e3f1,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/scale/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,0bd05fa46585982fbf21c2e1b66237f69bcb26b45555ad1ef4500c8cb1c92c0c,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/scale/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,8b63f77414d1aa88c220d62ca185bfa1bf1b28ac333a6db72f36c5a616db30bf,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/scale/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,6007971e92035956d891889c74344dd5c4c15f21248a384ff9c21a0334769c9d,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/scale/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,b17575b3ae6cc36e20afc8635b097f9f5c0c0dbce9fa6ee25f359c20bad7b3f7,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/scale/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,78a82f5872dc4a1f5f8baa9fcac6545897690b777bdfac3742093a7873ecedd4,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/school/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,52f3429fddc1de233c7f339051194fb701f1cb051c999a2b9b06c71dadbbc4b8,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/school/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,a0588a2c3ac3795d0954bf2c98189223917c5af0659fc0db7a51674b85009efe,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/school/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,63168c07ebbcdefd4e67eafddaecf92a6ab1622bf2e321bb3d2c920baf5e7b08,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/school/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,57055dc1e88b58f96699e25c0dca418d6f69a39e1c93644918a82c4cd439e687,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/school/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,20a18d99a12a230b18c21fc3d7bebc038805b14baf60b20530d84846a48261cf,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/shoal/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,a4c59a883f98b321935c3ad84f927a425a4d2a41c804221076bba569fb2a4dcb,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/shoal/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,a15fdc849abaf7eafff64490cf2a70f0cb9b5be31514259412d32ef569ea9cc2,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/shoal/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,2f8ff131c8324fb1e41401c2c7f0297bf6ab9c6211ce37ef72baa836c019b94e,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/shoal/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,a06a1b44f1739f20ca9cf73fab048589896abbfbc69447cb410301e1b1e55d9c,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/shoal/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,86e7aa5f09fd4a3fb3244bf18896ef06eb6f5770161db4e41f033b3d52fd09c0,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/soundings/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,c8eb48f7ba4d8d876e54243e1575a29c945c0ec5e6e57daedfe70447faa8aa39,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/soundings/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,8d7f10b6dec30d60dfdeea63cd3574c82ea9068ec07020ef9412e728dd425320,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/soundings/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,5d78c6187b77fb4491e822de4475b025f8faf851c20bfc6d480d45dbefaf4d0c,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/soundings/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,3209d3aa3039e98556945573d8a31b91e7bedb6b8fc4d77e5634ef43c52ef16d,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/soundings/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,bc307daf51520fd4e53ed6b653af17ea269abc7e0022c54aab62524b61a1bb68,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/splitlot/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,7baeb02f25b90803793a223809647ad6482b2317ca49be437d817a50133e4540,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/splitlot/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,f282bfc86f7392277db3bd759167ac20a20bbe944bc679d0e7fdce69c8cda40e,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/splitlot/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,c84dd3c39dae6036ec19c569192f5c69f8802abf14fa6ee324e44f73437e11d8,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/splitlot/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,5a84ca63f963b3b75fcaa1b081c2da83a21a4fd295ace5ad58b5fde1e00424d5,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/splitlot/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,dc2f49df6c6d842de3745aa6e1a5fbbf96118b7fbfe1cb8951ef764908f99166,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/spotcheck/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,c51a4b98f191293215a22497db3c600587b0278750f135c92a2620a54651c191,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/spotcheck/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,c333a4e62ebab33d834a6a406d5856d07b217a34479327f7167c165399a12bfe,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/spotcheck/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,a1452bbd65408a57ad56557b6e963e638809ed830833065196173ca580a75d97,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/spotcheck/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,d307dfba5873bd3a03aee86bf3f6bc251fafa7dae0984c37b3073d41c9aad857,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/spotcheck/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,02446cd947d64e8795eb65c5a21da04a2afb2b5760ffe75139a126f1776a1c10,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/stables/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,0cde7832ae896978df4f5ccfe3354546ec66da46cb81c284ae1458a603d3542b,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/stables/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,216617ad5489bcbfd7e48b10dc76739d2512cd779db7f99efa92cc8bb420aa4f,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/stables/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,3ab5f388782e6e377e65561e7cc9256c5b83a46bfa0f088dbb3f03d313ce4946,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/stables/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,a656c4157a1a1dc0b46843114455054bc2685388fe1351fe5cfaf6fa064b5db2,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/stables/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,cae47cf1c750b39153e3dcc9aa1c42561a7b203c4d72dadff2e36a917757b326,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/steps/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,9eb5832da63e440a3c9aa8f7a98e2c6ae9f5f993cff3eecf52ac822b1adb4404,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/steps/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,02fa83b928744b7c24bb3ee37094c12eea271edfe0e668e2da206ad80885b165,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/steps/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,449d29f13fa49698d572d0776d1f920ca6978a7e0ade133a5c6978f945157eea,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/steps/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,8732c8ee1059bc3122d98b8db906c898d5ff13c46a84f7b9e3d17e44cd1b3a33,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/steps/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,9b4ed4226a6daa8af7448c7d66d51829518ca3968cae7338cf55f47f963a8b4e,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/story/autumn-close.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q95,剧情图,196992006287c6f788eb1057b5d7af291631f286ad3ec83560514bc07f2be7e6,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/story/autumn-loss.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q95,剧情图,6f18ec11160d771915549911effd4cf0fa76da1acbb976a74ec53456f8aeb7d9,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/story/autumn-open.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q95,剧情图,d1e88d351d287a063181cd80a0644910e0ae2bc6742286548d76d7b56c302ef3,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/story/autumn-win.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q95,剧情图,4c9872f7706587ef87f202193d13a10abd4f797aac5728d2284fdcbf4b29f02a,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/story/board.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q95,剧情图,738c23465b0023dde31af0d751d6bb0c05e88010d6aec520a98f462749640322,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/story/boards.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q95,剧情图,a17e8df9b8200a8e088ef38b1fe5992bc6230012f3b329118d91712f603110df,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/story/bridge.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q95,剧情图,4e145dc6143fe84d6c9f1ee27f459f1b5abb6b269b08d60ca4b197c2a1750ac6,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/story/bucket.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q95,剧情图,8544c03bb4923bb5d61bfa148252574fc0c3a537e7bdbeeabdbadca17f4f0f45,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/story/cart.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q95,剧情图,c095ce6706cf87fba450ff01eef7229258b6b55c519d2036f2a20418bb3aed40,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/story/chart.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q95,剧情图,1efdf80c9d90fd4193e91248e6466c3de0e40d8580ccc72ccd2877c3085c9aee,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/story/clinic.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q95,剧情图,90c020797a88f40df9af23124d7e31c8accf96886428718e71622d325d1011d5,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/story/cloth.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q95,剧情图,a398389816228ddc4134ebb8e3d43233aa736d8b47a4b9a53f6943ad02a88f3c,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/story/coal.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q95,剧情图,4e90b8bd59472ec1c7fa361ca8b354b860c0e302fbe66866c603e93f0149eb3c,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/story/crossing.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q95,剧情图,42526fd06a88777a942279305c3884f28868b74529ed14dbbc66036b9e5c94f1,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/story/first-loaf.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q95,剧情图,7512d08ed046e3139090ca784aa50213ebdecc7edcbcc18eeeeab24a2039f572,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/story/fog.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q95,剧情图,91985df70c432bd94648a5c43f0b857fb8d28fe307e1a883360ca32dc78e98b5,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/story/food.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q95,剧情图,f6a1d69925423cb38ac3e47e9107fa5f7ada385fbae3b2d9ba5dbf3122f9c278,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/story/grain.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q95,剧情图,c5dee05a8555b8a71ce2b6f4151180482ad153ae755728f6deafa492d46d6d05,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/story/guard.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q95,剧情图,8ff1e5356cfac1dcaaa5b13338154b6aba69d68187e1639104ea41a59494d3ae,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/story/ice.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q95,剧情图,84b469880ea9a53ba1819a08e496a23760541a36ab4de7f94b3587c0ffd4f75c,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/story/launch.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q95,剧情图,e05a0964b589788e73ff1f82430c27893750fbf0cdff7235c1a1db8345ff5621,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/story/lesson.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q95,剧情图,2e6cb028fcccfe75740d6c9e201a4999c0fb57827ab11a0c33ffd0556bfd8c37,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/story/lines.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q95,剧情图,d0b6190102dfcf1a0ff1a1230d7d2e74f53fe9f500fe52a1da7b05d77140d59a,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/story/margin.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q95,剧情图,bf4adebff336e6cdf097d0e72a348e11119f0a01323f70e600c98f33b8ff140f,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/story/oil.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q95,剧情图,caf2471469e2259001aada5fa38aec9e240ebe863c668bf7aa9159895d1ecb2b,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/story/pay.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q95,剧情图,18b7516649a840ddbfed56acb5de599bcb57d44eefb4c67b7b67e9bc356d6cb3,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/story/pilot-map.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q95,剧情图,b1ca817eada07dbe56f4028216dd5f6231b7c67cbd7e06f2399f7b589dbed24e,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/story/reef.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q95,剧情图,ce236d51b583f7aef0de2bcd6b8b6c780552ef9f59db3ab887702a56268f8c0f,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/story/spring-close.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q95,剧情图,5623283e894f1ccaca9eb64b2a2d5807912d280a168ef378a61d0ac5d72edd19,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/story/spring-epilogue.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q95,剧情图,d8f982d1f3303f633538d60e86bf5e5522accf02b6c06ba453b7bdb0ac6ad278,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/story/spring-open.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q95,剧情图,b86c96b1481b50d36b08fa64e18d4c4b66251dd6e7d8cfd4245424a36166b9b9,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/story/store.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q95,剧情图,1285b30c837c212ae6fad2c4d54422f2be99b70ddc1ddcddfcacb8e72d51e7a7,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/story/summer-close.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q95,剧情图,ad746f7aebe706966c7b78e0a6fdabc28a03a5950f570b2fcb89e7086873bdd9,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/story/summer-loss.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q95,剧情图,5bb931fc00ae8d69d04ce90243a8411358d7e88af22e8b20a4a4723b2355e68f,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/story/summer-open.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q95,剧情图,c83052d72b7781e924fed7d25563c13c14ba0d77dfa31f2e16fa2575db8aca50,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/story/summer-win.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q95,剧情图,381ead98d6f7d2675616608ca2980bb4db9484967d5bba2c4e06eb0ca31e87a8,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/story/tow-line.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q95,剧情图,5282eebb90204d352d475194c4b958e86697b8087fe2e853b6c85739228ddd86,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/story/week-basket.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q95,剧情图,6dd9f8fba361bac7e55d54b6dbd464759a234d16692798e80683b4a8efa8d66f,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/story/week-bread.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q95,剧情图,3248c4af31f5db8ac9d580fc19e51a8bccb8d84fcf5762e59cfc3bd7e061bca0,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/story/week-crumb.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q95,剧情图,49281625fdd9ed7bef6105270dc5b240602a96ae06b1d43fb0da56ecaffd5b1c,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/story/week-light.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q95,剧情图,9c415fcb0f1d447511603896ab42e4f3a4e809644cf3e0d7a796edf378cd6fb0,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/story/week-pool.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q95,剧情图,66e106d280ff97c4d41624095e23fc19c8dddb608ecf11af985ab352ed9bbea3,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/story/week-quay.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q95,剧情图,e90c3cd299701a002e4df7c41e0e2c368134ca1b6c73a98c9b13cb848440fe4d,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/story/week-toy.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q95,剧情图,01c20f805481cc0e3808bdd959d4de93c5520aff2242c772ce9d921e4110705c,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/story/week-yard.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q95,剧情图,85f4997c61faba83441667b8b57a9845951e101853c7f740e837e6342fcd260b,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/story/winter-close.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q95,剧情图,d922e1d890105fc0befdbb030958eccec0d8846399559cec194a7cb5b0f44bc8,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/story/winter-loss.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q95,剧情图,8af71b06240a6fc5890229d9af7ea24287496acd16a59d4f7739e3714963e8d3,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/story/winter-open.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q95,剧情图,e17405f0bbe63ea45efc20e6bd6c3c35ee3ae7a06d5c7868096bc44e774df8eb,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/story/winter-win.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q95,剧情图,b0360e1d7f3158b6ca1338edac2f088a61f50737ce8bdd0f9890bcbe3613d953,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/story/witness-book.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q95,剧情图,1c1fd66f3b63de43983488cc18c86f2cf843e33a97dcf2bd81a2f9ab98d36642,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/subsidence/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,cbe096d7e9631b1aa55c742a8460f7df38195835f869468849c391d1ab80af14,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/subsidence/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,4cd28442d82d76473fb844f60277fc5007506516336fe3b0fd8d064a235f7425,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/subsidence/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,57969789c2cc3e49966e8a759e9fefdcda51be07e33e882f99862784b852cb92,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/subsidence/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,8eb17e7bef0e9f7fc5ae9e13fdd009b251717a52d6846c459e4f307d2c760b25,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/subsidence/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,925a183df17c933108f492281f66047a20cba774da4e341946ba9920afcd37ca,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/supper/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,b6087ef12a8afd26016060b39c572dc70c3538f6e16902aed091b5df640df9be,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/supper/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,5aebcf473ba6c36e771ebd3cbb4be372f483389493316e9d919ed5e58046d754,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/supper/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,eb7c045719dfe54f6570b1275bd4ab44bdcd3b2a6b59ccc19f27710288e2afd8,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/supper/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,f2c0276abb74e64dd8bd85ad867e4539720328c000dd6d72274e08594ce2f6d9,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/supper/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,d4eef43f0ba311f95c263f402b5daa26137831c493f5829daccb87e0c7fde5cb,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/surplus/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,f5a18a2db919071fa9aba9a8f1ee2a3267789490645d81ce6eab6b4839108ee5,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/surplus/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,1b95c61093d9d85a40341a015e3dbed1466e1e0b210031a797f6e88bcc1555d7,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/surplus/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,70161108f27909e368e01c425f97746af5a7e38d04da0be3957039e8ea6b3e18,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/surplus/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,557b4e641e9e93fc64cfa37aad0e7291955b89dc5d66bf11f16dfa05fe885bb7,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/surplus/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,443b2a2c94f1601123765ef7cc2236fa18f969c03ebd78dc2c7a38733ab3556d,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/swing/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,9705378891ace7452121e5221efe7db37cfd3aa36d8f39a3b1f5f78f84db8467,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/swing/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,1d34f3d21284a40973941219d2a4e717c421079fb4d0608ec6adf1a495fd9e18,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/swing/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,43f71141326030366e18256da501d92e608c5aebc191c11654717f9c04bb1e4a,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/swing/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,ba005d07937300deb4fb1b62c97ae48c243c526ae4f5dfe1181bb4e01946c3d9,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/swing/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,0d3baf6588b612743e21ae208e8f7250eea254fba20d9d8774ce2767466baefb,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/tariff/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,58e091ea240cd75a7f00d053fc70db56a1ad3ffa5a06f8a004bc0f6bfa95209e,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/tariff/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,501cf446f6fe10edc36610a9eccc8e59ac37897b09711a2f7f1d182a17a813b6,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/tariff/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,79449cdd468cb188fe5d12a8862c8f9ea26710aceeaa9c3cf9813bb9c452bd40,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/tariff/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,5a37c62a9e01360c561b00c6a905a8c2b70c306a6b425e89f3d4ea4eb075ddda,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/tariff/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,b576ee5c5383cb6765dd26b3b357f7efba50cd37624686a03c1af87a68f31f98,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/tax/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,afd7689060f075cae54646e0aaa1e3e0b7520cfff3329a5f85c0317cf69b12dd,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/tax/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,877c1d4b62fec95cd8b82b1b397e4058b492d82e6f173f85349684b6528b530a,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/tax/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,6e1ad1c24fabfd76f0531a976273c1a5d5a29c75b9fa0121776410af2bd713ac,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/tax/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,b0cf1e9733998e1e36aa36bbb32df0d140b4f5227ccd07f146f76523fecb747c,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/tax/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,3a1a126a28ea2e7194abcd90f129bcacff711bbdd925bc34eabbd4b243435e1f,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/tidewindow/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,5b5428aa7239750d3a5c9a9c027ba01240bc8ec1262875fa09e1217869fdb915,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/tidewindow/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,51c0204d613d7ee54bf8d4e569b420e13f107ccfcab3c6800e5620321169241a,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/tidewindow/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,96902296100cb496b757143eccf58c5a58866a113deebfaddf4fe93699234f47,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/tidewindow/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,f4d0477efb3a0f4b2c98f60b34f42b5abb32009c072732419c90767096948244,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/tidewindow/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,20bc2ef0da233376da42458b38c9c2863b4ae7fc82bfcd6c3f342f929cf56fa9,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/tow/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,9fa9f3814e856594e913663b7fbd444f558cf099dbbed41bd865a7945025521b,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/tow/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,8ccf317b3fa669171705a2d4e60e55f2936351bf700796e9f9a5788219b69c1d,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/tow/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,33bd809c46ed0f889dbe0044be8f59fb409d5a9b3673a8366fcc5f90698ef021,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/tow/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,c79b719a173f3d438a583909a0f61a5fb17dcb00eb824f37fe2ea89a7c5f7087,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/tow/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,3f7e8fe8ff49dff12670eb0fa99cbabc15c15dd62003d22000685ebe548619e5,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/tower/0.webp,项目协作,OpenAI ImageGen 专门制作，WebP Q90,方向变体,433bb0f5a6ab4affcaa4bb583bc3ce591726eea506a4a6040908e847f710d194,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/tower/1.webp,项目协作,OpenAI ImageGen 专门制作，WebP Q90,方向变体,49879a2bc247bc34f307a2acbfbeec2d6e643da962179de8c661be7d146f7da1,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/tower/2.webp,项目协作,OpenAI ImageGen 专门制作，WebP Q90,方向变体,ffd27b68934f3ad0c2ea1be16da2dc9a6cf414784101633bc5fdd00288918ce9,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/tower/3.webp,项目协作,OpenAI ImageGen 专门制作，WebP Q90,方向变体,79ad93930efcb2345d2018dda5afb42d5829985e4e672ef44ba537b71c29df7b,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/tower/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,2547430121ab9e381435afcee85a015f99c2e561d080672d6dd4f835306ed1ee,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/turnstile/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,b289ea473c316fa47606b5d5ec73833575172836cfaa16e077e948840712268b,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/turnstile/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,642a7d7767b99a25a329ab5f435bc44b2d90c2ec4f6238f6ddfef3d43d9d8ef0,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/turnstile/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,92a69bb20c5a8b184fff014daf223fb7b024faef70348fb65084723da98f678a,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/turnstile/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,cc1e736b469b02d66d08db305be9e09d88a66c1ee98747a8d95367d3a0e22bec,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/turnstile/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,55046cb1a2757569343a6f1d14e9499ec6dc287cded4af6adc228c1cd8413e88,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/twins/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,db66973b7dcb74de939706864650199e002093b82d0c1aa1bcbcf2abf4c0b168,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/twins/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,83af1c32b48ddf4eb3f8693acdc8570152b26f4a876d236b0e91ddf4e9913f2d,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/twins/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,6c91bc12b26076eebd06651d6b2dad9040cc425a35d5ff26ffaa688cf7f4d7c2,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/twins/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,1903170d32a9fd4917a56d38d08e3df8d02c95ce44c1672f22e05c8480daa81c,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/twins/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,8487643313271b50e6c897167f4ae1e69846273842ad49453f339c4b64be4aba,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/volunteers/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,0ae039b5ae2cb9f0882b12a2c2fea5ec379a584e6070449d2aff11aac2a54b5f,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/volunteers/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,98ee8a1a11336dbbf03046ddceda8aa176529fb589e1a8bc4aaa9c582eb95657,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/volunteers/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,36c27d1fef7ed54d6b3c594fc0a6d010326575456b91ac3ab49bd4ce12d47d52,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/volunteers/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,7d4d1b654c07e5168e0a2a7bf42189807975e70390e05a727ed5cc517ac27850,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/volunteers/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,590c2c64139d4db8a0f712927cd56e7087b214a8ad5e0131401e0c151a45e1ae,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/warehouse/0.webp,项目协作,OpenAI ImageGen 专门制作，WebP Q90,方向变体,989231e1d03428f469e79decb243279bb5f004194b43de35a9e22fbd42ed9bca,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/warehouse/1.webp,项目协作,OpenAI ImageGen 专门制作，WebP Q90,方向变体,bceb99fa0870ee03f160a0fd2ddaa8ef3049eaead8b72883dfab7db02a9db361,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/warehouse/2.webp,项目协作,OpenAI ImageGen 专门制作，WebP Q90,方向变体,1a40b0e8dcf3ebbde855d708a05126ba4e91384f7e22e514a07e67b4dd5d3ee7,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/warehouse/3.webp,项目协作,OpenAI ImageGen 专门制作，WebP Q90,方向变体,3fe2f9e6498e3ae07b9c3b8c32a1e119f4c57b4315e91ebbef1c8e83f73a519a,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/warehouse/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,1628a1597153a1fe5cd90a29a1fc8209a16483e9491219a3c7cbdc90d4f57ceb,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/waste/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,362cd7d36f1a697fd3229a6e4505b93d25b16343cd240faabb78240231b48ca5,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/waste/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,729c22b888d096a170af15a500f058e002f58f714ea0748fc9882c9da930f780,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/waste/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,888c5711e1812484708cf572acf6aed4072b48783058af133e3bbf529c6f71cf,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/waste/3.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,feba01b878970564703acaafd08449ddf4bd3a569b88decd04084140e5fbb88d,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/waste/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,f64402c66aee59df895d4a0b51c79e3a973a7f39678678d1e88064109f55fdf4,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/well/0.webp,项目协作,OpenAI ImageGen 专门制作，WebP Q90,方向变体,d5579bec43f58c02df3c63a6ee0c1fb7a6d128ed26348ce08d85f187dd971bab,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/well/1.webp,项目协作,OpenAI ImageGen 专门制作，WebP Q90,方向变体,18fab6fbeaceed60a8682caf2ff7ae53cd9d8d83f4a6a351536757f83de6de0b,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/well/2.webp,项目协作,OpenAI ImageGen 专门制作，WebP Q90,方向变体,a8e065b31900b5f489565ffce474b2769bfc309627d7034cae9198d254c871b6,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/well/3.webp,项目协作,OpenAI ImageGen 专门制作，WebP Q90,方向变体,7ceb32b8a824791d995ebd344d1f97d4eb8179578c7545e173fef4c30bed3e2c,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/art/well/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,028c2de7a3300e7e920a7fe54f7b995af314f558d756b989386fe533af479042,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/card-motion.js,项目图形,项目开发与装配〔A〕,落位飞行、方向和续期动画,7daadf49594e4cb51944e7bda5fdaad33734246b5ec983116cf79333236ab016,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/card-paper.css,项目图形,项目开发与装配〔A〕,正面圆角柔边遮罩与材质样式,52a4ff389e1dae3f5e488f351762b6ece33034539f76c9540be02262b70a0db8,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/cards.js,潮灯港项目〔C〕,项目开发与装配〔A〕,基础牌表与港城叙事,045a362ad7a5bbac2b42b7eaad198ac9993c36479f4efa97bb678f205c2bd43c,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/choice-story.js,潮灯港项目〔A〕,项目自编文本与数据,三语方向剧情短句,e7537525922a3f7db83ca82d38648244cf2e25e1e57ef0775de5b6f700d962de,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/duty-motion.css,潮灯港项目〔C〕,项目开发与装配〔A〕,经典发牌、日结代办与落位提示样式,e369c7bcb7789d15a79b116db2e17a3ee56ce741538f3b2bb6a1a53eeeafb664,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/duty-motion.js,潮灯港项目〔C〕,项目开发与装配〔A〕,经典三牌同翻入手，按日结记录展示代办与落位,b8d49a70d719d047832e4f6d7af5ecac6d489ffde608faa36bed899621420b29,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/event-pool.js,潮灯港项目〔C〕,项目开发与装配〔A〕,候选池早期参考 ZCode 方案，按接口与回放重新实现,79f62ee102cbb99854848271cdb556abba29f8103e35b5617235994f083532f3,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/font-audit.json,潮灯港项目〔A〕,按公开源码副本的字体布局登记,独立文件和内嵌字库的来源与 SHA-256,6c4e64e5ac3b60d5c6a4f3aad00724a51304d1c9aa34dc241e0a87c6c8e29623,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/fonts/MiSans字体知识产权许可协议.pdf,小米 MiSans,完整原件,MiSans字体知识产权许可协议.pdf,4a93a27cd2bd81b3b5ecfd0a853144a876fa26938a93a68443c67d74172fcb86,游戏内嵌，保留 NOTICE.txt 和同目录许可，不单独分发或改编
+reference/fonts/NOTICE.txt,小米 MiSans,项目整理的三语说明与原版权声明,NOTICE.txt,f570646bcdc8b478d3969fae2ded6c59ac9470ef49146829acf0ae328d79c554,游戏内嵌，保留 NOTICE.txt 和同目录许可，不单独分发或改编
+reference/fonts/NotoSansJP[wght].ttf,Noto Sans JP,完整原件,Noto Sans JP 2.004-H2,c2f3b4d463500a2ddcd3849cded1fceeb9fd6d1c32e6cbecd568453ba50fc68f,SIL OFL 1.1，见 OFL.txt
+reference/fonts/OFL.txt,Noto Sans JP,完整原件,OFL.txt,1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9,SIL OFL 1.1，见 OFL.txt
+reference/harbor-art.js,项目美术,项目开发与装配〔A〕,增强版随包图集索引,9275b589002b7b188c7653b0e84b12412f85f8b72e8c6a57ad7343095e789b5c,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/harbor-build.js,潮灯港项目〔C〕,项目开发与装配〔A〕,增强版 1.4 Beta 5 配置,ed38da4b8b79f3dd8ae0e896b1ab4a04e3a7dc1cd5e7a65a2a8a91ff23184c69,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/harbor-calendar.js,潮灯港项目〔C〕,项目开发与装配〔A〕,早期用 Antigravity 辅助，按接口与排版要求重制日历,50b2406fc58676d68c082e88627867031e0ba154452f8bf19625fcf4466b504d,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/harbor-card-canvas.js,项目开发,项目开发与装配〔A〕,牌身纹理、插画解码与冷加载过渡、程序画回退,d18fb50203413b1d7d8e1c85f79a4135abd7746ce5b41c5410e2567e131c3126,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/harbor-foley.js,项目拟音,项目开发与装配〔A〕,14 类事件拟音无录音文件,e54e28ea51b08244f567a40b1589f0aedb20bfef49da9715f4104de3448219db,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/harbor-font-assets.css,潮灯港项目及小米 MiSans,游戏样式以 Base64 嵌入两款完整原版字库，未改动字体,字体样式及 MiSans Latin 4.007、MiSans 4.009，字库摘要见 reference/font-audit.json,420be558e84ec0cb54abbec4200063b46fcc7dc0462c98ee71ff70bc5fb9e4a3,样式代码依 RIGHTS.md。内嵌字体适用小米原协议，保留版权声明和协议，不单独分发、改编或再许可。买方训练、评测和改写授权不含字库。
+reference/harbor-fonts.css,潮灯港项目,自行开发,首屏可用的系统字体回退与游戏字体顺序,2697733c5887488ebfee608bfd0eeed0d42346b5796585d0476261b7a3294c3d,仅接线源码，字体使用见 RIGHTS.md
+reference/harbor-fonts.js,潮灯港项目,自行开发,首帧后异步加载本地字体样式，字体就绪后通知重绘,823c7316fe3dd997b6161464def4a0a73bd629da59706d9dca108f7a5e527aa1,仅接线源码，字体使用见 RIGHTS.md
+reference/harbor-immediate.js,潮灯港项目〔A〕,项目自编文本与数据,按模式和方向独立定义即时收益,f505b2120fe636deb0fc499905ef81e62ede6980dc21fae616b3ac2e8c4edc09,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/harbor-language.css,潮灯港项目〔C〕,项目开发与装配〔A〕,语言选择与设置按钮布局,3e7fc80fabb83fb03c2e00cdf9f856de762ac350a13916d79a6f84c31498cacf,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/harbor-language.js,潮灯港项目〔C〕,项目开发与装配〔A〕,语言选择、链接偏好与切换时保留界面状态,660570235cc22078a07b573fe1f7d2b89d42cee67ea15f7e671d4f70a4f32ed8,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/harbor-library.js,潮灯港项目〔C〕,项目开发与装配〔A〕,早期修船棚用 TRAE 辅助，保留机制，重写三语卡文、故事及回信,90183e9b2e03a091077f0be7211608920f842c5a25c9f9a3164b90d55121a7c1,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/harbor-music.js,项目播放器,项目开发与装配〔A〕,轮播与音量偏好代码不含录音,a24b9a81ec3d06b56e1595c9aee42fafd293e31dad38695ac12e8e8740811432,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/harbor-playlist.js,项目播放器,项目开发与装配〔A〕,正篇 11 首，无尽 18 首,9cdd7ebc114e1a38f529300f0f187154ea93ed67dc8737463c9bb46d6ad206db,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/harbor-scene.js,潮灯港项目〔C〕,项目开发与装配〔A〕,Canvas 港景及事件演出,60554c0bc860fe7f7fc852f0fc3c1c8ff2bb9d4e5204b372727197eb48cf0d0d,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/harbor-story.js,潮灯港项目〔C〕,项目开发与装配〔A〕,早期修船棚用 TRAE 辅助，保留机制，重写三语卡文、故事及回信,6faf3cd5e88945f6e1929ee2d0be6480312a23d7aa8191739165cc2b5acba799,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/harbor-timeline.js,项目开发,项目开发与装配〔A〕,三语 Canvas 起效、联动和到期时间带,83bf3afafd0b85e07569d8f32817c2226a20ffea064318be3cd3d92541066783,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/harbor-voices.js,潮灯港项目〔C〕,项目开发与装配〔A〕,早期修船棚用 TRAE 辅助，保留机制，重写三语卡文、故事及回信,0e0e81616cfd13e8da4d80f16fd646fe0112b199a246c23a689c931afee8c5d6,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/index.html,潮灯港项目〔C〕,项目开发与装配〔A〕,增强版 游戏运行入口,a469743c2f924e97eb61fd53e891d7800b234b7d7855d93733e20ed69347a8bb,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/lantern.svg,潮灯港项目〔C〕,项目开发与装配〔A〕,本地灯笼图标,9da12479ba23e2f8ab3007ea3c8751d8f9397ec53ac95859170ad68a8727f6c2,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/locale.js,潮灯港项目〔C〕,项目开发与装配〔A〕,三语界面、未选方向与当天安排提示,f6a12dc90c4201e2cee6daa1463eaca68560065d4ef136e7d5bc00b384bf2bb4,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/music/burnout/03.opus,Ondrosik,Burnout,For Ivanka 2 - full orchestral version · Ogg Opus 144 kbps VBR,3f47a9d1a4629d082058a470efb36dc09391b8eaae40a8dad2784cb05cb48d2e,CC0 1.0
+reference/music/burnout/07.opus,Ondrosik,Burnout,Dancing needles · Ogg Opus 144 kbps VBR,89ac1baa3be88799c4b275a9974ba92067528ffa1f3e52eb8fe28cfe6405bf93,CC0 1.0
+reference/music/burnout/09.opus,Ondrosik,Burnout,march 2 · Ogg Opus 144 kbps VBR,f82781a1640d53d19410e76966641827bd9db3d450b352a5917c20f6f995fa43,CC0 1.0
+reference/music/burnout/14.opus,Ondrosik,Burnout,Night at the old castle · Ogg Opus 144 kbps VBR,c04688ba1a05291e8667f3e0fdd1f57485f289c950eff38bb10ddfb6552746b1,CC0 1.0
+reference/music/burnout/22.opus,Ondrosik,Burnout,Sunday evening - full orchestral version · Ogg Opus 144 kbps VBR,8d4be451a0c50eed31d4d41ba1d008bb91ba9bdc32c10453389eba337a3fe6fb,CC0 1.0
+reference/music/burnout/24.opus,Ondrosik,Burnout,whispered - orchestration for music box and celesta · Ogg Opus 144 kbps VBR,000eb17b975e673fd187f3e3f3d04a777320b515e7e77170233a09d1015b5604,CC0 1.0
+reference/music/enchanted-valley/01.opus,Ondrosik,Enchanted Valley,Enchanted walley whistle extended version · Ogg Opus 144 kbps VBR,45f45c6ecadd1be957fe4e2bdfa84b6a1dd8da0d5abeb8ce7e41b498bb933d70,CC0 1.0
+reference/music/enchanted-valley/02.opus,Ondrosik,Enchanted Valley,Endless runner · Ogg Opus 144 kbps VBR,a9453b092089d294712610314f46ca62e5a356e5c54d683fdf4d3ef8d19862be,CC0 1.0
+reference/music/enchanted-valley/03.opus,Ondrosik,Enchanted Valley,Just a Moment · Ogg Opus 144 kbps VBR,9429766c1d7c8f04aa3f60a89ddc3df5f98f801ed2719cffa800af521532f0e4,CC0 1.0
+reference/music/enchanted-valley/04.opus,Ondrosik,Enchanted Valley,Labirint (version 2025) · Ogg Opus 144 kbps VBR,1a63daf028e5b99232619e1e8b23f2371e0a53254c18497e960fe3f069f6695b,CC0 1.0
+reference/music/enchanted-valley/05.opus,Ondrosik,Enchanted Valley,midwinter dreams · Ogg Opus 144 kbps VBR,bfa15ab4d3acc9fcd888ffef4ed7a540647b44b470c550d90a2d1d6436bdd4a4,CC0 1.0
+reference/music/enchanted-valley/06.opus,Ondrosik,Enchanted Valley,nostalgic (version 2025) · Ogg Opus 144 kbps VBR,e8105d29a81e0fb2e4fc8f3c1efc0b8acc25488f62b9eed61c2f83e9a89b9de6,CC0 1.0
+reference/music/enchanted-valley/07.opus,Ondrosik,Enchanted Valley,Playful Twins · Ogg Opus 144 kbps VBR,c4b6c3e5fc831322b9c5ef5e48c22c7183873f5f5db0143f0372b7079e646bf3,CC0 1.0
+reference/music/enchanted-valley/08.opus,Ondrosik,Enchanted Valley,Quirky Little March · Ogg Opus 144 kbps VBR,8ca88f71a5c95597b9a4f2a4866340b1882882a48739f7562cb942da7484feff,CC0 1.0
+reference/music/enchanted-valley/10.opus,Ondrosik,Enchanted Valley,Sanctum Resonance · Ogg Opus 144 kbps VBR,73cd9879da28eff29a5a87a5dc1cc3d0c15bf920b2d83e9925ed126950b864b8,CC0 1.0
+reference/music/enchanted-valley/11.opus,Ondrosik,Enchanted Valley,Santa’s Little March · Ogg Opus 144 kbps VBR,6d11d6bc76c378f480a4d5d7481468ca85199294651e9bbcfe07aae54b75ced3,CC0 1.0
+reference/music/enchanted-valley/13.opus,Ondrosik,Enchanted Valley,Snow Globe · Ogg Opus 144 kbps VBR,c7c92b5257245789c13a85592c8eaebe9f4d6c871aa2fd62b80729c930e99783,CC0 1.0
+reference/music/enchanted-valley/14.opus,Ondrosik,Enchanted Valley,At the last minute · Ogg Opus 144 kbps VBR,7c76428fa90c23b081366bd7626fdc135200e961726b67693eab2436bb85115d,CC0 1.0
+reference/music/enchanted-valley/15.opus,Ondrosik,Enchanted Valley,Violet music · Ogg Opus 144 kbps VBR,3ad3b8fbacbae040550f8a17d2f43898e5ee86605e3ebfb4f724d5f5c41af5cf,CC0 1.0
+reference/music/enchanted-valley/16.opus,Ondrosik,Enchanted Valley,bounce bounce · Ogg Opus 144 kbps VBR,8ee333889d0ae6815578f40fb1abc07601ac97900becaecec65acec45d0ddbac,CC0 1.0
+reference/music/enchanted-valley/17.opus,Ondrosik,Enchanted Valley,Violet-Music-2025 · Ogg Opus 144 kbps VBR,61bc9410d563c0c180fdb794e4f3c8a7b491c4143cd1ed7fc50a2c26a6cb60ef,CC0 1.0
+reference/music/enchanted-valley/18.opus,Ondrosik,Enchanted Valley,Calm Before the Storm · Ogg Opus 144 kbps VBR,ca0edfa3681a4d3ffc45a4e05737507924e8dc871d5b81d56151ba60bd6b6c92,CC0 1.0
+reference/music/enchanted-valley/19.opus,Ondrosik,Enchanted Valley,Cristal snowflakes · Ogg Opus 144 kbps VBR,adb4b4c6fe63f8f3e44782c03daeabf55c5a67ab8d34d0f8f318de33653a4bea,CC0 1.0
+reference/music/enchanted-valley/20.opus,Ondrosik,Enchanted Valley,Enchanted Valley · Ogg Opus 144 kbps VBR,74ae0cd68ce58acd53a26465b601cb7a00ce39c62f3043739636a30c83a54e97,CC0 1.0
+reference/music/enchanted-valley/21.opus,Ondrosik,Enchanted Valley,Face in the Grass · Ogg Opus 144 kbps VBR,edcc4c12a081eda1fa808e40d262d26df88cd0430d63f7f90fb34caaaf242aa7,CC0 1.0
+reference/music/enchanted-valley/22.opus,Ondrosik,Enchanted Valley,Falling stars · Ogg Opus 144 kbps VBR,c1a1c6dccf1d28901b734cdb0629919299c8bd85a5b5c9467bec1841a676770b,CC0 1.0
+reference/music/enchanted-valley/23.opus,Ondrosik,Enchanted Valley,For Ivanka 1 · Ogg Opus 144 kbps VBR,d6cd03ce51a1dcdcce2efd169ee9afea3e0b970cf0306cf255cb4b07bcbf72b8,CC0 1.0
+reference/music/enchanted-valley/24.opus,Ondrosik,Enchanted Valley,Forward Momentum · Ogg Opus 144 kbps VBR,7f3ab93acf7c4dde4d3596f7f93f5431a522d1565c2447e56810e04fc7d19b83,CC0 1.0
+reference/music/enchanted-valley/25.opus,Ondrosik,Enchanted Valley,Fragile Memories · Ogg Opus 144 kbps VBR,790b1528e1b1dec77804adb22242b00203c8f186c113d61740288371fcf24876,CC0 1.0
+reference/play-log.js,潮灯港项目〔A〕,项目自编程序,记录取牌来源、原位、实际方向、去向和日结，核对第二版复盘,9d55a5f4d8a10db70d60364ae69a58ee243b96b9e26dee80ab8abb61c637614a,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/play-save.js,潮灯港项目〔A〕,项目自编程序,手动存档、已入手牌方向和硬核承诺恢复、同种子重开,2c062d07bf13104a83310d1a3d408411a336f0551e7604dad03de55c12a85a5e,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/port-letter.css,潮灯港项目〔A〕,项目自编样式,首日来信、初春带教和日历读信布局,6d3eabd98fb2b03f98bfa023d3181ccc870f4577334da433d77c8106774b27be,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/season-access.js,潮灯港项目〔A〕,项目自编程序,按玩法核对通关顺序、恢复本地进度、附带前季操作依据,d45ed396fad703b622e1e4fb88a44215791c30ae66d420fcf2838e2622f84116,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/rules.js,潮灯港项目〔C〕,项目开发与装配〔A〕,三档起始储备、固定胜线、每日补牌与合法安排、逐日账本和回放,37330484a049dab19cd6f70dabc9e4eff3a87afb9f098e6567732276ddfa50b1,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/setup-copy.js,潮灯港项目〔A〕,项目自编三语文案,开局条件、分档差异与规则手册,0b0487dedcb6622af72cefe48be68242ac4e90c924a40979b782e9b59da6cf30,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/standard-art-goods.js,潮灯港项目〔A〕,原生 Canvas 程序绘制,仓储商贸五项四向场景,06ef58fdccac0709af36b4165d400ca6336fc1aa9201f207ac624b9171790432,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/standard-art-pier.js,潮灯港项目〔A〕,原生 Canvas 程序绘制,港岸五项四向场景,c7cc6b9b1bf800e6b3a619bea2211ebfd2b827608edaa6eca46f2d1dc3279e7b,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/standard-art-sea.js,潮灯港项目〔A〕,原生 Canvas 程序绘制,航行救援五项四向场景,954366e4f6270581c7cd5506c8cdd730ea53eba6a8052f10058f4936b1177572,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/standard-art-town.js,潮灯港项目〔A〕,原生 Canvas 程序绘制,城镇五项四向场景,b784b1985233f35806e7bc2b54d0bf5e074327b5a079a76fae07982f4e633c11,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/standard-art.js,潮灯港项目〔A〕,原生 Canvas 程序绘制,原生 Canvas 场景画笔及事件注册,14eb0ba316519bd69cee3a528f150eed32787adce1ac10b267bde517b86c48a5,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/standard-story-art.js,潮灯港项目〔A〕,原生 Canvas 程序绘制,经典地契、三季场景、补给回望与路线画,819096f6bec6f4f1ca0cad02f61ddf92e93d74128f26228f55eaa35bd40095c4,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/style.css,潮灯港项目〔C〕,项目开发与装配〔A〕,四向牌面正读、场位与硬核提示、看港口布局,9832af79978600fb1602d356525c8a87afd3e389b53135915144e0b4427894e4,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/ui.js,潮灯港项目〔C〕,项目开发与装配〔A〕,开局、用牌与撤销权限、转向、港口视图、代办与复盘,cee59d3f533c36b39686273d17aa358f38e95fab6ffc9bd8a9906b2c6def4815,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+RIGHTS.md,潮灯港项目〔C〕,增强版随包说明整理〔A〕,增强版 RIGHTS.md,71508a3f4886ec8fb46bb848a4109db4e1a61dba963f6958c7e8684e164f0f58,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+SOURCES.csv,潮灯港项目,按实际文件生成,本行 SHA-256 字段置为 64 个 0 后计算整表摘要。全表注：〔C〕Codex 辅助，〔A〕OpenAI 辅助。,bab54a9bea2202ad7a7f78adbbf967eb89810e07bc7a71fbca542525d1d57d4f,见 RIGHTS.md。全表注：仅标〔注〕的行适用以下限制，涉及 OpenAI 输出的部分不得用于开发与 OpenAI 竞争的模型。各项许可及范围以对应行和随附条款为准。

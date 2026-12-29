@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>潮灯港 · 1.4 Beta 5 · 增强版</title>
+<style>html{background:#082836}a{color:#fae9bf}</style>
+<script>
+const query=new URLSearchParams(location.search);
+const mode=query.get('mode');
+const lang=new URLSearchParams(location.hash.slice(1)).get('lang')||query.get('lang');
+const target='reference/index.html'+(['standard','harbor'].includes(mode)?'?mode='+mode:'')+
+ (['zh','en','ja'].includes(lang)?'#lang='+lang:'');
+location.replace(target);
+</script>
+<a href="reference/index.html">进入潮灯港</a>
+<script>
+const link=document.querySelector('a');
+link.hidden=true;
+if(typeof target==='string')link.href=target;
+setTimeout(()=>{link.hidden=false},1500);
+</script>
+<noscript>请启用 JavaScript，再重新打开游戏。</noscript>
+</html>
