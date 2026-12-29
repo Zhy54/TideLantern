@@ -1,0 +1,20 @@
+
+/* Local aliases are scoped to this game, independent of OS installs. */
+:root, [lang], :lang(zh), :lang(en) {
+  --ui: "Harbor Latin", "Harbor MiSans", "Harbor JP", "MiSans", "MiSans VF", sans-serif;
+}
+:lang(ja) {
+  --ui: "Harbor Latin", "Harbor JP", "Harbor MiSans", "MiSans", "MiSans VF", sans-serif;
+}
+html, body, button, input, select, textarea, output, summary, em, i,
+h1, h2, h3, strong, small, [lang], :lang(en) h1, svg text {
+  font-family: var(--ui);
+  font-style: normal;
+  font-synthesis: none;
+}
+/* A short first-paint hold only for registered game fonts. */
+html[data-harbor-fonts="loading"] body {
+  visibility: hidden;
+  animation: harbor-type-visible 0s 450ms forwards;
+}
+@keyframes harbor-type-visible { to { visibility: visible } }

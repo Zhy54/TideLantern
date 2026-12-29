@@ -1,0 +1,27 @@
+path,source,method,summary,sha256,authorization
+src/card-motion.js,潮灯港 1.3 经典版,原文件保留,安放飞行与定向卷纸续期,b6defded1931e7b73480b881fa267a9f23152dc685c4157893fc183ada628b70,见 RIGHTS.md
+src/cards.js,潮灯港 1.3 经典版,原文件保留,基础牌表与港城叙事,045a362ad7a5bbac2b42b7eaad198ac9993c36479f4efa97bb678f205c2bd43c,见 RIGHTS.md
+src/event-pool.js,潮灯港 1.3 经典版,原文件保留,曾接触 ZCode 候选池，按接口与回放重新实现,79f62ee102cbb99854848271cdb556abba29f8103e35b5617235994f083532f3,见 RIGHTS.md
+src/harbor-art.js,潮灯港 1.3 经典版,按经典入口整理或规范换行,经典版 程序绘图，空图集,a730bf467a64ff5b4b4a476fc97cc861db4ecd9f1f1f0256ff3f9625a3c6ef61,见 RIGHTS.md
+src/harbor-build.js,潮灯港 1.3 经典版,原文件保留,经典版 入口与版本配置,928c92157187ff86b41bb1cdf0eac6bdfa83236e89db6e2b0b67d6ba039aa61a,见 RIGHTS.md
+src/harbor-calendar.js,潮灯港 1.3 经典版,原文件保留,早期使用 Antigravity 回件，按接口及排版需求重制日历,50b2406fc58676d68c082e88627867031e0ba154452f8bf19625fcf4466b504d,见 RIGHTS.md
+src/harbor-card-canvas.js,潮灯港 1.3 经典版,原文件保留,Canvas 牌身、插画窗口和卡背纹理,afaed750736e712ab6eaa67e3102bf544813afdd1da47c1aa896647d2f77e64e,见 RIGHTS.md
+src/harbor-foley.js,潮灯港 1.3 经典版,原文件保留,14 类事件拟音无录音文件,e54e28ea51b08244f567a40b1589f0aedb20bfef49da9715f4104de3448219db,见 RIGHTS.md
+src/harbor-fonts.css,潮灯港 1.3 经典版,按经典入口整理或规范换行,离线字体接入与回退,0d0ac80ff758faf8cde096b579d676fedc6a9f104505b4d6bc1a0545336ae4f3,见 RIGHTS.md
+src/harbor-fonts.js,潮灯港 1.3 经典版,原文件保留,离线字体接入与回退,a36b9775010d39ea202d71e69e8e37825a97473cc86306005f587f1705c39a15,见 RIGHTS.md
+src/harbor-library.js,潮灯港 1.3 经典版,原文件保留,早期修船棚用 TRAE 辅助，保留机制，重写三语卡文、故事及回信,971fc90708ef1e9b3330a719a53addc6d102f2104cc4e708c33cfb3e7cc2d5cf,见 RIGHTS.md
+src/harbor-scene.js,潮灯港 1.3 经典版,原文件保留,Canvas 港景及事件演出,c6d3d80d9ededc256399d31e2162c1a79c90601ac11b2a8e45a4085cb57c9b8c,见 RIGHTS.md
+src/harbor-story.js,潮灯港 1.3 经典版,原文件保留,早期修船棚用 TRAE 辅助，保留机制，重写三语卡文、故事及回信,5a5c88f97a82edbcfbcacd1bf7b4ea9ba0728d17bb567ee4d84147eded0f2969,见 RIGHTS.md
+src/harbor-timeline.js,潮灯港 1.3 经典版,原文件保留,三语 Canvas 起效、联动和到期时间带,91f37f84d4b426e75e2cbddcad18e117672e6cb1b80c688b0533e24c86e1ff78,见 RIGHTS.md
+src/harbor-voices.js,潮灯港 1.3 经典版,原文件保留,早期修船棚用 TRAE 辅助，保留机制，重写三语卡文、故事及回信,358d7639a04fc41c6c824239333380e25782aba5cc7e09f9175c0c9e8e80038d,见 RIGHTS.md
+src/index.html,潮灯港 1.3 经典版,按经典入口整理或规范换行,经典版 游戏运行入口,e56cf5967563f17fae4ba1b677a56f3565afff16537265c834a7c38ef27c62ce,见 RIGHTS.md
+src/lantern.svg,潮灯港 1.3 经典版,原文件保留,本地灯笼图标,9da12479ba23e2f8ab3007ea3c8751d8f9397ec53ac95859170ad68a8727f6c2,见 RIGHTS.md
+src/locale.js,潮灯港 1.3 经典版,按经典入口整理或规范换行,三语界面词条,8bc951f4443b58da41d6a76a541a9543c83d41097f36d1592d5fc18a49a1dcae,见 RIGHTS.md
+src/rules.js,潮灯港 1.3 经典版,原文件保留,标准构筑与港务经营共用规则和回放,7c305810030702f69737f6376f41496aac940dbdd245151d93dc6f81e5c56c6a,见 RIGHTS.md
+src/style.css,潮灯港 1.3 经典版,原文件保留,布局与插画窗口淡出,76cb5a5b67fb74940cd3ec6d578575fea048cccdb3b518531b3da515896d8d7f,见 RIGHTS.md
+src/ui.js,潮灯港 1.3 经典版,按经典入口整理或规范换行,双规则交互、操作记录及演出,2f44327a78c482ee0a8f3b1456585004245821a8c764eb4bf1199adacc76c1c0,见 RIGHTS.md
+.gitignore,潮灯港 1.3 历史快照,本次整理,排除本地构建产物,fe56da5f27d174b011ca65d2c1c9be83ca19ce1428e1594f8ed3ca037e8814ed,见 RIGHTS.md
+build.cjs,潮灯港 1.3 历史快照,本次整理,离线构建脚本,63ef0818c49d2b78757176e261797b364eafb9e582b9d6a840ee1e50abb7f101,见 RIGHTS.md
+README.md,潮灯港 1.3 历史快照,本次整理,快照时间与使用步骤,12f26eda27a67509e29751526bc95f3f42408bbe95e5965688f4a00938483601,见 RIGHTS.md
+RIGHTS.md,潮灯港 1.3 历史快照,本次整理,原有权利边界与素材说明,ec07462e0a93093f1a2a25c00deae407a50878dc5630a9b0cfc844f99d0c181f,见 RIGHTS.md
+SOURCES.csv,潮灯港历史快照,按文件生成,UTF-8 LF。将本行摘要替换为 64 个 0 后计算整表摘要。,91aec09834663eecb44ed4e4469eaa7c34bd1f3d3d5bcee3c0638bc3c026eef8,见 RIGHTS.md
