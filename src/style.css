@@ -1,0 +1,21 @@
+:root{font-family:system-ui,"Microsoft YaHei","PingFang SC",sans-serif;color:#edf4f1;background:#0d1828;--panel:#1b3044;--edge:#405c71;--accent:#e5b76d}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 20% -10%,#284354 0%,#0d1828 55%);}
+main{max-width:1510px;margin:0 auto;padding:18px clamp(12px,2vw,30px) 30px}
+header{display:flex;justify-content:space-between;align-items:center;margin:0 0 13px;gap:12px}
+.brand{display:flex;gap:12px;align-items:center}.mark{color:var(--accent);font-size:35px;text-shadow:0 0 24px #e5b76d50}h1{font-size:24px;letter-spacing:3px;margin:0;color:#f6e0b0}header p{font-size:12px;color:#aac2cd;margin:3px 0 0;letter-spacing:1px}
+.offline{font-size:12px;color:#9fc7b4;background:#25443980;border:1px solid #47725d;border-radius:6px;padding:6px 10px;white-space:nowrap}
+.setup{display:flex;align-items:flex-end;gap:8px;flex-wrap:wrap;background:#17283b;border:1px solid #344b61;border-radius:10px;padding:10px 12px;margin-bottom:12px}
+.setup label{display:flex;flex-direction:column;gap:3px;font-size:11px;color:#adc5d0;letter-spacing:.4px}
+select,input,button{font:inherit;color:#edf4f1;background:#223a50;border:1px solid #516f80;border-radius:6px;padding:7px 8px;min-height:34px}
+select{max-width:146px}input{width:176px}
+button{cursor:pointer;font-weight:700;font-size:13px;background:#304e61;transition:background .1s}
+button:hover{background:#3b6578}button.primary{background:#d6ab65;color:#162334;border-color:#f5cc86}button.primary:hover{background:#efd08c}
+button:focus-visible,input:focus-visible,select:focus-visible,canvas:focus-visible{outline:3px solid #f0bd76;outline-offset:2px}
+.canvasShell{box-shadow:0 20px 50px #0006;border-radius:13px;overflow:hidden;border:1px solid #405a71}
+canvas{width:100%;display:block;height:auto;background:#101e30;touch-action:none;user-select:none}
+.foot{font-size:13px;color:#adc5d0;line-height:1.5}
+#live{color:#f3d499;background:#20384b;padding:8px 12px;border-radius:6px;min-height:35px}
+details{background:#17283b;border:1px solid #3b5263;padding:8px 12px;border-radius:6px}summary{cursor:pointer}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:320px;overflow:auto;color:#b1dcc7;font-size:11px}
+@media(max-width:800px){main{padding:8px}.canvasShell{overflow-x:auto}canvas{min-width:970px}.offline{font-size:10px}.setup{padding:8px}}
