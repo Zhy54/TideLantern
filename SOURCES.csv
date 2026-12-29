@@ -1,0 +1,38 @@
+path,source,method,summary,sha256,authorization
+src/card-motion.js,潮灯港 1.4 Beta 4 经典版,原文件保留,安放飞行与定向卷纸续期,bfd7c8e2a7ca7bc7311677d3a1045fa88c6585b5966d95c84ea97cf7ee225829,见 RIGHTS.md
+src/cards.js,潮灯港 1.4 Beta 4 经典版,原文件保留,基础牌表与港城叙事,045a362ad7a5bbac2b42b7eaad198ac9993c36479f4efa97bb678f205c2bd43c,见 RIGHTS.md
+src/choice-story.js,潮灯港 1.4 Beta 4 经典版,原文件保留,三语方向剧情短句,385fa91b25b66005e189ad19d1f4ab294b05d4c28dc0c3b82e3d6246159aba29,见 RIGHTS.md
+src/event-pool.js,潮灯港 1.4 Beta 4 经典版,原文件保留,曾接触 ZCode 候选池，按接口与回放重新实现,79f62ee102cbb99854848271cdb556abba29f8103e35b5617235994f083532f3,见 RIGHTS.md
+src/harbor-art.js,潮灯港 1.4 Beta 4 经典版,按经典入口整理或规范换行,程序绘图，空图集,3114256062eaa609fc5a601c72b7d6732f6204319b4dcabb20f07d614ad64df6,见 RIGHTS.md
+src/harbor-build.js,潮灯港 1.4 Beta 4 经典版,原文件保留,标准版 1.4 Beta 4 配置,5c57cf18bccf99a08a5de7a6347214dfb071e5b86bcfc686aa2ce451adc993ae,见 RIGHTS.md
+src/harbor-calendar.js,潮灯港 1.4 Beta 4 经典版,原文件保留,早期使用 Antigravity 回件，按接口及排版需求重制日历,50b2406fc58676d68c082e88627867031e0ba154452f8bf19625fcf4466b504d,见 RIGHTS.md
+src/harbor-card-canvas.js,潮灯港 1.4 Beta 4 经典版,原文件保留,Canvas 牌身、插画窗口和卡背纹理,06676d3390d82fc7d3edc41323a126d3693839ca1f7f66224612c13360668cbe,见 RIGHTS.md
+src/harbor-foley.js,潮灯港 1.4 Beta 4 经典版,原文件保留,14 类事件拟音无录音文件,e54e28ea51b08244f567a40b1589f0aedb20bfef49da9715f4104de3448219db,见 RIGHTS.md
+src/harbor-fonts.css,潮灯港 1.4 Beta 4 经典版,原文件保留,系统字体与回退,d893a9b8a036b87fdb03c4824f01f1f0a319b3681fc174598b1f7f8d8dfe08f4,见 RIGHTS.md
+src/harbor-fonts.js,潮灯港 1.4 Beta 4 经典版,原文件保留,系统字体与回退,a36b9775010d39ea202d71e69e8e37825a97473cc86306005f587f1705c39a15,见 RIGHTS.md
+src/harbor-immediate.js,潮灯港 1.4 Beta 4 经典版,原文件保留,按模式和方向独立定义即时收益,8b91fdb840b708942c507d8dfb794c6c2a3e02a5c4c84b437db8dbc9d6fb9e78,见 RIGHTS.md
+src/harbor-library.js,潮灯港 1.4 Beta 4 经典版,原文件保留,早期修船棚用 TRAE 辅助，保留机制，重写三语卡文、故事及回信,90183e9b2e03a091077f0be7211608920f842c5a25c9f9a3164b90d55121a7c1,见 RIGHTS.md
+src/harbor-scene.js,潮灯港 1.4 Beta 4 经典版,原文件保留,Canvas 港景及事件演出,60554c0bc860fe7f7fc852f0fc3c1c8ff2bb9d4e5204b372727197eb48cf0d0d,见 RIGHTS.md
+src/harbor-story.js,潮灯港 1.4 Beta 4 经典版,原文件保留,早期修船棚用 TRAE 辅助，保留机制，重写三语卡文、故事及回信,d993c3e6adfc33a572f257de7f4f71a48594ef8303c1bdf4eeff5288757ad297,见 RIGHTS.md
+src/harbor-timeline.js,潮灯港 1.4 Beta 4 经典版,原文件保留,三语 Canvas 起效、联动和到期时间带,f309b91f9281997ca5e008b1a59dc9b201475e3b73152734f51cfe8ef64e9d8b,见 RIGHTS.md
+src/harbor-voices.js,潮灯港 1.4 Beta 4 经典版,原文件保留,早期修船棚用 TRAE 辅助，保留机制，重写三语卡文、故事及回信,0e0e81616cfd13e8da4d80f16fd646fe0112b199a246c23a689c931afee8c5d6,见 RIGHTS.md
+src/index.html,潮灯港 1.4 Beta 4 经典版,按经典入口整理或规范换行,标准版 游戏运行入口,a8ab72b07648c2d3b59a1c7a57985ed1c97413a556d2c562f72dac664453c096,见 RIGHTS.md
+src/lantern.svg,潮灯港 1.4 Beta 4 经典版,原文件保留,本地灯笼图标,9da12479ba23e2f8ab3007ea3c8751d8f9397ec53ac95859170ad68a8727f6c2,见 RIGHTS.md
+src/locale.js,潮灯港 1.4 Beta 4 经典版,按经典入口整理或规范换行,三语界面词条,a11dd897b6e1f1b1ada975d0fbceb0c48e676cd45d8baa3416e3ae10e6719c99,见 RIGHTS.md
+src/play-log.js,潮灯港 1.4 Beta 4 经典版,原文件保留,记录版本、已确认操作、逐牌处置及账目，回放核对日结,5c4825700af0b6ec26539395f84a499cd37cc0f283be189b7a91160a7b5ca641,见 RIGHTS.md
+src/play-save.js,潮灯港 1.4 Beta 4 经典版,原文件保留,手动存档、重建未结算安排与同种子重开,50f9c08de204a25d7ae4e0360900c9ba630d34d8d03bb5e19e7d0aff8feb9ebc,见 RIGHTS.md
+src/rules.js,潮灯港 1.4 Beta 4 经典版,原文件保留,标准构筑与港务经营共用规则和回放,ab7033c9b89dab721218ee18c48901ccde1f86ff8933623a292f8c6fb83c7797,见 RIGHTS.md
+src/setup-copy.js,潮灯港 1.4 Beta 4 经典版,原文件保留,按季节、玩法、难度给出开局与停业提示,9a74fcb779587092f4e60d61c41f01bc231d00c930d4edc046d641ce5340204d,见 RIGHTS.md
+src/standard-art-goods.js,潮灯港 1.4 Beta 4 经典版,原文件保留,仓储商贸五项四向场景,06ef58fdccac0709af36b4165d400ca6336fc1aa9201f207ac624b9171790432,见 RIGHTS.md
+src/standard-art-pier.js,潮灯港 1.4 Beta 4 经典版,原文件保留,港岸五项四向场景,c7cc6b9b1bf800e6b3a619bea2211ebfd2b827608edaa6eca46f2d1dc3279e7b,见 RIGHTS.md
+src/standard-art-sea.js,潮灯港 1.4 Beta 4 经典版,原文件保留,航行救援五项四向场景,954366e4f6270581c7cd5506c8cdd730ea53eba6a8052f10058f4936b1177572,见 RIGHTS.md
+src/standard-art-town.js,潮灯港 1.4 Beta 4 经典版,原文件保留,城镇五项四向场景,b784b1985233f35806e7bc2b54d0bf5e074327b5a079a76fae07982f4e633c11,见 RIGHTS.md
+src/standard-art.js,潮灯港 1.4 Beta 4 经典版,原文件保留,原生 Canvas 场景画笔及事件注册,14eb0ba316519bd69cee3a528f150eed32787adce1ac10b267bde517b86c48a5,见 RIGHTS.md
+src/standard-story-art.js,潮灯港 1.4 Beta 4 经典版,原文件保留,经典地契、三季场景、补给回望与路线画,819096f6bec6f4f1ca0cad02f61ddf92e93d74128f26228f55eaa35bd40095c4,见 RIGHTS.md
+src/style.css,潮灯港 1.4 Beta 4 经典版,原文件保留,布局与插画窗口淡出,9ae9927d9a7fe165b1d64fdaa13b4d76ccf63591102669af4764792624cb93f3,见 RIGHTS.md
+src/ui.js,潮灯港 1.4 Beta 4 经典版,按经典入口整理或规范换行,经典构筑交互、操作记录及演出,4fe3266380e900e396bdc7dc4183fd7f12c407d6e978ebacbab009fdb1d4c2c1,见 RIGHTS.md
+.gitignore,潮灯港 1.4 Beta 4 历史快照,本次整理,排除本地构建产物,fe56da5f27d174b011ca65d2c1c9be83ca19ce1428e1594f8ed3ca037e8814ed,见 RIGHTS.md
+build.cjs,潮灯港 1.4 Beta 4 历史快照,本次整理,离线构建脚本,594aee753ff08cb613ef210a3985516986fd6c52af924282a1b92fba1ea514b7,见 RIGHTS.md
+README.md,潮灯港 1.4 Beta 4 历史快照,本次整理,快照时间与使用步骤,975dc6c62a919909d259aee5ac8fda0175de38b1bb0901b91e5fb4e834128966,见 RIGHTS.md
+RIGHTS.md,潮灯港 1.4 Beta 4 历史快照,本次整理,原有权利边界与素材说明,29b65e468590b302e00b00a8fae6ae52bda3388fcca3c23724ae3252f2cb4588,见 RIGHTS.md
+SOURCES.csv,潮灯港历史快照,按文件生成,UTF-8 LF。将本行摘要替换为 64 个 0 后计算整表摘要。,4cfccafa89f2a0d62a9fdbefe052def0e0570d3e15b56992aaa9480e8683546c,见 RIGHTS.md
