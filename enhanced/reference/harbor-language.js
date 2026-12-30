@@ -18,48 +18,58 @@ globalThis.HarborLanguage=(()=>{
    try{history.replaceState(history.state,'','#lang='+lang)}catch{}
   }
  }
+ const stop=e=>e.stopPropagation();
+ const label='Language 語言';
  function picker(root,lang,change){
-  const label=({zh:'语言',en:'Language',ja:'言語'})[lang];
   const control=document.createElement('button');
-  control.type='button';control.className='languagePick';control.textContent='文Aa';
+  control.type='button';control.className='languagePick';
+  control.innerHTML='Lang<span>uage</span> 語言';
   control.setAttribute('aria-label',label+' · '+names[lang]);
   control.setAttribute('aria-haspopup','dialog');
   // Consume the entire gesture before the table can start a drag or a touch action.
-  const stop=e=>e.stopPropagation();
   control.onpointerdown=stop;
-  control.onclick=e=>{
-   stop(e);
-   const panel=document.createElement('dialog');
-   panel.className='languagePanel';panel.setAttribute('aria-label',label);
-   for(const [key,name] of Object.entries(names)){
-    const choice=document.createElement('button');
-    choice.type='button';choice.lang=key;choice.textContent=name;
-    choice.setAttribute('aria-pressed',String(key===lang));
-    choice.autofocus=key===lang;
-    panel.append(choice)
-   }
-   function close(){
-    panel.close();panel.remove();
-    control.focus({preventScroll:true})
-   }
-   panel.onpointerdown=stop;
-   panel.onkeydown=event=>{
-    stop(event);
-    if(event.key==='Escape'){event.preventDefault();close()}
-   };
-   panel.oncancel=event=>{event.preventDefault();close()};
-   panel.onclick=event=>{
-    stop(event);
-    const next=event.target.closest('button')?.lang;
-    close();
-    if(next&&next!==lang)change(next)
-   };
-   root.append(panel);panel.showModal()
-  };
+  control.onclick=e=>{stop(e);choose(root,lang,change,control)};
   return control
+ }
+ function choose(root,lang,change,origin){
+  if(document.querySelector('dialog[open]'))return;
+  const panel=document.createElement('dialog');
+  panel.className='languagePanel';panel.setAttribute('aria-label',label);
+  for(const [key,name] of Object.entries(names)){
+   const choice=document.createElement('button');
+   choice.type='button';choice.lang=key;choice.textContent=name;
+   choice.dataset.hotkey=String(panel.childElementCount+1);
+   choice.setAttribute('aria-keyshortcuts',choice.dataset.hotkey);
+   choice.setAttribute('aria-pressed',String(key===lang));
+   choice.autofocus=key===lang;
+   panel.append(choice)
+  }
+  function close(){
+   panel.close();panel.remove();
+   origin.focus({preventScroll:true});
+   root.dispatchEvent(new Event('harborFocusScope'))
+  }
+  panel.onpointerdown=stop;
+  panel.onkeydown=event=>{
+   stop(event);
+   const {key}=event;
+   if(event.altKey||event.ctrlKey||event.metaKey||event.shiftKey||key!=='Escape')return;
+   event.preventDefault();
+   if(event.repeat||event.isComposing||event.keyCode===229)return;
+   close()
+  };
+  panel.oncancel=event=>{event.preventDefault();close()};
+  panel.onclick=event=>{
+   stop(event);
+   const next=event.target.closest('button')?.lang;
+   close();
+   if(next&&next!==lang)change(next)
+  };
+  root.append(panel);panel.showModal();root.dispatchEvent(new Event('harborFocusScope'))
  }
  function mount(root,lang,gear,change){
   const paper=root.querySelector('.paper');
+  if(!paper&&!gear&&root.querySelector('.openingLanguages:not([hidden])'))return;
   if(gear)gear.title=gear.querySelector('.sr')?.textContent||gear.textContent;
   if(paper?.classList.contains('settings')){
    for(const button of paper.querySelectorAll('[data-a^="lang:"]')){
@@ -113,5 +123,5 @@ globalThis.HarborLanguage=(()=>{
    root.querySelector('.noteBody')?.onscroll?.()
   }
  }
- return {start,remember,valid,mount,capture}
+ return {start,remember,valid,mount,capture,choose}
 })();

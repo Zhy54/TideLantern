@@ -35,7 +35,8 @@ function art(node,id,d,canvasOnly){
  node.querySelector('.window').replaceChildren(img);
  return img.decode().catch(()=>{img.remove()})
 }
-function start({root:table,record,state,facing,canvasOnly,paperCard,handContent,nameOf,choice,describe,t,lang,controls}){
+function start({root:table,record,state,facing,canvasOnly,paperCard,handContent,nameOf,choice,describe,t,lang,controls,
+ replay,manual,summary,slotContent,reduced}){
  const select=q=>table.querySelector(q),rack=select('.rack'),bar=select('nav>.row');
  // The planning grid reserves room for the inspect panel while this switch
  // is mounted. End that layout before measuring the replay's fan and targets.
@@ -43,11 +44,12 @@ function start({root:table,record,state,facing,canvasOnly,paperCard,handContent,
  table.classList.add('delegating');
  if(document.scrollingElement.scrollTop)document.scrollingElement.scrollTop=0;
  // Small slots show the project's identity; the dated range returns with the ledger.
- for(const br of table.querySelectorAll('.slots button br')){
+ function foldDates(br){
   const range=document.createElement('span');range.className='dutyDates';
   if(br.nextSibling)range.append(br.nextSibling);
   br.replaceWith(range);range.prepend(br)
  }
+ for(const br of table.querySelectorAll('.slots button br'))foldDates(br);
  for(const q of ['header','.slots','.rack'])select(q).inert=true;
  bar.innerHTML=controls;bar.classList.add('dutyControls');
  const handNodes=new Map();
@@ -66,6 +68,38 @@ function start({root:table,record,state,facing,canvasOnly,paperCard,handContent,
  const draws=record.autoDraws||[];
  const queue=[...draws.map(a=>({...a,type:'draw'})),...record.auto];
  const job=title(lang);
+ function meters(balance){
+  if(replay)replay.values={...balance};
+  for(const el of table.querySelectorAll('.meters [data-metric]'))el.querySelector('strong').textContent=balance[el.dataset.metric]
+ }
+ // Only an explicit replay starts at dawn. The live table already contains
+ // the player's orders, so ordinary playback starts with the first draw.
+ function morning(){
+  let time=0,posted=false;
+  desk.dataset.action='opening';
+  label.textContent='D'+record.day+' · '+t('dayStart');
+  return elapsed=>{
+   time+=Math.min(elapsed,100);
+   if(time<1100)return false;
+   if(!record.manualActions.length)return true;
+   if(!posted){
+    posted=true;desk.dataset.action='manual';
+    label.textContent=t('dutyPersonal');
+    description.textContent=summary;
+    for(const {slot,card} of record.manualActions){
+     if(card)handNodes.get(card).style.visibility='hidden';
+     if(slot==null)continue;
+     const p=manual.slots[slot],target=select('[data-a="slot:'+slot+'"]');
+     replay.slots[slot]=p;
+     target.className=p?(p.start>state.day?'pending':'active'):'';
+     target.innerHTML=slotContent(p,slot);
+     if(p)foldDates(target.querySelector('br'))
+    }
+    meters(manual.values)
+   }
+   return time>=2550
+  }
+ }
  // Work backwards from the confirmed pre-ledger balance. Only expose a
  // transaction when its card lands. Never mutate the engine or the record.
  function showBalance(){
@@ -73,9 +107,9 @@ function start({root:table,record,state,facing,canvasOnly,paperCard,handContent,
   for(const order of queue.slice(step+1)){
    for(const k in balance)balance[k]+=(order.fees?.[k]||0)-(order.gains?.[k]||0)
   }
-  for(const el of table.querySelectorAll('.meters [data-metric]'))el.querySelector('strong').textContent=balance[el.dataset.metric]
+  meters(balance)
  }
- let step=0,animate;
+ let step=replay?-1:0,animate;
  function begin(){
   const a=queue[step],id=a.card,draw=a.type==='draw',settled=a.type==='instant';
   const place=settled||a.type==='place'||a.type==='replace';
@@ -84,6 +118,42 @@ function start({root:table,record,state,facing,canvasOnly,paperCard,handContent,
   const target=draw?hand:a.slot==null?null:select('[data-a="slot:'+a.slot+'"]');
   const from=draw?undefined:facing[id],startAngle=(from??0)*90;
   const turn=place?((a.dir-(from??0)+5)%4-1)*90:0;
+  const color=draw&&(source.querySelector('[data-paint="back"]')?.dataset.event||root.HarborRules.backFor({ruleset:state.ruleset},id).tag);
+  label.textContent=draw?drawLabel(lang,a.position)+' · '+t(color)+'  '+(step+1)+'/'+draws.length:
+   job+'  '+(step-draws.length+1)+'/'+record.auto.length;
+  description.textContent='';name.textContent=draw?'':nameOf(id);
+  desk.dataset.action=a.type;desk.dataset.card=id;
+  function reveal(){
+   name.textContent=nameOf(id);description.textContent=draw?'':describe(a);
+   if(!draw)target?.classList.add('dutyTarget')
+  }
+  function landCard(){
+   if(draw){
+    hand.className='hand';hand.innerHTML=handContent(id,facing[id]);
+    const label=hand.querySelector('.handText');
+    if(label)label.textContent=nameOf(id)
+   }else if(target){
+    const p=state.slots[a.slot];
+    if(replay)replay.slots[a.slot]=p;
+    target.classList.remove('pending','active');
+    target.classList.add(p.start>state.day?'pending':'active');
+    target.innerHTML='<span class="token">'+paperCard(p.id,p.dir,true)+'</span>';
+    const number=document.createElement('span');number.className='dutyNumber';
+    number.textContent='#'+(a.slot+1)+' ';
+    target.append(number,document.createTextNode((place?'↑→↓←'[p.dir]:'↻')+nameOf(p.id)))
+   }
+   if(!draw)showBalance()
+  }
+  // Same seats, labels and postings without lifting, turning or flying a card.
+  if(reduced){
+   let time=0;
+   reveal();source.style.visibility='hidden';landCard();
+   return elapsed=>{
+    time+=Math.min(elapsed,100);
+    if(time<(draw?1200:1800))return false;
+    target?.classList.remove('dutyTarget');return true
+   }
+  }
   const moving=document.createElement('div');
   moving.className='dutyFlight';moving.setAttribute('aria-hidden','true');
   const first=from??(state.ruleset==='standard'?0:undefined);
@@ -97,13 +167,9 @@ function start({root:table,record,state,facing,canvasOnly,paperCard,handContent,
   if(next)pending.push(art(next,id,a.dir,canvasOnly));
   let back;
   if(draw){
-   const color=source.querySelector('[data-paint="back"]')?.dataset.event||root.HarborRules.backFor(state,id).tag;
    moving.insertAdjacentHTML('beforeend',root.HarborCardCanvas.back(color));
-   back=moving.lastElementChild;back.className='dutyBack';
-   label.textContent=drawLabel(lang,a.position)+' · '+t(color)+'  '+(step+1)+'/'+draws.length
-  }else label.textContent=job+'  '+(step-draws.length+1)+'/'+record.auto.length;
-  description.textContent='';name.textContent=draw?'':nameOf(id);
-  desk.dataset.action=a.type;desk.dataset.card=id;
+   back=moving.lastElementChild;back.className='dutyBack'
+  }
   desk.append(moving);
   let ready=false,time=0,revealed=false,landed=false;
   Promise.all(pending).then(()=>{ready=true});
@@ -114,29 +180,13 @@ function start({root:table,record,state,facing,canvasOnly,paperCard,handContent,
    if(!ready)return false;
    time+=Math.min(elapsed,100);
    const lift=ease(time,90,500),flip=draw?ease(time,390,810):1;
-   const spin=ease(time,510,995),reveal=place?ease(time,950,1190):0;
+   const spin=ease(time,510,995),crossfade=place?ease(time,950,1190):0;
    const fly=ease(time,launch,land);
    if(!revealed&&time>=(draw?600:470)){
-    name.textContent=nameOf(id);description.textContent=draw?'':describe(a);
-    if(!draw)target?.classList.add('dutyTarget');
-    revealed=true
+    reveal();revealed=true
    }
    if(!landed&&time>=land){
-    if(draw){
-     hand.className='hand';hand.innerHTML=handContent(id);
-     const label=hand.querySelector('.handText');
-     if(label)label.textContent=nameOf(id)
-    }else if(target){
-     const p=state.slots[a.slot];
-     target.classList.remove('pending','active');
-     target.classList.add(p.start>state.day?'pending':'active');
-     target.innerHTML='<span class="token">'+paperCard(p.id,p.dir,true)+'</span>';
-     const number=document.createElement('span');number.className='dutyNumber';
-     number.textContent='#'+(a.slot+1)+' ';
-     target.append(number,document.createTextNode((place?'↑→↓←'[p.dir]:'↻')+nameOf(p.id)))
-    }
-    if(!draw)showBalance();
-    moving.remove();landed=true
+    landCard();moving.remove();landed=true
    }
    if(landed){
     if(time<land+(draw?140:420))return false;
@@ -160,15 +210,15 @@ function start({root:table,record,state,facing,canvasOnly,paperCard,handContent,
    moving.style.opacity=target?1:1-fly;
    const across=(place?a.dir:(from??0))%2;
    caption.style.transform='translate(-50%,-50%) rotate('+(-angle)+'deg) translateY('+(across ? .45 : .64)*width+'px)';
-   caption.style.opacity=(place?reveal:draw?ease(time,650,805):lift)*(1-fly);
+   caption.style.opacity=(place?crossfade:draw?ease(time,650,805):lift)*(1-fly);
    source.style.visibility='hidden';
-   old.style.opacity=flip<.5||reveal===1?0:1;
+   old.style.opacity=flip<.5||crossfade===1?0:1;
    if(back)back.style.visibility=flip<.5?'visible':'hidden';
-   if(next)next.style.opacity=reveal;
+   if(next)next.style.opacity=crossfade;
    return false
   }
  }
- animate=begin();
+ animate=replay?morning():begin();
  return {
   tick(elapsed){
    if(!animate(elapsed))return false;

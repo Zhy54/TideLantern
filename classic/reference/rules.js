@@ -382,7 +382,7 @@ const rightsTable = {
   "twins": [[false,"never","确认","船号一经分配就用于验货，不能中断或再编号"],[false,"never","确认","认船只解决这张提单，认定交货后不可撤销"],[true,"active","逐日","留置待查可加时或放货，放货不等于已回信"],[false,"never","确认","已经放船无法追回，押金不产生第二笔手续费"]],
   "mirror": [[false,"never","确认","百叶窗装到楼上即成固定改造，不能按夜再装"],[true,"active","逐日","帆布每日可挂可撤，续挂仍影响住户"],[true,"active","逐日","夜间封湾可延期或重开，已等过的船时不返"],[true,"active","逐日","警戒艇可多守或撤回，续守继续耗油"]],
   "steps": [[false,"pending","开工","浮板未下水可放弃，连接后须稳固交付，不能再算一次搭设"],[false,"never","确认","扶手和水线配套固定，不能靠续期另刻一遍"],[true,"active","逐日","等退潮是每日卸货限制，可延留或撤除"],[true,"active","逐日","接货人按班付钱，可停雇或追加工日"]],
-  "supper": [[false,"never","确认","包下的夜宵已承诺备餐，不能免去约定供米或加单"],[false,"pending","开工","备砖时可放弃，起灶后必须砌完，不能按用餐次数重复建灶"],[true,"active","逐日","饭前收工按班安排，可延用或恢复夜卸"],[true,"both","逐日","夜摊按晚收租，能续摆或收摊，通道占用同步"]],
+  "supper": [[false,"never","确认","夜宵份数已定，不能加单。港仓须按约供足大麦"],[false,"pending","开工","备砖时可放弃，起灶后必须砌完，不能按用餐次数重复建灶"],[true,"active","逐日","饭前收工按班安排，可延用或恢复夜卸"],[true,"both","逐日","夜摊按晚收租，能续摆或收摊，通道占用同步"]],
   "barrels": [[false,"never","确认","旧桶买卖一次成交，不能撤销或再买回同一批"],[true,"both","逐日","换桶台按日开关，已交付的桶不追回"],[true,"active","逐日","整桶采购按批追加或停止，下批仍要付桶钱"],[false,"pending","开工","开铺前可弃料，成铺后含基建收益，不用续期再开一家"]],
   "sample": [[false,"never","确认","抵租已转移货权，不能让同一批胡椒再抵一次"],[true,"both","逐日","试吃摊可再摆或提前收摊，续摆照耗食材"],[true,"active","逐日","现租规定可继续或改收实物，不重算旧租"],[false,"pending","开工","开搭前可取消，批市含搭棚收益，延长营业不应重复算建棚"]],
   "scale": [[false,"never","确认","秤台重封后已改变设备，不能反复封秤获益"],[true,"active","逐日","摊主监秤可多排一班或撤班，免摊费继续"],[true,"active","逐日","封秤查账可延期或提前解封，未查账不算完成"],[true,"active","先付","复秤点开设先付费，开张后可按日收摊或续办"]],
@@ -950,6 +950,14 @@ function backFor(s,id){
     &&(!s.peek||(s.peek.card===id&&s.offer[s.peek.index]===id));
   return {tag,canDraw,canPeek:canDraw&&!s.peek&&peeksLeft(s)>0};
 }
+// The rack only needs public card-back availability and the current peek.
+// Do not clone the entire campaign history on each draw/placement render.
+function drawView(state){
+ const backs=state.offer.map(id=>backFor(state,id));
+ if(!isHarbor(state))return {backs};
+ const peek=state.peek?{index:state.peek.index,card:state.peek.card}:null;
+ return {backs,peeksLeft:peeksLeft(state),peek};
+}
 function publicView(state){
   const s=clone(state);delete s.drawPile;delete s.deckRng;
   s.weather=s.weather.map((v,i)=>i+1<=s.day+2?v:null);
@@ -969,7 +977,7 @@ function autoPlace(state,actions,card,dir){
   if(!p.ok)return p;
   return {ok:true,action:a,actions:[...actions,a]};
 }
-return {newGame,classicOpening,prepare,prepareDay,replayTrusted,replayLegacy,preview,confirm,replenish,nextSeason,restart,replay,publicView,autoPlace,availablePlace,canResolveNow,
+return {newGame,classicOpening,prepare,prepareDay,replayTrusted,replayLegacy,preview,confirm,replenish,nextSeason,restart,replay,publicView,drawView,autoPlace,availablePlace,canResolveNow,
   active,variant,createProject,settleDay,empty,hash,next,randomize,validDeck,canBuild,openingCard,validTargets,clone,cardFor,projectFor,immediateFor,immediateDelta,
   continueFree,step,reveal,peek,returnPeek,peeksLeft,discard,initialTargets,eligibleRenew,eligibleRetire,projectOptions,directionRights,backFor,seasons,groups,caps,dateFor,harborCards,
   currentLimit,projectWindow,isHarbor};

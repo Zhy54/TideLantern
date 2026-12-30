@@ -23,6 +23,8 @@
   }
   let status='fallback',timer;
   const ready=new Promise(resolve=>{
+    const faces=Array.from(doc?.fonts||[]).filter(f=>
+      [primary,jp,latin].includes(f.family.replaceAll('"','').replaceAll("'",'')));
     function finish(value){
       if(timer!==undefined)clearTimeout(timer);
       status=value;
@@ -30,31 +32,13 @@
       resolve(status);
       notify();
     }
-    if(root.HarborBuild?.embeddedFonts===false||!doc?.fonts||!doc.head){finish('fallback');return}
-    const url=new URL('harbor-font-assets.css',doc.currentScript?.src||doc.baseURI);
+    if(root.HarborBuild?.embeddedFonts===false||!faces.length){finish('fallback');return}
     status=html.dataset.harborFonts='loading';
     timer=setTimeout(()=>finish('timeout'),400);
-    function attach(){
-      const sheet=doc.createElement('link');
-      sheet.rel='stylesheet';
-      sheet.href=url.href;
-      sheet.onerror=()=>finish('fallback');
-      sheet.onload=async()=>{
-        const faces=Array.from(doc.fonts).filter(f=>
-          [primary,jp,latin].includes(f.family.replaceAll('"','').replaceAll("'",'')));
-        const results=await Promise.allSettled(faces.map(f=>f.load()));
-        const count=results.filter(r=>r.status==='fulfilled').length;
-        finish(count===3?'loaded':count?'partial':'fallback');
-      };
-      doc.head.append(sheet);
-    }
-    // Paint with the local fallback stack before requesting the embedded faces.
-    function afterPaint(){
-      if(!root.requestAnimationFrame){setTimeout(attach,0);return}
-      root.requestAnimationFrame(()=>root.requestAnimationFrame(attach));
-    }
-    if(doc.readyState==='loading')doc.addEventListener('DOMContentLoaded',afterPaint,{once:true});
-    else afterPaint();
+    Promise.allSettled(faces.map(f=>f.load())).then(results=>{
+      const count=results.filter(r=>r.status==='fulfilled').length;
+      finish(count===faces.length?'loaded':count?'partial':'fallback');
+    });
   });
   if(html&&root.MutationObserver){
     let lang=html.lang;

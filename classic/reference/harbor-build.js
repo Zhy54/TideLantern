@@ -1,6 +1,6 @@
 // All products use the same logic. Only the build inputs are changed on export.
 (function(root){
-  const build = {"version":"1.4","candidate":"5","machineVersion":"1.4-beta.5","release":false,"edition":"quote","tools":false,"embeddedFonts":false};
+  const build = {"version":"1.5","candidate":"2","machineVersion":"1.5-beta.2","release":false,"edition":"quote","tools":false,"embeddedFonts":false};
   const {version,candidate,release,edition}=build;
   if(!['demo','quote','full'].includes(edition)||release!==(candidate===null))throw Error('Invalid build');
   const demo=edition==='demo',quote=edition==='quote';

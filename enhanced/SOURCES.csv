@@ -1,8 +1,8 @@
 path,source,method,summary,sha256,authorization
-CHANGES.md,潮灯港项目〔A〕,按本版玩法和资源整理更新说明,增强版 1.4 Beta 5 更新说明,81d2e07665b380b13076d43fb1c103483ea0a95bdbc010230473b9cf1d30bf04,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
-index.html,潮灯港项目〔C〕,项目开发与装配〔A〕,增强版 离线启动转向与备用链接,99e8d16f324f0b72d727993ca04e329042d725e407aa54d124393098c4f4aa46,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
-PLAYTEST.html,潮灯港项目〔C〕,增强版随包说明整理〔A〕,增强版三语游戏说明与资料入口,c9555461f279801802106d39562c63073516643efb868a55840f604f6a371598,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
-README.md,潮灯港项目〔C〕,增强版随包说明整理〔A〕,增强版 README.md,0abf764ebc6c62eff251690954fa233ce3c815beaa27d441c7839b0e074ee15e,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+CHANGES.md,潮灯港项目〔A〕,按本版玩法和资源整理更新说明,增强版 1.5 Beta 2 更新说明,65897a0d3d17d45572e7a713483d5622953f917634e4335f1096669957e0f05c,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+index.html,潮灯港项目〔C〕,项目开发与装配〔A〕,增强版 离线启动转向与备用链接,82e5fc0fb971984fd467db6d3a70bb6d49fdaa771e39fd520ba5cca93163f45f,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+PLAYTEST.html,潮灯港项目〔C〕,增强版随包说明整理〔A〕,增强版三语游戏说明与资料入口,0d9b5b7e86af7e851fd47b5653e466fe07631ebfce8170f7bbd28ee805b4d842,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+README.md,潮灯港项目〔C〕,增强版随包说明整理〔A〕,增强版 README.md,aaeb5e0149f0820dc8fba1b918fcbdaf9e59a5720909f3ad99f9e734b696bf3d,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
 reference/art/advance/0.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,9fbc08541e99424222591339724bd686e967d06007ff3438bfbd81d7e2b4528a,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
 reference/art/advance/1.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,4bec0a32d4aeaf9c1824e2324c1a58de1c6d2a692f0d789a540063ca277dd7b0,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
 reference/art/advance/2.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,方向变体,b4059a2f233232a4d1aa97a4a5a88a1c79c81670a9cddcdae5a428fb72f685f8,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
@@ -537,11 +537,11 @@ reference/art/well/2.webp,项目协作,OpenAI ImageGen 专门制作，WebP Q90,�
 reference/art/well/3.webp,项目协作,OpenAI ImageGen 专门制作，WebP Q90,方向变体,7ceb32b8a824791d995ebd344d1f97d4eb8179578c7545e173fef4c30bed3e2c,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
 reference/art/well/base.webp,项目美术,OpenAI ImageGen 专门制作，WebP Q90,事件主图,028c2de7a3300e7e920a7fe54f7b995af314f558d756b989386fe533af479042,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
 reference/card-motion.js,项目图形,项目开发与装配〔A〕,落位飞行、方向和续期动画,7daadf49594e4cb51944e7bda5fdaad33734246b5ec983116cf79333236ab016,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
-reference/card-paper.css,项目图形,项目开发与装配〔A〕,正面圆角柔边遮罩与材质样式,52a4ff389e1dae3f5e488f351762b6ece33034539f76c9540be02262b70a0db8,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
-reference/cards.js,潮灯港项目〔C〕,项目开发与装配〔A〕,基础牌表与港城叙事,045a362ad7a5bbac2b42b7eaad198ac9993c36479f4efa97bb678f205c2bd43c,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
-reference/choice-story.js,潮灯港项目〔A〕,项目自编文本与数据,三语方向剧情短句,e7537525922a3f7db83ca82d38648244cf2e25e1e57ef0775de5b6f700d962de,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
-reference/duty-motion.css,潮灯港项目〔C〕,项目开发与装配〔A〕,经典发牌、日结代办与落位提示样式,e369c7bcb7789d15a79b116db2e17a3ee56ce741538f3b2bb6a1a53eeeafb664,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
-reference/duty-motion.js,潮灯港项目〔C〕,项目开发与装配〔A〕,经典三牌同翻入手，按日结记录展示代办与落位,b8d49a70d719d047832e4f6d7af5ecac6d489ffde608faa36bed899621420b29,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/card-paper.css,项目图形,项目开发与装配〔A〕,正面圆角柔边遮罩与材质样式,a1be0bb8be9d9f11ca86cb441e1b38771b5e4a56185102275b262f373aba804b,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/cards.js,潮灯港项目〔C〕,项目开发与装配〔A〕,基础牌表与港城叙事,db6c3e5b87772b94a809017daa96498e2fc0f8785d05e7d05ffea9bc1b06d997,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/choice-story.js,潮灯港项目〔A〕,项目自编文本与数据,三语方向剧情短句,24f9e985a5e8143f2cb885c8c8936944b40e7b3ad78ba6ef20caf0900d68441b,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/duty-motion.css,潮灯港项目〔C〕,项目开发与装配〔A〕,经典发牌、日结代办与落位提示样式,7c9bf09d3ea8bbd459e4e90acb95f810c4189662c284aacba92f784a6f582749,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/duty-motion.js,潮灯港项目〔C〕,项目开发与装配〔A〕,经典三牌同翻入手，按日结记录展示代办与落位,673fb3b7cdfc045ca14b9406b59154197f537d6f5dc6da41ffe29f9b82bc5b7e,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
 reference/event-pool.js,潮灯港项目〔C〕,项目开发与装配〔A〕,候选池早期参考 ZCode 方案，按接口与回放重新实现,79f62ee102cbb99854848271cdb556abba29f8103e35b5617235994f083532f3,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
 reference/font-audit.json,潮灯港项目〔A〕,按公开源码副本的字体布局登记,独立文件和内嵌字库的来源与 SHA-256,6c4e64e5ac3b60d5c6a4f3aad00724a51304d1c9aa34dc241e0a87c6c8e29623,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
 reference/fonts/MiSans字体知识产权许可协议.pdf,小米 MiSans,完整原件,MiSans字体知识产权许可协议.pdf,4a93a27cd2bd81b3b5ecfd0a853144a876fa26938a93a68443c67d74172fcb86,游戏内嵌，保留 NOTICE.txt 和同目录许可，不单独分发或改编
@@ -549,26 +549,26 @@ reference/fonts/NOTICE.txt,小米 MiSans,项目整理的三语说明与原版权
 reference/fonts/NotoSansJP[wght].ttf,Noto Sans JP,完整原件,Noto Sans JP 2.004-H2,c2f3b4d463500a2ddcd3849cded1fceeb9fd6d1c32e6cbecd568453ba50fc68f,SIL OFL 1.1，见 OFL.txt
 reference/fonts/OFL.txt,Noto Sans JP,完整原件,OFL.txt,1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9,SIL OFL 1.1，见 OFL.txt
 reference/harbor-art.js,项目美术,项目开发与装配〔A〕,增强版随包图集索引,9275b589002b7b188c7653b0e84b12412f85f8b72e8c6a57ad7343095e789b5c,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
-reference/harbor-build.js,潮灯港项目〔C〕,项目开发与装配〔A〕,增强版 1.4 Beta 5 配置,ed38da4b8b79f3dd8ae0e896b1ab4a04e3a7dc1cd5e7a65a2a8a91ff23184c69,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/harbor-build.js,潮灯港项目〔C〕,项目开发与装配〔A〕,增强版 1.5 Beta 2 配置,1d38670e534c581b77c059f6d7eac881dddecc7160c3f1a1ae679b29fed288c8,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
 reference/harbor-calendar.js,潮灯港项目〔C〕,项目开发与装配〔A〕,早期用 Antigravity 辅助，按接口与排版要求重制日历,50b2406fc58676d68c082e88627867031e0ba154452f8bf19625fcf4466b504d,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
 reference/harbor-card-canvas.js,项目开发,项目开发与装配〔A〕,牌身纹理、插画解码与冷加载过渡、程序画回退,d18fb50203413b1d7d8e1c85f79a4135abd7746ce5b41c5410e2567e131c3126,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
 reference/harbor-foley.js,项目拟音,项目开发与装配〔A〕,14 类事件拟音无录音文件,e54e28ea51b08244f567a40b1589f0aedb20bfef49da9715f4104de3448219db,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
 reference/harbor-font-assets.css,潮灯港项目及小米 MiSans,游戏样式以 Base64 嵌入两款完整原版字库，未改动字体,字体样式及 MiSans Latin 4.007、MiSans 4.009，字库摘要见 reference/font-audit.json,420be558e84ec0cb54abbec4200063b46fcc7dc0462c98ee71ff70bc5fb9e4a3,样式代码依 RIGHTS.md。内嵌字体适用小米原协议，保留版权声明和协议，不单独分发、改编或再许可。买方训练、评测和改写授权不含字库。
-reference/harbor-fonts.css,潮灯港项目,自行开发,首屏可用的系统字体回退与游戏字体顺序,2697733c5887488ebfee608bfd0eeed0d42346b5796585d0476261b7a3294c3d,仅接线源码，字体使用见 RIGHTS.md
-reference/harbor-fonts.js,潮灯港项目,自行开发,首帧后异步加载本地字体样式，字体就绪后通知重绘,823c7316fe3dd997b6161464def4a0a73bd629da59706d9dca108f7a5e527aa1,仅接线源码，字体使用见 RIGHTS.md
+reference/harbor-fonts.css,潮灯港项目,自行开发,首屏可用的系统字体回退与游戏字体顺序,5a4a9e9062d034127de88aae2e570a26b1fd3de778bca40803725c4ecbf0e3b5,仅接线源码，字体使用见 RIGHTS.md
+reference/harbor-fonts.js,潮灯港项目,自行开发,首帧后异步加载本地字体样式，字体就绪后通知重绘,a36b9775010d39ea202d71e69e8e37825a97473cc86306005f587f1705c39a15,仅接线源码，字体使用见 RIGHTS.md
 reference/harbor-immediate.js,潮灯港项目〔A〕,项目自编文本与数据,按模式和方向独立定义即时收益,f505b2120fe636deb0fc499905ef81e62ede6980dc21fae616b3ac2e8c4edc09,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
-reference/harbor-language.css,潮灯港项目〔C〕,项目开发与装配〔A〕,语言选择与设置按钮布局,3e7fc80fabb83fb03c2e00cdf9f856de762ac350a13916d79a6f84c31498cacf,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
-reference/harbor-language.js,潮灯港项目〔C〕,项目开发与装配〔A〕,语言选择、链接偏好与切换时保留界面状态,660570235cc22078a07b573fe1f7d2b89d42cee67ea15f7e671d4f70a4f32ed8,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
-reference/harbor-library.js,潮灯港项目〔C〕,项目开发与装配〔A〕,早期修船棚用 TRAE 辅助，保留机制，重写三语卡文、故事及回信,90183e9b2e03a091077f0be7211608920f842c5a25c9f9a3164b90d55121a7c1,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/harbor-language.css,潮灯港项目〔C〕,项目开发与装配〔A〕,语言选择与设置按钮布局,ef8c75a6c5d8272483fac1a2ef39b87078cf808ff9637302aebed75d8641f468,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/harbor-language.js,潮灯港项目〔C〕,项目开发与装配〔A〕,语言选择、链接偏好与切换时保留界面状态,8a2edffdf5ad29b69dcd2d7fea2c2b6cbc7f7fd070f2dd68f25babd4c9a53e9f,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/harbor-library.js,潮灯港项目〔C〕,项目开发与装配〔A〕,早期修船棚用 TRAE 辅助，保留机制，重写三语卡文、故事及回信,61e25d9d9caedb8c8cb4fdbe4a5132250883ddc64972554633cb5209fdf10457,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
 reference/harbor-music.js,项目播放器,项目开发与装配〔A〕,轮播与音量偏好代码不含录音,a24b9a81ec3d06b56e1595c9aee42fafd293e31dad38695ac12e8e8740811432,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
 reference/harbor-playlist.js,项目播放器,项目开发与装配〔A〕,正篇 11 首，无尽 18 首,9cdd7ebc114e1a38f529300f0f187154ea93ed67dc8737463c9bb46d6ad206db,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
 reference/harbor-scene.js,潮灯港项目〔C〕,项目开发与装配〔A〕,Canvas 港景及事件演出,60554c0bc860fe7f7fc852f0fc3c1c8ff2bb9d4e5204b372727197eb48cf0d0d,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
-reference/harbor-story.js,潮灯港项目〔C〕,项目开发与装配〔A〕,早期修船棚用 TRAE 辅助，保留机制，重写三语卡文、故事及回信,6faf3cd5e88945f6e1929ee2d0be6480312a23d7aa8191739165cc2b5acba799,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/harbor-story.js,潮灯港项目〔C〕,项目开发与装配〔A〕,早期修船棚用 TRAE 辅助，保留机制，重写三语卡文、故事及回信,b9bf46e2627fd577c6a0c3db3cf9cb5fc38edafb96d8e5120c51fb53b218cd99,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
 reference/harbor-timeline.js,项目开发,项目开发与装配〔A〕,三语 Canvas 起效、联动和到期时间带,83bf3afafd0b85e07569d8f32817c2226a20ffea064318be3cd3d92541066783,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
-reference/harbor-voices.js,潮灯港项目〔C〕,项目开发与装配〔A〕,早期修船棚用 TRAE 辅助，保留机制，重写三语卡文、故事及回信,0e0e81616cfd13e8da4d80f16fd646fe0112b199a246c23a689c931afee8c5d6,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/harbor-voices.js,潮灯港项目〔C〕,项目开发与装配〔A〕,早期修船棚用 TRAE 辅助，保留机制，重写三语卡文、故事及回信,6269345508b54f31ac7c74396b1cf3c8648c5b31998ec1ad040fab7362fa7ccb,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
 reference/index.html,潮灯港项目〔C〕,项目开发与装配〔A〕,增强版 游戏运行入口,a469743c2f924e97eb61fd53e891d7800b234b7d7855d93733e20ed69347a8bb,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
 reference/lantern.svg,潮灯港项目〔C〕,项目开发与装配〔A〕,本地灯笼图标,9da12479ba23e2f8ab3007ea3c8751d8f9397ec53ac95859170ad68a8727f6c2,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
-reference/locale.js,潮灯港项目〔C〕,项目开发与装配〔A〕,三语界面、未选方向与当天安排提示,f6a12dc90c4201e2cee6daa1463eaca68560065d4ef136e7d5bc00b384bf2bb4,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/locale.js,潮灯港项目〔C〕,项目开发与装配〔A〕,三语界面、未选方向与当天安排提示,cdb45ac85b22b8800228b3f5139089c0bfd17b405845fd857346af78d9990e56,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
 reference/music/burnout/03.opus,Ondrosik,Burnout,For Ivanka 2 - full orchestral version · Ogg Opus 144 kbps VBR,3f47a9d1a4629d082058a470efb36dc09391b8eaae40a8dad2784cb05cb48d2e,CC0 1.0
 reference/music/burnout/07.opus,Ondrosik,Burnout,Dancing needles · Ogg Opus 144 kbps VBR,89ac1baa3be88799c4b275a9974ba92067528ffa1f3e52eb8fe28cfe6405bf93,CC0 1.0
 reference/music/burnout/09.opus,Ondrosik,Burnout,march 2 · Ogg Opus 144 kbps VBR,f82781a1640d53d19410e76966641827bd9db3d450b352a5917c20f6f995fa43,CC0 1.0
@@ -598,19 +598,19 @@ reference/music/enchanted-valley/22.opus,Ondrosik,Enchanted Valley,Falling stars
 reference/music/enchanted-valley/23.opus,Ondrosik,Enchanted Valley,For Ivanka 1 · Ogg Opus 144 kbps VBR,d6cd03ce51a1dcdcce2efd169ee9afea3e0b970cf0306cf255cb4b07bcbf72b8,CC0 1.0
 reference/music/enchanted-valley/24.opus,Ondrosik,Enchanted Valley,Forward Momentum · Ogg Opus 144 kbps VBR,7f3ab93acf7c4dde4d3596f7f93f5431a522d1565c2447e56810e04fc7d19b83,CC0 1.0
 reference/music/enchanted-valley/25.opus,Ondrosik,Enchanted Valley,Fragile Memories · Ogg Opus 144 kbps VBR,790b1528e1b1dec77804adb22242b00203c8f186c113d61740288371fcf24876,CC0 1.0
-reference/play-log.js,潮灯港项目〔A〕,项目自编程序,记录取牌来源、原位、实际方向、去向和日结，核对第二版复盘,9d55a5f4d8a10db70d60364ae69a58ee243b96b9e26dee80ab8abb61c637614a,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
-reference/play-save.js,潮灯港项目〔A〕,项目自编程序,手动存档、已入手牌方向和硬核承诺恢复、同种子重开,2c062d07bf13104a83310d1a3d408411a336f0551e7604dad03de55c12a85a5e,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/play-log.js,潮灯港项目〔A〕,项目自编程序,记录取牌来源、原位、实际方向、去向和日结，核对第二版复盘,37635250dbd670959a42452bcccdaf167b488fe09fd7044ff355e3e76ee07472,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/play-save.js,潮灯港项目〔A〕,项目自编程序,手动存档、已入手牌方向和硬核承诺恢复、同种子重开,fc00d72735bd49c16ec7b8aaa7eab81c7c74d93e2b861f9b1c0caed739ecf1dc,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
 reference/port-letter.css,潮灯港项目〔A〕,项目自编样式,首日来信、初春带教和日历读信布局,6d3eabd98fb2b03f98bfa023d3181ccc870f4577334da433d77c8106774b27be,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
 reference/season-access.js,潮灯港项目〔A〕,项目自编程序,按玩法核对通关顺序、恢复本地进度、附带前季操作依据,d45ed396fad703b622e1e4fb88a44215791c30ae66d420fcf2838e2622f84116,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
-reference/rules.js,潮灯港项目〔C〕,项目开发与装配〔A〕,三档起始储备、固定胜线、每日补牌与合法安排、逐日账本和回放,37330484a049dab19cd6f70dabc9e4eff3a87afb9f098e6567732276ddfa50b1,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
-reference/setup-copy.js,潮灯港项目〔A〕,项目自编三语文案,开局条件、分档差异与规则手册,0b0487dedcb6622af72cefe48be68242ac4e90c924a40979b782e9b59da6cf30,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/rules.js,潮灯港项目〔C〕,项目开发与装配〔A〕,三档起始储备、固定胜线、每日补牌与合法安排、逐日账本和回放,62ac19c8d3e3fcf1d06584b701e9d518dc2171e20954cdf39a71a225326bdd2a,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/setup-copy.js,潮灯港项目〔A〕,项目自编三语文案,开局条件、分档差异与规则手册,a236800a4ed2f385c40b9571a4331a720eb3b7378dcaaba4b989e9a8b6f8bd7d,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
 reference/standard-art-goods.js,潮灯港项目〔A〕,原生 Canvas 程序绘制,仓储商贸五项四向场景,06ef58fdccac0709af36b4165d400ca6336fc1aa9201f207ac624b9171790432,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
 reference/standard-art-pier.js,潮灯港项目〔A〕,原生 Canvas 程序绘制,港岸五项四向场景,c7cc6b9b1bf800e6b3a619bea2211ebfd2b827608edaa6eca46f2d1dc3279e7b,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
 reference/standard-art-sea.js,潮灯港项目〔A〕,原生 Canvas 程序绘制,航行救援五项四向场景,954366e4f6270581c7cd5506c8cdd730ea53eba6a8052f10058f4936b1177572,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
 reference/standard-art-town.js,潮灯港项目〔A〕,原生 Canvas 程序绘制,城镇五项四向场景,b784b1985233f35806e7bc2b54d0bf5e074327b5a079a76fae07982f4e633c11,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
 reference/standard-art.js,潮灯港项目〔A〕,原生 Canvas 程序绘制,原生 Canvas 场景画笔及事件注册,14eb0ba316519bd69cee3a528f150eed32787adce1ac10b267bde517b86c48a5,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
 reference/standard-story-art.js,潮灯港项目〔A〕,原生 Canvas 程序绘制,经典地契、三季场景、补给回望与路线画,819096f6bec6f4f1ca0cad02f61ddf92e93d74128f26228f55eaa35bd40095c4,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
-reference/style.css,潮灯港项目〔C〕,项目开发与装配〔A〕,四向牌面正读、场位与硬核提示、看港口布局,9832af79978600fb1602d356525c8a87afd3e389b53135915144e0b4427894e4,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
-reference/ui.js,潮灯港项目〔C〕,项目开发与装配〔A〕,开局、用牌与撤销权限、转向、港口视图、代办与复盘,cee59d3f533c36b39686273d17aa358f38e95fab6ffc9bd8a9906b2c6def4815,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
-RIGHTS.md,潮灯港项目〔C〕,增强版随包说明整理〔A〕,增强版 RIGHTS.md,71508a3f4886ec8fb46bb848a4109db4e1a61dba963f6958c7e8684e164f0f58,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
-SOURCES.csv,潮灯港项目,按实际文件生成,本行 SHA-256 字段置为 64 个 0 后计算整表摘要。全表注：〔C〕Codex 辅助，〔A〕OpenAI 辅助。,bab54a9bea2202ad7a7f78adbbf967eb89810e07bc7a71fbca542525d1d57d4f,见 RIGHTS.md。全表注：仅标〔注〕的行适用以下限制，涉及 OpenAI 输出的部分不得用于开发与 OpenAI 竞争的模型。各项许可及范围以对应行和随附条款为准。
+reference/style.css,潮灯港项目〔C〕,项目开发与装配〔A〕,四向牌面正读、场位与硬核提示、看港口布局,30b7d2f33c6be677c84615d6f919a73aa8beb59f977be59c2a2e0ffedb35b267,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+reference/ui.js,潮灯港项目〔C〕,项目开发与装配〔A〕,开局、用牌与撤销权限、转向、港口视图、代办与复盘,94991332a5c8560db0d187f6d5e9172e393452d0d33e01666bf87a0880c3ca6b,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+RIGHTS.md,潮灯港项目〔C〕,增强版随包说明整理〔A〕,增强版 RIGHTS.md,1dbcd8a9e94570b8a2724539c397640ea7de9d8bad85a411c3d838cc9df7e3ff,项目有权授予部分依 RIGHTS.md 的买方许可使用〔注〕
+SOURCES.csv,潮灯港项目,按实际文件生成,本行 SHA-256 字段置为 64 个 0 后计算整表摘要。全表注：〔C〕Codex 辅助，〔A〕OpenAI 辅助。,e4a553c8da9a9c7999e0f90556194b955fe5bf332a765aa152be800fb41c8356,见 RIGHTS.md。全表注：仅标〔注〕的行适用以下限制，涉及 OpenAI 输出的部分不得用于开发与 OpenAI 竞争的模型。各项许可及范围以对应行和随附条款为准。

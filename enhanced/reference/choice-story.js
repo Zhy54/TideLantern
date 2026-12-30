@@ -5,17 +5,17 @@
     tower: [
       ['渡船吃水渐深，塔石一排排压满了甲板。', 'The ferry settles lower under rows of stone.', '石が甲板を埋め、渡船が深く沈む。'],
       ['船梁上架起滑轮，岸边的塔石还等着起吊。', 'A pulley goes up. The stones still wait ashore.', '船の梁に滑車を掛け、岸の石を吊る支度をする。'],
-      ['伊沃放下跳板，旅人绕过石堆上船。', 'Travelers skirt the stone pile to board the ferry.', '石の山を回り、旅人が渡し板を上る。'],
+      ['伊沃放下跳板，旅人绕过石堆上船。', 'Ivo lowers the gangplank. Travelers skirt the stones to board.', 'イーヴォが渡し板を下ろし、旅人が石の山を回って乗り込む。'],
       ['这趟船载石，候船的人等着下一声铃。', 'Stone goes first. Passengers wait for the next bell.', '今度の便は石を運び、客は次の鐘を待つ。']
     ],
     pilot: [
       ['礁边又亮起一盏灯，两条引航船前后出湾。', 'Two pilot boats slip out in single file, lamps lit.', '礁に灯が一つ増え、水先船が二隻続いて湾を出る。'],
-      ['来接班的引航员伸手接过温热的提灯。', 'The next pilot takes the still-warm lantern.', '交代の水先人がまだ温かい灯りを受け取る。'],
+      ['换班时，引航员接过一盏还带着余温的提灯。', 'The next pilot takes the still-warm lantern.', '交代の水先人がまだ温かい灯りを受け取る。'],
       ['还是那条引航船，照着老钟点绕过礁尖。', 'The same pilot boat rounds the reef on the bell.', 'いつもの鐘に合わせ、水先船が礁を回る。'],
       ['雾墙逼近，引航员把船头的灯高高举起。', 'A pilot lifts a lamp high as fog closes in.', '霧が迫り、水先人が舳先で灯りを高く掲げる。']
     ],
     warehouse: [
-      ['新仓的门扇推开，盐包正从雨棚下搬来。', 'Salt sacks pass under the new storehouse doors.', '新しい倉の扉が開き、雨よけの下から塩袋が届く。'],
+      ['新仓的门扇推开，盐包正从雨棚下搬来。', 'The new warehouse doors swing open. In come the salt sacks from under the awning.', '新しい倉の扉が開き、雨よけの下から塩袋が届く。'],
       ['隔板一块块竖起，盐包和木箱各占一边。', 'Partitions go up between salt sacks and crates.', '塩袋と木箱の間に仕切り板が並んでいく。'],
       ['锤子收回箱里，雨棚下的盐包又垒高一层。', 'Hammers go back in the box. The salt pile grows.', '金槌をしまい、雨よけの下に塩袋を積み足す。'],
       ['夜灯下，一车车木箱从雨棚底下运出。', 'Cartloads of crates roll out by lamplight.', '夜の灯りの下、木箱を積んだ荷車が次々と出てくる。']
@@ -23,7 +23,7 @@
     merchant: [
       ['空泊位的缆桩上挂起了接夜船的灯。', 'A lantern marks the empty berth for the night ship.', '夜の船を待つ空き岸壁に灯がともる。'],
       ['船舷外只吊起一小筐，余货还盖着帆布。', 'One basket hangs over the rail. The rest stays covered.', '舷側に小籠が一つ揺れ、残りの荷は帆布の下だ。'],
-      ['岸上摆手谢绝，满载的大船正调转船头。', 'A wave of refusal. The laden ship turns away.', '岸から断りの手が上がり、荷を満載した船が向きを変える。'],
+      ['岸上摆手谢绝，满载的大船正调转船头。', 'At a wave from shore, the laden ship turns back.', '岸から手を振って断ると、満載の船が向きを変える。'],
       ['头船收帆等着靠岸，后船还远在湾口。', 'The first ship waits to dock. The next is far astern.', '先の船が帆を畳んで待ち、次の船はまだ湾口にいる。']
     ],
     rescue: [
@@ -34,7 +34,7 @@
     ],
     market: [
       ['两只空桶架起长板，鲜鱼又摆开一溜。', 'A plank across two barrels makes room for more fish.', '樽二つに板を渡し、鮮魚がもう一列並ぶ。'],
-      ['前摊刚卷起油布，下一家就抬来了鱼筐。', 'One vendor rolls up the cloth as the next brings fish.', '店が敷物を巻くそばから、次の店の魚籠が届く。'],
+      ['这家刚卷起油布，下一家就抬来了鱼筐。', 'One vendor rolls up the cloth as the next brings fish.', '一人が油布を巻くそばから、次の店主が魚籠を運んでくる。'],
       ['老摊桌上挤满了鱼，剩下的筐只好搁在地上。', 'Fish fill the old stall. Baskets crowd the ground.', '古い店台は魚でいっぱいで、籠は地べたに並ぶ。'],
       ['硬刷蹭过池底，鱼鳞跟着浑水打转。', 'Brushes rasp. Scales swirl in the cloudy basin.', '底をこするたび、水槽の濁りに鱗が舞う。']
     ],
@@ -46,13 +46,13 @@
     ],
     patrol: [
       ['又一队提灯赶来，靴声一直响到栈桥尽头。', 'More boots drum all the way to the pier head.', '巡回の灯が増え、桟橋の先まで靴音が続く。'],
-      ['两班人在桥腰碰头，分头认清各自的路段。', 'Two patrols meet halfway to divide the route.', '二班が桟橋の半ばで落ち合い、持ち場を確かめる。'],
-      ['巡灯照旧在街角折回，远处只听见潮声。', 'Lanterns turn back as usual. Beyond lies the surf.', '巡回の灯はいつもの角を曲がり、先には潮騒だけ。'],
+      ['两班人在栈桥当中碰头，认准各自要巡的那一段。', 'Two patrols meet halfway to divide the route.', '二班が桟橋の半ばで落ち合い、持ち場を確かめる。'],
+      ['巡灯照旧在街角折回，远处只听见潮声。', 'The patrol turns back at the corner. Beyond it, only the sound of the tide.', '見回りの灯はいつもの角で引き返し、その先には潮騒だけ。'],
       ['沿街的住户推开门，提灯照向栈桥。', 'Neighbors hold lamps out over the pier from their doors.', '近所の人が戸を開け、手元の灯りで桟橋を照らす。']
     ],
     grain: [
       ['粮袋在船舷边晃荡，岸上的木板还等着装船。', 'Grain sacks swing over planks waiting on the quay.', '舷側で穀物の袋が揺れ、岸の板材は積み込みを待つ。'],
-      ['粮商收起钱秤，码头工挽袖下舱搬货。', 'The scales are put away. Dockhands work off the bill.', '商人が秤をしまい、荷役たちが代金の分だけ働く。'],
+      ['粮商收起钱秤，码头工挽袖下舱搬货。', 'The merchant stows the scales. Dockhands head below to work off the bill.', '商人が秤をしまい、荷役人たちが袖をまくって船倉に下りる。'],
       ['木板还捆在岸上，粮商把样粮倒回袋里。', 'Planks stay ashore. The trader bags the sample grain.', '板材は岸に残り、商人が見本の穀物を袋に戻す。'],
       ['两船隔水相望，一船载粮，一船摞满木板。', 'Two ships wait bow to bow, one with grain, one with planks.', '穀物を積んだ船と板材を積んだ船が向かい合って待つ。']
     ],
@@ -81,16 +81,16 @@
       ['孩子们围坐在摇晃的船舱里，听老师讲潮汐。', 'Children sit in a rocking cabin for a lesson on tides.', '揺れる船室で子どもたちが輪になり、潮の話を聞く。']
     ],
     tax: [
-      ['税亭外贴出同一个价，渔商挤上前看。', 'Fishers and traders crowd around a single posted rate.', '徴税所に一律の額が貼られ、漁師と商人が寄ってくる。'],
-      ['税吏把返港船该少缴的铜币拨到一旁。', 'A clerk sets aside the coins to be waived on return.', '徴税人が帰港時に差し引く銅貨を脇へよける。'],
-      ['收钱的匣子先合上，船名仍逐一记着。', 'The cashbox shuts for now. Ship names still go down.', '集金箱はいったん閉じ、船名だけを控えていく。'],
-      ['税吏沿着一档档费率，指给船主细看。', 'A clerk traces the tiers of fees for a shipowner.', '徴税人が船主に料金表を一段ずつ指して見せる。']
+      ['税亭外贴出统一的税额，渔民和商户都挤上前看。', 'Fishers and traders crowd around a single posted rate.', '徴税所に一律の額が貼られ、漁師と商人が寄ってくる。'],
+      ['税吏数出返港船能少缴的几枚铜币，拨到一旁。', 'A clerk sets aside the coins returning crews won’t have to pay.', '徴税人が帰港時に差し引く銅貨を脇へよける。'],
+      ['收钱的匣子先合上，船名仍逐一记着。', 'The clerk closes the cashbox but keeps noting down each ship’s name.', '集金箱はいったん閉じ、船名だけを控えていく。'],
+      ['税吏指着费率表，一档一档讲给船主听。', 'A clerk traces the tiers of fees for a shipowner.', '徴税人が船主に料金表を一段ずつ指して見せる。']
     ],
     coldstore: [
       ['冷风钻过门缝，工匠正把新封条压进去。', 'A cold draft slips past the seal being fitted.', '冷気の漏れる戸の隙間に新しい詰め物を押し込む。'],
       ['冰库深处腾出一角，空鱼架正往里搬。', 'Empty racks go into a spare corner of the icehouse.', '氷室の奥に一角を空け、魚を置く棚を運び込む。'],
-      ['鱼筐还沾着碎冰，就抬到市口叫卖了。', 'Ice still clings to the baskets as the hawkers call.', '氷のかけらが付いた籠ごと、魚を市に出す。'],
-      ['隔壁仓门开了，两边伙计接力传鱼筐。', 'Hands pass fish baskets into the store next door.', '隣の倉が開き、両方の店員が魚籠を手渡しで運ぶ。']
+      ['鱼筐上还沾着碎冰，伙计们已在市口叫卖。', 'Ice still clings to the baskets as the hawkers call.', '氷のかけらが付いた籠ごと、魚を市に出す。'],
+      ['隔壁仓门开了，两边伙计接力传鱼筐。', 'Workers pass baskets of fish into the warehouse next door.', '隣の倉の戸が開き、両方の倉の作業員が魚籠を手渡しで運ぶ。']
     ],
     fire: [
       ['从晨钟练到暮钟，水桶在手里传了又传。', 'From dawn bell to dusk, buckets pass down the line.', '朝の鐘から夕の鐘まで、何度も桶を手渡す。'],
@@ -100,15 +100,15 @@
     ],
     fuel: [
       ['初霜还没落，满载的煤车已在仓门口等着。', 'Coal carts wait to unload before the first frost.', '初霜の前に、石炭を満載した荷車が倉の前で待つ。'],
-      ['大炉旁摆着满筐煤，小炉只装了半筐。', 'A full basket for the big furnace, half for the small.', '大きな炉には籠いっぱい、小さな炉には半分の石炭。'],
+      ['大炉旁摆着满满一筐煤，小炉旁只有半筐。', 'A full basket for the big furnace, half for the small.', '大きな炉には籠いっぱい、小さな炉には半分の石炭。'],
       ['煤铲刮过旧仓地面，黑灰簌簌落进桶里。', 'A shovel scrapes the old coal bin. Dust fills the pail.', '古い貯炭庫でシャベルが床をこすり、黒い粉が落ちる。'],
       ['仓管拿木条刮平煤筐，筐筐都齐着边。', 'A keeper levels each basket of coal to the brim.', '倉番が板で石炭をならし、どの籠も縁までそろえる。']
     ],
     ferry: [
-      ['末班铃后又响一声，伊沃重新放下跳板。', 'One more bell. The ferryman lowers the plank again.', '最終便の鐘のあと、もう一度鐘が鳴り渡し板が下りる。'],
+      ['末班铃后又响一声，伊沃重新放下跳板。', 'One more bell after the last call. Ivo lowers the gangplank again.', '最終便の鐘がもう一度鳴り、イーヴォが再び渡し板を下ろす。'],
       ['头批旅客挪到岸边，下一批还在棚底避雾。', 'One group steps out. The next waits under cover.', '先の客が岸に出て、次の客はまだ屋根の下で待つ。'],
-      ['钟楼敲到老时辰，伊沃才解开船缆。', 'The ferryman waits for the usual bell to cast off.', 'いつもの時刻に鐘が鳴り、船頭がようやく綱を解く。'],
-      ['候船人退开一步，让救援队先抬担架上船。', 'Passengers step back to let a stretcher board first.', '客が一歩下がり、救助隊の担架を先に通す。']
+      ['钟楼敲到老时辰，伊沃才解开船缆。', 'Ivo waits for the usual bell before casting off.', 'いつもの時刻に鐘が鳴り、イーヴォがようやく綱を解く。'],
+      ['候船人退开一步，让救援队先抬担架上船。', 'Passengers step aside as rescuers carry a stretcher aboard.', '客が一歩下がり、救助隊の担架を先に通す。']
     ],
     exchange: [
       ['粗绳一捆捆码在岸边，整排零件箱等着交货。', 'Coils of rope and rows of parts await handover.', '岸には綱の束と部品箱がずらりと並び、引き渡しを待つ。'],
@@ -117,10 +117,10 @@
       ['两边的船员凑在一张报关单前核对货号。', 'Both crews check cargo marks on one customs form.', '両船の乗組員が一枚の申告書で荷印を確かめる。']
     ],
     ledger: [
-      ['莉瑟用尺压住账页，核完一笔挪下一行。', 'A ruler slides down the ledger one sale at a time.', '一件確かめるたび、帳簿の定規が一行下がる。'],
-      ['朝街的木架旁，莉瑟正把长长的清单展开。', 'A long list unfurls by the street noticeboard.', '通りに面した掲示板の脇で長い明細を広げる。'],
-      ['旧账本合上了，漏记的回执还搁在一旁。', 'The ledger shuts. The missing slip lies beside it.', '帳簿を閉じても、記入漏れの受領書は脇に残る。'],
-      ['莉瑟把回执贴到账页旁，指尖来回比对。', 'A finger moves between the receipt and the open ledger.', '受領書を帳簿に添え、指先で両方を見比べる。']
+      ['莉瑟用尺压住账页，核完一笔挪下一行。', 'Lise moves her ruler down the ledger, checking one sale at a time.', 'リーゼが一件確かめるたびに、帳簿に当てた定規を一行ずつ下げる。'],
+      ['朝街的木架旁，莉瑟正把长长的清单展开。', 'Lise unrolls the long list by the noticeboard facing the street.', '通りに面した掲示板の脇で、リーゼが長い明細を広げる。'],
+      ['旧账本合上了，漏记的回执还搁在一旁。', 'The ledger shuts. The unrecorded receipt lies beside it.', '帳簿を閉じても、記入漏れの受領書は脇に残る。'],
+      ['莉瑟把回执搁在账页旁，用手指逐行比对。', 'Lise lays the receipt beside the ledger and runs a finger between the two.', 'リーゼが帳簿の横に受領書を置き、指でたどりながら照らし合わせる。']
     ],
     advance: [
       ["货行掌柜把钱袋往前一推，铜子哗啦一响。", "Coins jingle as the merchant slides a purse across.", "商人が金袋を押し出すと、銅貨がじゃらりと鳴る。"],
@@ -156,7 +156,7 @@
       ["酒客贴墙收拢长凳，担架顺着石板转过弯。", "Drinkers slide the bench against the wall as the stretcher rounds the bend.", "客が長椅子を壁に寄せ、担架が石畳の角を曲がる。"],
       ["木匠把两条凳腿交叉，拿锥子点出轴眼。", "The carpenter crosses two stool legs and marks the pivot with an awl.", "木工が腰掛けの脚を交差させ、きりで軸穴の位置をつける。"],
       ["最后一张长凳抬进屋，担架直穿街心。", "The last bench goes indoors. The stretcher passes straight through.", "最後の長椅子が店に入り、担架が通りの真ん中を抜ける。"],
-      ["石匠在侧门两边弹出通往后巷的拱脚线。", "The mason snaps chalk lines on either side of the alley door.", "石工が裏路地に面した脇戸の両側にアーチの墨を打つ。"]
+      ["石匠在侧门两旁弹上墨线，要砌道拱门通往后巷。", "The mason snaps chalk lines on either side of the alley door.", "石工が裏路地に面した脇戸の両側にアーチの墨を打つ。"]
     ],
     barrels: [
       ["花根连土挪进陶盆，空桶咚咚滚上车。", "Roots and soil go into pots. Empty barrels rumble onto the cart.", "花を土ごと鉢に移し、空樽をごろごろと荷車に載せる。"],
@@ -177,7 +177,7 @@
       ["工人沿旧滑道右侧摆下第一排新滚木。", "Workers lay out the first rollers to the right of the old slipway.", "職人たちが古い船台の右側に、新しいころを一列並べる。"]
     ],
     bond: [
-      ["债主接过整袋本金，账房收回了卷契。", "The lender takes the principal in full. The clerk gets the bond back.", "貸し手が元金を全額受け取り、帳場係が証文を取り戻す。"],
+      ["债主接过整袋本金，账房收回债契。", "The lender takes the principal in full. The clerk gets the bond back.", "貸し手が元金を全額受け取り、帳場係が証文を取り戻す。"],
       ["债主展开契卷，石匠搁下锤子凑过来看。", "The lender unrolls the bond. A mason puts down his hammer to look.", "貸し手が証文を広げ、石工が槌を置いてのぞき込む。"],
       ["几枚利钱落进掌心，封好的契卷还在桌上。", "A few coins of interest change hands. The sealed bond stays on the table.", "利息の硬貨が数枚、手のひらに落ちる。封をした証文は卓上に残る。"],
       ["船锚铜牌换了钱袋，小船解缆让出泊位。", "A purse changes hands for the brass berth token. A skiff makes way.", "金袋と引き換えに錨の銅札が渡り、小舟がもやいを解いて場所を譲る。"]
@@ -213,7 +213,7 @@
       ["船主摊开回程货单，指尖点了点那排铁箍桶。", "The skipper opens the return manifest and points to the iron-bound barrels.", "船主が帰り荷の明細を広げ、鉄のたがをはめた樽の列を指す。"]
     ],
     charts: [
-      ["船员接过标好暗礁的纸片，铜币又揣了回去。", "A sailor pockets his coin and takes the slip marking the reef.", "船乗りが礁の位置を記した紙を受け取り、銅貨を懐に戻す。"],
+      ["船员接过标好礁石位置的纸片，把铜币揣回兜里。", "A sailor pockets his coin and takes the slip marking the reef.", "船乗りが礁の位置を記した紙を受け取り、銅貨を懐に戻す。"],
       ["旧海图一卷卷扎紧，摊主把它们收进木箱。", "The vendor ties up the old charts and packs them away in a crate.", "店主が古い海図を一巻きずつ縛り、木箱にしまう。"],
       ["船员凑到矮墙前，照着告示补上两岬间的礁。", "At the wall, sailors copy the reef between the headlands onto their charts.", "船乗りが塀の掲示を見ながら、二つの岬の間に礁を描き足す。"],
       ["测绘员摊开新纸，拿圆规量起两岬的间距。", "The chartmaker lays out fresh paper and spans the headlands with dividers.", "製図師が新しい紙を広げ、コンパスで二つの岬の間を測る。"]
@@ -225,7 +225,7 @@
       ["第二艘护船折回盐船旁，前队照旧扬帆。", "A second escort turns back to the salt ship as the lead group sails on.", "二隻目の護衛船が塩船の横へ戻り、先頭の一団は帆を張って進む。"]
     ],
     council: [
-      ["红帽街坊坐下，回头问下一条街轮到谁。", "The neighbor in the red cap sits down. “Who’s next from your street?”", "赤帽の住人が腰を下ろし、「次の通りからは誰が来る？」と振り向く。"],
+      ["红帽街坊坐下就问：“下一条街，轮到谁来？”", "The neighbor in the red cap sits down. “Who’s next from your street?”", "赤帽の住人が腰を下ろし、「次の通りからは誰が来る？」と振り向く。"],
       ["草帽渔民拉开椅子，先问外岛补给船的事。", "The fisherman in the straw hat sits down and asks about island supplies.", "麦わら帽子の漁師が椅子を引き、まず離島の補給船の話を切り出す。"],
       ["椅面上的帽子挪开，几只钱袋挤在了一起。", "The hats come off the seat. Bidders’ purses jostle for room.", "座面から帽子がどけられ、入札者の金袋がひしめく。"],
       ["木匠量起旁听长凳，书记员另卷好一张白纸。", "A carpenter measures for a bench as the clerk rolls up a blank petition sheet.", "大工が傍聴用の長椅子の寸法を取り、書記が連署用の白紙を巻く。"]
@@ -233,8 +233,8 @@
     credit: [
       ["布商把四卷麻布拢到一处，翻开赊账簿。", "The draper gathers four rolls of linen and opens the credit ledger.", "布商が麻布を四反まとめ、掛け売りの帳面を開く。"],
       ["同行接过羽毛笔，低头细看担保书的末行。", "A fellow merchant takes the quill and studies the last line of the guarantee.", "同業者が羽根ペンを受け取り、保証書の最終行に目を凝らす。"],
-      ["“现钱再来。”布商扣上横木，铁锁咔哒一声。", "“Come back with cash.” The draper drops the bar and the lock clicks shut.", "「現金を持っておいで」布商が横木を下ろし、錠がかちりと鳴る。"],
-      ["“鱼抵一半。”两尾银鱼滑进秤盘，秤砣翘起。", "“Fish for half.” Two silver fish slide into the pan and lift the weights.", "「半分は魚で」銀色の魚が二尾、皿に滑り込み、分銅が浮く。"]
+      ["“带上现钱再来。”布商扣上横木，铁锁咔哒一声。", "“Come back with cash.” The draper drops the bar and the lock clicks shut.", "「現金を持っておいで」布商が横木を下ろし、錠がかちりと鳴る。"],
+      ["“鱼抵一半。”两尾银鱼滑进秤盘，秤砣翘起。", "“Fish will cover half.” Two silvery fish slide into the pan. The weights rise.", "「半分は魚で」銀色の魚が二尾、皿に滑り込み、分銅が浮く。"]
     ],
     curfew: [
       ["守门人比着掌心，削出菱形的夜行牌。", "The guard carves a diamond pass the size of his palm.", "門番が手のひら大のひし形に夜の通行札を削る。"],
@@ -287,7 +287,7 @@
     granary: [
       ["车夫双手扶住空箱，木匠把箱底钉在车板上。", "The driver steadies an empty crate as the carpenter nails it to the cart.", "御者が空箱を押さえ、大工が荷台にくぎで留める。"],
       ["仓管点完到货的豆袋，才解开腰间的钱袋。", "Only after counting the sacks delivered does the keeper untie his purse.", "倉番は届いた豆袋を数え終えてから、腰の財布のひもを解く。"],
-      ["盐砖上了坡，豆袋还在码头边挤成一堆。", "Blocks of salt head uphill. Bean sacks crowd the quay.", "塩の塊が坂を上り、豆袋は岸壁にひしめいたままだ。"],
+      ["上坡的车只装盐砖，豆袋还堆在码头。", "A cart heads uphill loaded with salt blocks. The bean sacks stay behind.", "塩の塊を積んだ荷車が坂を上る。豆袋は岸壁に残ったままだ。"],
       ["两只提篮顺坡挪动，豆子一颗颗落进篮底。", "Two baskets inch along the slope, beans pattering into them.", "坂道を少しずつ進む二つの籠に、豆がぱらぱらと落ちる。"]
     ],
     gutter: [
@@ -309,7 +309,7 @@
       ["岸边滚木排成一行，工人逐根比对粗细。", "Workers line up rollers on the quay and check their diameters.", "岸に丸太を並べ、職人が一本ずつ太さを見比べる。"]
     ],
     infirmary: [
-      ["窗下两床蓝毯刚盖好，医师又拆开一卷绷带。", "Two blue blankets tucked in, the doctor opens another roll of bandage.", "窓辺の二人に青い毛布を掛け、医師が包帯をもう一巻きほどく。"],
+      ["窗下两床蓝毯刚盖好，医师又拆开一卷绷带。", "The doctor tucks blue blankets around both patients and unrolls a fresh bandage.", "窓辺の二人に青い毛布を掛け、医師が包帯をもう一巻きほどく。"],
       ["左床的水手抬起胳膊，右床的被角还叠着。", "The sailor on the left lifts his arm. The next bed is still neatly made.", "左の寝台で水夫が腕を上げる。右の寝台は整えたままだ。"],
       ["医师摊开药单，请外港船长看看该分担哪几笔。", "The doctor spreads out the bill and asks which costs the visiting captain can cover.", "医師が薬代の明細を広げ、外港の船長にどの分を持てるか尋ねる。"],
       ["院里铺开白帆布，折床还捆在门边。", "White canvas unfurls in the yard. The cots are still bundled by the door.", "庭に白い帆布が広がり、折り畳み寝台はまだ戸口で束ねてある。"]
@@ -328,7 +328,7 @@
     ],
     kiln: [
       ["窑口的火光爬上石路，街边一扇扇窗合上了。", "Kiln light spills across the paving as shutters close one by one.", "窯の火が石畳を照らし、通りの窓が一つずつ閉まる。"],
-      ["瓦匠爬上屋脊，举起长竿比烟囱还要接多高。", "A mason raises a pole from the ridge to gauge how much higher the chimney must go.", "職人が屋根の棟で竿を立て、煙突をあとどれだけ延ばすか測る。"],
+      ["瓦匠爬上屋脊，竖起长竿，量量烟囱还得加高多少。", "A mason raises a pole from the ridge to gauge how much higher the chimney must go.", "職人が屋根の棟で竿を立て、煙突をあとどれだけ延ばすか測る。"],
       ["窑口暗了下去，烧窑人抬头看着风向。", "The kiln goes dark. The kiln tender looks up to see which way the wind blows.", "窯口の火が消え、窯焚きが顔を上げて風向きをうかがう。"],
       ["收砖人敲敲旧砖，挑出响声清脆的放在一旁。", "The buyer taps the old bricks and sets aside the ones that ring clear.", "買い手が古れんがをたたき、澄んだ音のするものを脇によける。"]
     ],
@@ -340,7 +340,7 @@
     ],
     lighter: [
       ["芬恩刚把小艇贴稳，头一只木箱就落进艇里。", "Finn steadies his boat alongside just as the first crate comes down.", "フィンが小舟をぴたりと横付けすると、最初の木箱が下りてくる。"],
-      ["船员收紧网兜，把压舱石系上吊钩。", "The crew cinches the net around the ballast stone and hooks it to the hoist.", "船員が底荷の石を網で締め、吊り鉤に掛ける。"],
+      ["船员用网兜裹紧压舱的重货，挂上吊钩。", "The crew draws a net tight around the heavy cargo and hangs it from the hook.", "船員が重い底荷を網で包み、吊り鉤に掛ける。"],
       ["大船掉头驶向深水，浅礁旁只剩一道白浪。", "The ship turns for deeper water, leaving a white wake by the reef.", "大船が深みへ向きを変え、浅瀬の岩に白い引き波だけが残る。"],
       ["木匠坐小艇去外湾，探好水深才给桩木做记号。", "A carpenter sounds the outer bay from a skiff before marking the piles.", "大工が小舟で外湾の深さを測り、杭に印を付ける。"]
     ],
@@ -419,7 +419,7 @@
     rats: [
       ["木架刚支起一头，猫就钻到了架子底下。", "One end of the rack goes up and the cat slips underneath.", "木棚の片端を持ち上げた途端、猫が下にもぐり込む。"],
       ["新雇的守夜人蹲下身，提灯贴着袋底照过去。", "The new night watchman crouches to shine a lantern under the sacks.", "雇われたばかりの夜番がしゃがみ、袋の底を手提げ灯で照らす。"],
-      ["「破袋的便宜些，门口斗里这些都挑净了。」", "“Grain from the torn sacks goes cheap. We’ve picked it clean.”", "「破れ袋の分は安いよ。入口の升のは選り分けてあるよ」"],
+      ["「破袋的算你便宜些，门口斗里这些都挑净了。」", "“Cheap grain from the torn sacks! The lot by the door is picked clean.”", "「破れた袋の分は安いよ。入口の升のはもう選り分けたよ」"],
       ["空船借来了，两袋粮顺着跳板搬进船舱。", "Two sacks go down the gangplank into the borrowed boat’s hold.", "借りた空船に渡し板を伝って穀物の袋を二つ運び込む。"]
     ],
     recruits: [
@@ -462,7 +462,7 @@
       ["仓门敞开，抵租的胡椒袋挨着墙码好。", "The storeroom opens and sacks of pepper paid in rent line the wall.", "倉の扉が開き、店賃代わりの胡椒の袋が壁際に並ぶ。"],
       ["摊边支起汤锅，第一撮胡椒刚捣碎就呛了鼻。", "A soup pot goes up by the stall. The first pinch of crushed pepper tickles noses.", "屋台に鍋を据え、ひとつまみの胡椒をつぶすと鼻がむずむずする。"],
       ["钱袋往盘里一落，胡椒匣还留在桌子那头。", "A purse lands in the tray. The pepper stays at the far end of the table.", "盆に金袋がどさりと置かれ、胡椒の小箱は卓の向こうに残る。"],
-      ["棚柱沿摊台立起，中间能过一辆大车。", "Posts go up along the stalls, a cartload’s width apart.", "売り台に沿って天幕の支柱を立て、荷車が通れる幅を空ける。"]
+      ["棚柱沿摊台立起，中间能过一辆大车。", "Posts go up along the stalls, leaving room for a cart to pass.", "売り台に沿って天幕の支柱を立て、荷車が通れる幅を空ける。"]
     ],
     scale: [
       ["石匠照着秤座的宽窄，在石板上凿槽。", "A mason cuts a groove to fit the scales.", "石工が秤の台座に合わせて石板に溝を彫る。"],
@@ -543,13 +543,13 @@
       ["伊沃沿岸走了一趟，逐船比对吃水线。", "Ivo walks the quay comparing the ships’ waterlines.", "イーヴォが岸を歩き、一隻ずつ喫水線を見比べる。"]
     ],
     tow: [
-      ["纤夫一齐压低肩膀，两条船并肩起步。", "The haulers lean into the towline and the boats move abreast.", "綱を引く人々が一斉に肩を落とし、二隻が並んで動き出す。"],
+      ["纤夫一齐压低肩膀，两条船并肩起步。", "The haulers lean into the towline and the boats move abreast.", "綱を引く人たちが一斉に前かがみになり、二隻が並んで動き出す。"],
       ["红艇先被拖往上游，蓝艇还拴在岸边。", "The red boat goes upriver under tow, the blue one still moored.", "赤い舟が上流へ引かれ、青い舟は岸につながれたままだ。"],
       ["伊沃把两条船拴牢，坐等水流转向。", "Ivo makes both boats fast and settles in to wait for the current to turn.", "イーヴォは二隻をしっかりつなぎ、流れが変わるのを待つ。"],
       ["岸上挑了块硬地，木匠摆开绞车底架。", "A carpenter lays out the winch frame on firm ground ashore.", "大工が岸の固い地面を選び、巻き上げ機の台枠を置く。"]
     ],
     turnstile: [
-      ["剪刀咔嚓一响，三角票角飘落窗台。", "One snip sends a triangle of ticket fluttering onto the sill.", "はさみが鳴り、切符の三角の切れ端が窓台に舞い落ちる。"],
+      ["咔嚓一声，剪下来的票角打着旋儿飘落在窗台上。", "One snip sends a triangle of ticket fluttering onto the sill.", "はさみが鳴り、切符の三角の切れ端が窓台に舞い落ちる。"],
       ["售票人裁了张长票，拿给姐弟俩比画。", "The clerk cuts a long sample ticket and shows it to the two children.", "切符売りが見本の長い券を切り、姉弟に見せる。"],
       ["侧门向里一推，队尾的人转上了石板路。", "The side gate swings inward and the back of the line turns onto the stone path.", "脇門が内に開き、列の後ろの人たちが石畳へ曲がる。"],
       ["木匠蹲在栅栏前，试拨转门的止逆棘爪。", "A carpenter crouches by the rail to test the turnstile ratchet.", "大工が柵の前にしゃがみ、回転扉の逆止めの爪を指ではじく。"]
@@ -562,9 +562,9 @@
     ],
     volunteers: [
       ["街角亮起一盏提灯，架上还挂着一盏。", "A lantern lights the corner, its mate still on the rack.", "街角に灯がともり、もう一つのランタンは掛けたまま。"],
-      ["志愿者提灯跨进救生艇，船身轻轻一晃。", "The lifeboat rocks as a volunteer steps aboard with a lantern.", "灯りを手に一人が乗り込み、救助艇がかすかに揺れる。"],
-      ["第二班的津贴摆上桌，两盏灯都添了油。", "Pay for the second shift is laid out as both lanterns are filled.", "二番手の手当が机に並び、二つのランタンに油が注がれる。"],
-      ["灯架旁竖起一根长杆，试量望台的高度。", "A volunteer raises a pole by the lantern rack to gauge the lookout height.", "灯り掛けの脇に長い棒を立て、見張り台の高さを測る。"]
+      ["志愿者提灯跨进救生艇，船身轻轻一晃。", "The lifeboat rocks as a volunteer steps aboard with a lantern.", "手伝いの一人が灯りを手に乗り込むと、救命艇がかすかに揺れる。"],
+      ["第二班的津贴摆上桌，两盏灯都添了油。", "Pay for the second shift is laid out as both lanterns are filled.", "二班目の手当が机に並び、二つのランタンに油が注がれる。"],
+      ["志愿者在灯架旁竖起长杆，比量瞭望台该搭多高。", "A volunteer raises a pole by the lantern rack to gauge the lookout height.", "灯り掛けの脇に長い棒を立て、見張り台の高さを測る。"]
     ],
     waste: [
       ["铁筛架到车旁，第一铲炉渣落得哗啦响。", "The first shovelful of slag rattles onto the sieve beside the cart.", "荷車の脇の鉄ぶるいに、最初の一杯がざらりと落ちる。"],
@@ -576,7 +576,7 @@
       ["从井台到船边，架水槽的木撑排成一线。", "Supports for the water trough line the way from well to ship.", "井戸から船べりまで、水路を支える木の台が一列に並ぶ。"],
       ["陶罐先挨上井沿，船上的木桶退到岸边。", "The clay jug takes first place at the well, the ship’s buckets set aside.", "井戸端の先頭は水がめ、船の桶は岸で順番を待つ。"],
       ["井边绞盘吱呀转了一圈，钱盘叮当一响。", "The windlass creaks round and a coin clinks in the tray.", "井戸の巻き上げ機がきしみ、銭皿で硬貨が鳴る。"],
-      ["三只水桶扣紧盖子，一根粗绳捆上了车。", "A stout rope secures three lidded water buckets to the cart.", "蓋をした水桶を三つ、太い縄で荷車にくくりつける。"]
+      ["三只水桶扣好盖，用一根粗绳捆牢在车上。", "A stout rope secures three lidded water buckets to the cart.", "蓋をした水桶を三つ、太い縄で荷車にくくりつける。"]
     ]
   };
   // Classic only. Keep the harbor descriptions and advanced commissions independent.
@@ -591,7 +591,7 @@
       3: ['栈道中央正铺新板，货船得绕到另一头卸货。', 'Crews lay boards down the middle. Cargo boats detour to unload.', '桟橋の中央に板を張る間、荷船は反対側に回って荷を下ろす。']
     },
     tower: {
-      1: ['船梁上架起滑轮。桥面若换了新板，运石车就好走了。', 'The hoist is up. Stone carts would roll better on fresh pier planks.', '船に滑車を据えた。桟橋の板を張り替えれば、石を運ぶ荷車も通りやすい。']
+      1: ['船梁上架起滑轮。栈桥若换新板，运石车就好走了。', 'The hoist is up. Stone carts would roll better on fresh pier planks.', '船に滑車を据えた。桟橋の板を張り替えれば、石を運ぶ荷車も通りやすい。']
     },
     breakwater: {
       1: ['斜撑顶住内堤。若有整船石料，还能垫稳堤脚。', 'Braces hold the inner wall. A boatload of stone would shore up its base.', '内堤に支柱を立てた。船いっぱいの石が届けば、足元も固められる。'],
@@ -601,10 +601,10 @@
       3: ['木箱连夜出仓，巡夜队得分人守着仓门。', 'Crates roll out after dark. The watch must spare a guard for the door.', '夜通し木箱を運び出す。倉の門にも夜回りの人手を割かねば。']
     },
     market: {
-      1: ['一齐换摊，鱼筐堵了路，摊主争起了位置。', 'Baskets clog the aisle as vendors swap stalls and jostle for space.', '一斉に店を入れ替える。魚籠が道をふさぎ、場所の取り合いが始まる。']
+      1: ['一齐换摊时，鱼筐堵住过道，摊主们争起了位置。', 'Baskets clog the aisle as vendors swap stalls and jostle for space.', '一斉に店を入れ替える。魚籠が道をふさぎ、場所の取り合いが始まる。']
     },
     pilot: {
-      3: ['引航灯转向雾里的船，等渡船的人又来催了。', 'The pilot’s lamp turns into the fog. Ferry passengers grumble.', '水先の灯が霧の中の船に向き、渡船を待つ客からまた催促が飛ぶ。']
+      3: ['引航灯转向雾里的船，等渡船的人又来催了。', 'The lamp turns to a ship in the fog. Ferry passengers call out again.', '水先の灯が霧の中の船に向き、渡船を待つ客からまた催促が飛ぶ。']
     }
   };
   function line(id, dir, lang = 'zh', ruleset = 'harbor') {

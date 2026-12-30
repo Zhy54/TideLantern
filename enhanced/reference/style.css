@@ -4,9 +4,11 @@ main{height:100dvh;display:flex;flex-direction:column;position:relative;min-heig
 canvas{display:block;width:100%}
 #sea{flex:1;height:0}
 button,input{font:inherit;color:inherit;padding:.48em .94em;border:1px solid #b79455;border-radius:5px;background:linear-gradient(#ffffff0d,#0001);cursor:pointer}
-button:hover,button:focus-visible,.on{background:#226264!important;color:#fff0bb!important;box-shadow:inset 0 0 0 2px #ffdc9277}
+/* Only menu controls ignore a parked pointer. Table gestures keep their own hover. */
+button:hover:where(:focus,:not([data-menu-keys] :is(.openingMenu *,.openingLanguages *,.openingView,.paper *,dialog *))),
+button:focus-visible,.on{background:#226264!important;color:#fff0bb!important;box-shadow:inset 0 0 0 2px #ffdc9277}
 button:active{transform:translateY(1px)}
-.gold{color:#382712;background:linear-gradient(#ffe6aa,#dcaa54);font-weight:bold;border-color:#ffdc8c;box-shadow:0 2px 4px #22150033}
+.gold{color:#382712;background:linear-gradient(#ffe6aa,#dcaa54);font-weight:var(--weight-name);border-color:#ffdc8c;box-shadow:0 2px 4px #22150033}
 aside,footer,header{background:radial-gradient(ellipse at top,#1a5058,#082635 86%);box-shadow:0 0 18px #092b3e90;z-index:1}
 aside{position:absolute;top:50%;left:12%;transform:translateY(-50%);padding:36px;width:min(370px,75vw);display:grid;justify-items:center;gap:14px;border:5px double #d8b474;border-radius:50% 50% 10px 10px / 100px 100px 10px 10px}
 aside button{width:90%}h1{font-size:clamp(32px,4vw,61px);margin:0 0 12px;text-shadow:0 3px #070f21;text-align:center;line-height:1.1}
@@ -17,24 +19,32 @@ footer{padding:1.2vh 2vw;border-top:4px double #c79e57}
 .slots,.list,.dirs,.backs{display:grid;gap:.45em;grid-template-columns:repeat(6,1fr)}
 .slots button{min-height:clamp(50px,8vh,84px);padding:.2em;position:relative;background:#04202a66;border:1px dashed #a5966b88;color:#b1b998}
 .slots small{position:absolute;left:4px;top:2px;font-size:.7em}
-.slots .active,.slots .pending,.hand{background:linear-gradient(130deg,#fff4ce,#daba80);color:#392912;border:3px double #a77e41;font-weight:bold}
+.slots .active,.slots .pending,.hand{background:linear-gradient(130deg,#fff4ce,#daba80);color:#392912;border:3px double #a77e41;font-weight:var(--weight-control)}
 .slots .pending{background:#b9d7cf}
 nav{margin-top:1vh;min-height:60px;justify-content:space-between}
 nav section{flex:1;text-align:center;color:#e2d8ad}
 nav .gold{font-size:1.27em}
 .dutyReport{text-align:left;line-height:1.45;margin:.35em auto;max-width:44em}
 .dutyReport b{color:#78411d}
-/* Compare the two ways to draw before entering setup. */
-main:has(>.openingMenu){min-height:100dvh}
-.openingMenu{
+/* Language, classic home and mode selection share one harbor backdrop. */
+main:has(>.openingMenu,>.openingLanguages){min-height:100dvh}
+.openingMenu,.openingLanguages{
  width:min(552px,94vw);left:clamp(3vw,8vw,130px);padding:30px 24px 20px;gap:16px;
  grid-template-columns:minmax(0,1fr);border-radius:90px 90px 12px 12px / 50px 50px 12px 12px
 }
+.openingMenu{top:calc((100dvh - var(--viewSpace,0px))/2);max-height:calc(100dvh - var(--viewSpace,0px) - 8px)}
 .openingMenu:not(:has([data-a="play"])){width:min(436px,94vw)}
+.openingClassic,.openingChoices{display:grid;gap:12px;width:100%}
+.openingClassic{max-width:300px;grid-auto-rows:clamp(48px,8dvh,62px)}
+.openingChoices{grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(6px,1.6vw,12px);grid-auto-rows:clamp(62px,10dvh,76px)}
+.openingClassic button,.openingChoices button{
+ width:100%;min-width:0;padding:.25em .15em;font-size:clamp(16px,2.4vw,20px);touch-action:manipulation
+}
+.openingChoices button{white-space:nowrap}
 /* Size the frame before the typeface loads. Both cards share the same text rows. */
 .openingMenu:has([data-a="play"]){
- --titleH:58px;--cardH:246px;--toolH:40px;--versionH:22px;
- max-height:calc(100dvh - 8px);align-items:center;gap:10px;
+ --titleH:58px;--cardH:246px;--toolH:46px;--versionH:22px;
+ align-items:center;gap:10px;
  grid-template-rows:var(--titleH) minmax(0,var(--cardH)) var(--toolH) var(--versionH)
 }
 .openingMenu:has([data-a="play"]) .openingModes{
@@ -47,29 +57,37 @@ main:has(>.openingMenu){min-height:100dvh}
 }
 .openingMenu:has([data-a="play"]) .openingTools{align-self:stretch}
 .openingMenu[hidden]{display:none}
+.openingView,.openingView[data-hotkey]{position:fixed}
 .openingView{
- position:absolute;z-index:2;right:max(14px,env(safe-area-inset-right));bottom:max(14px,env(safe-area-inset-bottom));
- padding:.4em .9em;min-height:40px;min-width:4.5em;font-size:15px;color:#ffedbe;background:#0c3443db;
- border-color:#e4c786b8;border-radius:1.6em;touch-action:manipulation
+ z-index:2;right:max(14px,env(safe-area-inset-right));bottom:max(14px,env(safe-area-inset-bottom));
+ padding:.45em .8em;min-height:44px;min-width:8.5em;font-size:15px;color:#ffedbe;background:#0c3443db;
+ border-color:#e4c786b8;border-radius:.8em;touch-action:manipulation
 }
+.openingView:active{transform:none}
 .openingView:focus-visible{outline:2px solid #ffe3a5;outline-offset:2px}
-@media(max-width:720px) and (max-height:610px){
- .openingView{bottom:max(4px,env(safe-area-inset-bottom));min-height:30px;padding:.22em .65em;font-size:14px}
+@media(max-width:780px){
+ .openingMenu{--viewSpace:calc(48px + max(14px,env(safe-area-inset-bottom)))}
+}
+@media(max-width:780px) and (max-height:610px){
+ .openingMenu{--viewSpace:calc(38px + max(4px,env(safe-area-inset-bottom)))}
+ .openingView{bottom:max(4px,env(safe-area-inset-bottom));min-height:38px;padding:.45em .7em;font-size:14px}
 }
 .openingTitle,.openingModes,.openingTools{display:flex;align-items:center;justify-content:center;gap:12px}
-.openingTitle{flex-wrap:wrap}
-.openingTitle h1{margin:0;font-size:clamp(28px,3.1vw,42px)}
+.openingTitle{max-width:100%;gap:10px}
+.openingTitle h1{margin:0;font-size:clamp(28px,3.1vw,42px);white-space:nowrap}
 .openingModes,.openingTools{width:100%;align-items:stretch}
 .openingMenu button{width:auto;min-width:0}
 .openingChoice{
- flex:1;display:grid;justify-items:center;align-content:start;gap:6px;padding:18px 12px;
- background:linear-gradient(#fff5d7,#f2d59a);color:#392a18;border:4px double #ab8042;border-radius:8px;
- box-shadow:0 3px 7px #03162155;font-size:16px;line-height:1.45
+ flex:1;display:grid;justify-items:center;align-content:start;gap:6px;padding:18px 12px;font-size:16px
 }
-.openingName{font-size:1.3em;line-height:1.4;font-weight:700}
+.openingChoice,.openingClassic button,.openingChoices button{
+ background:linear-gradient(#fff5d7,#f2d59a);color:#392a18;border:4px double #ab8042;border-radius:8px;
+ box-shadow:0 3px 7px #03162155;line-height:1.45
+}
+.openingName{font-size:1.3em;line-height:1.4;font-weight:var(--weight-name)}
 .openingIntro,.openingGoal{line-break:strict}
 .openingIntro>span,.openingGoal>span{display:block}
-.openingGoal{font-weight:400;font-size:max(14px,.94em)}
+.openingGoal{font-weight:var(--weight-text);font-size:max(14px,.94em)}
 .openingHand{display:flex;align-items:center;height:45px;gap:4px;margin-bottom:4px}
 .openingHand i{width:23px;height:36px;border-radius:3px;box-shadow:0 1px 3px #36200866;overflow:hidden}
 .openingHand .card-back{display:block;width:100%;height:100%;pointer-events:none}
@@ -78,16 +96,18 @@ main:has(>.openingMenu){min-height:100dvh}
  position:absolute;left:calc(50% - 10px);width:20px;height:31px;top:2px;transform-origin:center 250%;
  transform:rotate(calc((var(--index) - 4.5)*6deg))
 }
-.openingChoice:focus-visible,.openingTools button:focus-visible{outline:2px solid #ffe3a5;outline-offset:2px}
+.openingMenu button:focus-visible,.openingLanguages button:focus-visible{outline:2px solid #ffe3a5;outline-offset:2px}
+/* The mode buttons touch the edge of their scroll area. */
+.openingModes .openingChoice:focus-visible{outline-offset:-5px}
 .openingTools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
 .openingTools button{font-size:15px;line-height:1.35;padding:.5em .7em;min-height:40px}
 @media(max-width:720px){
- .openingMenu{left:50%;transform:translate(-50%,-50%);padding:24px 14px 16px;gap:12px}
+ .openingMenu,.openingLanguages{left:50%;transform:translate(-50%,-50%);padding:24px 14px 16px;gap:12px}
  .openingMenu:has([data-a="play"]){--titleH:42px;--cardH:232px}
  .openingTitle{gap:8px}
  .openingTitle img{width:42px}
  .openingChoice{font-size:15px;padding:14px 9px}
- .openingTools button{padding:.45em .32em;font-size:14px}
+ .openingTools button{padding-inline:.2em;font-size:14px}
 }
 @media(max-width:499px){
  .openingMenu:has([data-a="play"]){--cardH:382px;gap:8px}
@@ -97,12 +117,21 @@ main:has(>.openingMenu){min-height:100dvh}
  .openingModes{display:grid;grid-template-columns:minmax(0,1fr);grid-auto-rows:1fr;gap:10px}
  .openingChoice{grid-template-columns:32% minmax(0,1fr);justify-items:start;text-align:start;gap:4px 9px;align-content:center}
  .openingHand{grid-row:span 3;align-self:center;justify-self:center;margin:0;transform:scale(.88)}
- .openingTitle:lang(en) img{display:none}
+ .openingMenu .openingTitle:lang(en) img{display:none}
+ .openingMenu:has([data-a="play"]) .openingTitle h1{font-size:clamp(21px,6.5vw,28px)}
+ .openingMenu .openingTitle:lang(en) h1{font-size:clamp(18px,15vw - 30px,28px)}
  .openingTools button:lang(ja){padding-inline:.15em}
+}
+@media(max-width:400px){
+ .openingTitle{gap:5px}
+}
+@media(max-width:360px){
+ .openingTools{grid-template-columns:1.1fr .95fr .95fr;gap:6px}
+ .openingIntro>span,.openingGoal>span{text-wrap:balance}
 }
 @media(max-height:510px){
  .openingMenu:has([data-a="play"]){--titleH:36px;gap:5px}
- .openingMenu{padding:10px 14px;gap:7px;border-radius:12px}
+ .openingMenu,.openingLanguages{padding:10px 14px;gap:7px;border-radius:12px}
  .openingTitle img{width:36px}
  .openingTitle h1{font-size:28px}
  .openingChoice{padding:8px 6px;gap:3px;font-size:15px}
@@ -120,7 +149,7 @@ main:has(>.openingMenu){min-height:100dvh}
  .openingHand{height:32px;transform:scale(.63);margin-inline:-12px}
  .openingName{font-size:18px}
  .openingIntro,.openingGoal{grid-column:1/-1}
- .openingTools button{min-height:34px}
+ .openingTools button{min-height:34px;padding-block:.35em}
 }
 /* Opening sheet. The choices can scroll together while the footer stays reachable. */
 .paper.setup{
@@ -140,9 +169,14 @@ main:has(>.openingMenu){min-height:100dvh}
 .setupField{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:.45em .85em}
 .setupField .row,.setupFoot .row{margin:0;gap:.45em}
 .setupField .row{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);align-items:stretch}
-.setupField button,.setupFoot button,.setupBar button{padding:.4em .66em;line-height:1.4;min-height:2.45em;font-weight:600}
+.setupField button,.setupFoot button,.setupBar button{padding:.4em .66em;line-height:1.4;min-height:2.45em;font-weight:var(--weight-control)}
 .setupField button{padding-inline:.15em;background:linear-gradient(#fffae788,#e7c58952)}
 .setupField button[aria-pressed=true]{border-color:#164c50}
+/* The first row touches the scrollport. Keep the whole ring inside the button. */
+.setupField button:enabled:is(:hover:where(:focus,:not([data-menu-keys] *)),:focus-visible){
+ outline:2px solid #99713e;outline-offset:-2px;
+ &[aria-pressed=true]{outline-color:#ffdc92;outline-offset:-3px}
+}
 .setupField button:disabled{
  opacity:1;cursor:default;background:transparent!important;color:#715c40!important;
  box-shadow:none!important;border-color:#bbaa8a
@@ -174,7 +208,7 @@ main:has(>.openingMenu){min-height:100dvh}
 .setupHint:empty{display:none}
 .setupField:has(#lengthGuide)>strong{display:flex;align-items:center;min-height:2.45em}
 .setupHint p,.setupClassic,.setupLine p,.setupLine>span,.setupPort p{
- font-size:max(15px,.95em);font-weight:400;color:#463725;line-height:1.55;line-break:strict;margin:0
+ font-size:max(15px,.95em);font-weight:var(--weight-text);color:#463725;line-height:1.55;line-break:strict;margin:0
 }
 .setupHint span,.setupClassic span,.setupLine p span,.setupPort p span{display:inline-block;max-width:100%}
 .setupPort{
@@ -212,9 +246,9 @@ main:has(>.openingMenu){min-height:100dvh}
 .setupRules{text-align:start;color:#403322;line-break:strict}
 .setupRules>b{display:block;margin:.4em 0 1em;color:#685336}
 .setupChapter{border-top:1px solid #ae853f80}
-.setupChapter summary,.controls .setupChapter summary{cursor:pointer;padding:.68em .2em;font-size:1.09em;font-weight:700;color:#1b595a;text-decoration:none}
+.setupChapter summary,.controls .setupChapter summary{cursor:pointer;padding:.68em .2em;font-size:1.09em;font-weight:var(--weight-name);color:#1b595a;text-decoration:none}
 .setupChapter h3{font-size:1em;margin:.6em 0 .24em}
-.setupChapter p,.controls .setupChapter p{margin:.1em 0 .65em;line-height:1.65;text-wrap:pretty;font-weight:400;color:#403322}
+.setupChapter p,.controls .setupChapter p{margin:.1em 0 .65em;line-height:1.65;text-wrap:pretty;font-weight:var(--weight-text);color:#403322}
 .setupChapter p span{display:inline-block;max-width:100%}
 .setupRules .setupChapter{margin:.5em 0}
 .setupField:has([data-a="season:3"]):lang(en){grid-template-columns:1fr}
@@ -268,8 +302,32 @@ main:has(>.openingMenu){min-height:100dvh}
  .setupFoot button{font-size:14px;padding-inline:.36em}
 }
 .closingBooks{margin-top:.65em;text-align:left;line-height:1.5}
-.closingBooks summary{cursor:pointer;color:#793a1b;font-weight:700}
+.closingBooks summary{cursor:pointer;color:#793a1b;font-weight:var(--weight-control)}
 .closingBooks .row{justify-content:start;gap:.4em 1em}
+.campaignReview{margin:.8em 0;padding:.65em .8em;border-block:1px solid #bca06e;text-align:left;line-height:1.45}
+.campaignReview h2{margin:0 0 .2em;font-size:1.12em}
+.campaignReview p{margin:.25em 0;font-size:.92em}
+.reviewCounts{font-weight:var(--weight-name)}
+.reviewSeasons,.reviewGoals{margin:0;padding:0;list-style:none}
+.reviewSeasons{display:grid;gap:.45em;margin-top:.55em}
+.reviewSeason{min-width:0;padding:.4em .65em;border:1px solid #c4ad82;border-radius:4px;background:#fff8df66}
+.reviewSeasonHead,.reviewGoals li{display:flex;justify-content:space-between;align-items:baseline;gap:.4em .8em;flex-wrap:wrap}
+.reviewSeasonHead span{font-size:.85em}
+.reviewGoals{font-size:.9em;margin-top:.2em}
+.reviewGoals li{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:.35em}
+.reviewGoals li>span:last-child{white-space:nowrap;text-align:right}
+.reviewGoals small{white-space:nowrap;font-size:.9em}
+.reviewNote{color:#6f583c}
+/* Keep the season ledger compact on wide screens; small screens scroll the full text. */
+@media(min-width:900px){
+ .reviewSeasons:has(> :nth-child(2)){grid-template-columns:repeat(2,minmax(0,1fr))}
+ .reviewSeasons:has(> :nth-child(3)){grid-template-columns:repeat(3,minmax(0,1fr))}
+ .reviewSeasonHead{gap:.15em .5em}
+ .reviewSeasonHead span{width:100%}
+ .reviewGoals li{gap:.2em .35em}
+}
+.paper.end:has(.campaignReview) .sheetBody{scrollbar-width:thin;scrollbar-color:#98723f99 transparent}
+
 .hand{cursor:grab;padding:1em}
 .pile{background:#0b3545 url(art/backs/01-commerce.webp) left center/auto 100% no-repeat;padding:1em 1em 1em 3.5em}
 .row{flex-wrap:wrap;margin:.75em 0}nav .row{margin:0}
@@ -300,7 +358,7 @@ details{margin:1em auto}summary{cursor:pointer}
 
 
 .backs{width:min(100%,88vh);gap:min(1.4vw,1.9vh)}
-.backs button{padding:.25em .1em;border:0;font-weight:bold;box-shadow:0 3px 5px #4934154a}
+.backs button{padding:.25em .1em;border:0;font-weight:var(--weight-control);box-shadow:0 3px 5px #4934154a}
 .backs img{height:min(25vh,22vw);margin-bottom:.25em}
 .commerce{background:#184253;color:#ffdc91}
 .community{background:#27605e;color:#fff5da}
@@ -369,7 +427,7 @@ details{margin:1em auto}summary{cursor:pointer}
 .commissions section{padding:.55em 0;line-height:1.7}
 .commissions small{color:#695439}
 .long[draggable]{cursor:grab;user-select:none}
-.turnHelp{color:#16595a;font-weight:bold}
+.turnHelp{color:#16595a;font-weight:var(--weight-control)}
 .dirs{margin-top:.6em}
 .dragging .shade{opacity:0;pointer-events:none}
 .dragging .slots button:not(.active,.pending,:disabled){border:2px solid #ffda79;color:#ffe9ab;background:#256466}
@@ -382,7 +440,7 @@ main>.commissions{position:absolute;z-index:2;top:16%;left:2vw;max-width:min(490
 .held{position:fixed;z-index:12;pointer-events:none;text-align:center;width:clamp(150px,27vh,235px);padding:10px;font-size:14px;box-shadow:0 18px 36px #03172399}
 .held small{display:block;margin-top:.45em;color:#23525a}
 .held .art{margin:1.1em auto}
-.slots .renewable::after{content:" ↻";font-weight:bold;color:#174b46}
+.slots .renewable::after{content:" ↻";font-weight:var(--weight-control);color:#174b46}
 .slots .renewable{outline:2px solid #92ecdf}
 .dragging .hand.on{opacity:.45}
 
@@ -415,18 +473,23 @@ nav .hand:active{transform:none;box-shadow:inset 0 0 0 2px #ffdf90,inset 0 3px 6
 @media(max-height:650px){.notes{padding:.45em .7em;line-height:1.25}.notes p,.notes .row{margin:.25em 0}.notes .row{gap:.25em}.notes button{padding:.25em .4em}}
 @media(max-width:750px){.stage{left:65%}.notes{width:44%;min-width:0}.harbor{--w:min(24vw,19vh)}}
 
+/* 350 selects Regular for both installed MiSans and the Windows YaHei fallback.
+   The embedded MiSans variable font's exact Regular instance is 330. */
+:root,[lang]{--weight-text:350;--weight-control:380;--weight-name:450;--weight-title:520}
+[data-harbor-fonts="loaded"]{--weight-text:330}
+:lang(ja){--weight-text:400;--weight-control:500;--weight-name:550;--weight-title:600}
 
 /* Local UI fonts, with upright text at every language switch. */
 body,button,input,output,em,i,small,summary{font-family:var(--ui,sans-serif);font-style:normal;font-synthesis:none}
-body{font-size:clamp(15px,1.19vw,19px);font-weight:500;line-height:1.48}
-:lang(ja) body{font-weight:600}
-button,input{font-size:inherit;font-weight:600}
-em{color:#164c52;font-weight:700}
-b,strong,h1,h2{font-weight:700}
+body{font-size:clamp(15px,1.19vw,19px);font-weight:var(--weight-text);line-height:1.48}
+button,input{font-size:inherit;font-weight:var(--weight-control)}
+em{color:#164c52;font-weight:var(--weight-control)}
+b,strong,.handText>span:first-child{font-weight:var(--weight-name)}
+h1,h2,h3{font-weight:var(--weight-title)}
 .notes,.tarot strong,.tarot b{font-family:var(--ui,sans-serif);font-size:clamp(15px,1.12vw,18px)}
 .notes{line-height:1.46;width:clamp(254px,22vw,335px)}
 .notes button{font-size:15px}
-.terms{font-weight:600}.terms span{display:inline-block;margin-right:.3em}
+.terms{font-weight:var(--weight-control)}.terms span{display:inline-block;margin-right:.3em}
 .gain{color:#065544}.loss{color:#8c2d19}
 .gesture{color:#12444c}
 .slots button{font-size:clamp(14px,1.07vw,17px);line-height:1.34}
@@ -434,7 +497,7 @@ small{font-size:14px}
 .date small{font-size:14px}
 .illustration,.fan :is(img,canvas){font-style:normal}
 .deal{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:clamp(10px,3vh,30px);pointer-events:none}
-.pickGuide{position:absolute;left:68%;top:73%;transform:translate(-50%,-50%);width:max-content;max-width:60%;background:#082c39ed;border:1px solid #c39f5c;border-radius:9px;text-align:center;color:#fff3d4;font-weight:600;box-shadow:0 4px 14px #00222d38;padding:.55em 1.1em;line-height:1.4}
+.pickGuide{position:absolute;left:68%;top:73%;transform:translate(-50%,-50%);width:max-content;max-width:60%;background:#082c39ed;border:1px solid #c39f5c;border-radius:9px;text-align:center;color:#fff3d4;font-weight:var(--weight-control);box-shadow:0 4px 14px #00222d38;padding:.55em 1.1em;line-height:1.4}
 .drawInfo b{color:#ffdc8a}
 .drawActions{display:flex;align-items:center;justify-content:center;gap:.6em;margin-top:.42em;pointer-events:auto}
 .drawActions button{padding:.35em .75em}
@@ -450,13 +513,12 @@ small{font-size:14px}
 .tucked:not([inert]){pointer-events:auto}
 .tucked:not([inert]) button:disabled{filter:grayscale(.8) brightness(.72)}
 .dragging .tucked{pointer-events:none}
-.labLink{color:#164d52;font-weight:700;text-underline-offset:.22em}
+.labLink{color:#164d52;font-weight:var(--weight-control);text-underline-offset:.22em}
 @media(max-height:690px){.deal{gap:1vh}.fan{margin:1em auto 1.65em}.drawInfo,.drawActions{font-size:15px;padding:.3em .65em}.notes{font-size:14px}.stage{left:43%}}
 @media(max-width:1050px){.stage{left:46%}.notes{width:250px}.slots button{font-size:14px}.hand{font-size:14px}.notes button{font-size:14px}}
 @media(max-width:800px){.stage{left:59%}.notes{width:41%}.drawActions{flex-wrap:wrap}.deal{gap:4px}}
 
 body{font-size:clamp(16px,1.18vw,19px);line-height:1.55}
-button,.terms,.notes button{font-weight:700}
 .notes,.notes button{font-size:16px}
 .notes{width:min(32vw,345px);line-height:1.42}
 .notes :is(p,.policy,.terms>div:first-of-type,.seasonNotice){line-height:var(--note-leading,1.45)}
@@ -516,7 +578,7 @@ button,.terms,.notes button{font-weight:700}
 .token{--w:clamp(29px,4.6vh,45px)}
 .fan button{touch-action:none;user-select:none;cursor:grab}
 .fan .pulling{z-index:5!important;cursor:grabbing;transition:none}
-.intent{position:fixed;z-index:9;left:50%;top:12%;transform:translateX(-50%);padding:.55em 1.3em;background:#082b38;color:#ffe8af;border:2px solid #dcb66a;border-radius:9px;pointer-events:none;font-weight:bold}
+.intent{position:fixed;z-index:9;left:50%;top:12%;transform:translateX(-50%);padding:.55em 1.3em;background:#082b38;color:#ffe8af;border:2px solid #dcb66a;border-radius:9px;pointer-events:none;font-weight:var(--weight-control)}
 @container (max-height:420px){.stage{left:51%}.stage .tarot{--w:min(22vw,51cqh)}.tarot strong,.tarot .caption{font-size:14px}.tarot .caption{top:83%}}
 @container (max-width:890px){.stage{left:57%}}
 @container (max-width:700px){.stage{left:71%}}
@@ -626,7 +688,7 @@ nav .rack{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.5em;mi
 .handHint{grid-column:1/-1}
 /* While a back is available, the third hand seat is still empty. */
 .rack:has(.lookHint){position:relative}
-.rack .lookHint{position:absolute;right:0;top:50%;transform:translateY(-50%);width:32%;padding:.55em .25em;background:#185055;color:#fff1c6;border-radius:5px;font-weight:700;pointer-events:none}
+.rack .lookHint{position:absolute;right:0;top:50%;transform:translateY(-50%);width:32%;padding:.55em .25em;background:#185055;color:#fff1c6;border-radius:5px;font-weight:var(--weight-control);pointer-events:none}
 .rack:has(.handHint) .lookHint{width:100%}
 .rack:has(.lookHint) .handHint{visibility:hidden}
 .rack .hand{display:flex;align-items:center;justify-content:center;padding:3px;gap:.35em;min-width:0}
@@ -658,6 +720,25 @@ nav .rack{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.5em;mi
 }
 
 .settings label{display:flex;align-items:center;gap:.45em}
+.settings>small{display:block;margin-bottom:.75em}
+.settings [data-a="back"]{min-width:5.5em}
+@media(max-width:850px){
+ /* Compact buttons have less room beside the text for a corner key. */
+ .settings>.row button{min-height:3em}
+}
+.settings .playbackPrefs{width:min(100%,26em);margin-inline:auto;container-type:inline-size}
+.playbackPrefs>.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin:0}
+.playbackPrefs>.row:last-child{grid-template-columns:repeat(4,minmax(0,1fr))}
+.playbackPrefs button{padding:.38em .55em;min-height:2.6em;line-height:1.35;text-wrap:balance}
+.playbackPrefs [data-a="quickPlay"]{grid-column:1/-1;word-break:keep-all;overflow-wrap:anywhere}
+@container (max-width:25em){
+ .playbackPrefs [data-a="quickPlay"]{min-height:3.65em}
+}
+@container (max-width:21em){
+ .playbackPrefs>.row:first-child button{min-height:3.65em;padding-inline:.35em}
+ .playbackPrefs>.row:last-child button{padding-inline:.15em}
+ .playbackPrefs>.row:last-child button::before{left:2px}
+}
 #volume{padding:0;width:110px;accent-color:#126165}
 @container (max-height:360px){
  .pickGuide{padding:.3em .7em;line-height:1.28}
@@ -724,10 +805,14 @@ nav .rack{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.5em;mi
  padding:.38em .8em;min-height:42px;min-width:0;white-space:nowrap
 }
 .paper.route .targetTrio:only-child{max-width:27em}
-.paper.route .priorities button:not(.on):is(:hover,:focus-visible),.paper.deck .list button:not(.on):is(:hover,:focus-visible){
+/* Keep the filled choice visible. Only the keyboard target gets the outer ring. */
+.paper .row:has(.on) button:not(.on,:disabled):is(:hover:where(:focus,:not([data-menu-keys] *)),:focus-visible),
+.paper summary:is(:hover:where(:focus,:not([data-menu-keys] *)),:focus-visible),
+.paper.route .priorities button:not(.on):is(:hover:where(:focus,:not([data-menu-keys] *)),:focus-visible),
+.paper.deck .list button:not(.on):is(:hover:where(:focus,:not([data-menu-keys] *)),:focus-visible){
  background:#fff4d6!important;color:#173f43!important;box-shadow:inset 0 0 0 1px #99713e
 }
-.paper.route .priorities button:focus-visible,.paper.deck .list button:focus-visible{
+:where(.paper) :where(button,summary,a[href]):focus-visible{
  outline:2px solid #17677a;outline-offset:1px
 }
 .paper:is(.route,.register,.deck){
@@ -765,7 +850,7 @@ nav .rack{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.5em;mi
 .paper.route .planChoices :is(h2,.row){margin:.4em auto}
 .paper.route .planChoices .priorities h2{font-size:1.15em}
 .paper.route .planChoices .signature{margin-top:.75em;border-top:1px solid #a68c60;padding-top:.45em}
-.paper.route .planChoices .signature label{text-align:start;font-weight:600}
+.paper.route .planChoices .signature label{text-align:start;font-weight:var(--weight-control)}
 .paper.route .planChoices .signature input{width:min(13em,100%)}
 .paper:is(.route,.deck) .planHint{
  background:#fffae583;color:#25434a;border:1px solid #af9457a3;border-radius:6px;
@@ -784,7 +869,12 @@ nav .rack{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.5em;mi
 .paper.deck h3{margin:.75em 0 .45em}
 .paper.deck :is(.deckHeading,.reserveHeading){margin:.4em 0}
 .paper.deck .deckHeading+.list{margin-block:.45em}
-/* The two classic lists share a cell size, including the swap label. */
+/* Fixed opening pool: no cell moves when a card is selected. */
+.paper.deck .openingGrid{grid-template-columns:repeat(5,minmax(0,1fr))}
+/* A stable key index is distinct from selection and swap state. */
+.paper.deck .sheetBody .openingGrid button{position:relative;padding-inline:.3em}
+@media(max-width:759px){.paper.deck .openingGrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:480px){.paper.deck .openingGrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .paper.deck .sheetBody{
  scrollbar-gutter:stable;scrollbar-width:thin;scrollbar-color:#98723f99 transparent
 }
@@ -860,7 +950,7 @@ header button{padding:.42em .72em}
 .meters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));font-size:clamp(15px,1.13vw,19px);font-variant-numeric:tabular-nums}
 .metricPair{border-inline-start:1px solid #dfc68566;padding-inline:clamp(7px,1.65vw,38px);line-height:1.35}
 .metricPair:last-child{border-inline-end:1px solid #dfc68566}
-.metricPair div{display:flex;align-items:baseline;justify-content:space-between;gap:0 .45em;flex-wrap:wrap;font-weight:600}
+.metricPair div{display:flex;align-items:baseline;justify-content:space-between;gap:0 .45em;flex-wrap:wrap;font-weight:var(--weight-control)}
 .metricPair span:last-child{margin-inline-start:auto;overflow-wrap:anywhere}
 .metricPair strong{font-size:1.26em}
 @media(max-width:940px){.metricPair{padding-inline:7px}.date{max-width:18vw}}
@@ -874,7 +964,7 @@ aside h1{font-size:clamp(32px,4vw,47px)}
 .credits{overflow:auto;text-align:start;padding:.4em .8em;line-height:1.65}
 .about button{flex-shrink:0}
 
-.renewCost{position:fixed;top:10px;left:50%;transform:translateX(-50%);z-index:9;pointer-events:none;padding:.5em .9em;border:1px solid #deb760;border-radius:6px;background:#0b3841;color:#fff2ce;font-weight:700}
+.renewCost{position:fixed;top:10px;left:50%;transform:translateX(-50%);z-index:9;pointer-events:none;padding:.5em .9em;border:1px solid #deb760;border-radius:6px;background:#0b3841;color:#fff2ce;font-weight:var(--weight-control)}
 .notes button[data-a="renew"]{white-space:normal;max-width:100%;overflow-wrap:anywhere}
 
 @media(min-width:901px){.harbor .projectNotes{width:min(40vw,480px)}}
@@ -886,13 +976,13 @@ aside h1{font-size:clamp(32px,4vw,47px)}
 .noteBody{overflow:auto;overscroll-behavior:contain;scrollbar-color:#ac8340 #f8ebc9;scrollbar-width:thin}
 .noteBody .terms{margin:0;padding:.18em 0;border:none;font-weight:inherit}
 /* Keep the ledger rows distinct from the project's date and season text. */
-.noteBody .terms>div:not(:first-of-type){font-weight:700}
+.noteBody .terms>div:not(:first-of-type){font-weight:var(--weight-control)}
 .noteBody p{margin:.2em 0}
 .harbor:has(.fan) .noteBody{display:grid;grid-template-columns:1fr 1fr;column-gap:1em;align-items:start}
 .harbor:has(.fan) .noteBody .decision{grid-row:1;grid-column:1}
 .harbor:has(.fan) .projectNotes .terms{grid-row:1/3}
 .harbor .notes .row{margin:.18em 0 0;justify-content:flex-end;border-top:1px solid #ad864c66;padding-top:.2em;padding-left:1.2em}
-.moreNotes{display:none;position:absolute;left:9px;bottom:7px;font-weight:700;color:#15444b;pointer-events:none}
+.moreNotes{display:none;position:absolute;left:9px;bottom:7px;font-weight:var(--weight-control);color:#15444b;pointer-events:none}
 .more .moreNotes{display:block}
 @media(max-width:1320px){
  .harbor .notes .row button{font-size:14px;padding:.25em .31em}
@@ -909,10 +999,10 @@ aside h1{font-size:clamp(32px,4vw,47px)}
 .notes .terms .seasonNotice{display:block;margin:.3em 0}
 
 .controls{margin:.7em auto;color:#173d47}
-.controls summary{font-weight:700;cursor:pointer;text-decoration:underline;text-underline-offset:.25em}
+.controls summary{font-weight:var(--weight-control);cursor:pointer;text-decoration:underline;text-underline-offset:.25em}
 .controls p{text-align:start;line-height:1.55;margin:.45em .2em}
-.notes .terms strong:has(.actionName){font-weight:500}
-.notes .actionName{color:#483184;font-weight:800;font-size:1.13em;line-height:1.24}
+.notes .terms strong:has(.actionName){font-weight:var(--weight-control)}
+.notes .actionName{color:#483184;font-weight:var(--weight-name);font-size:1.13em;line-height:1.24}
 .choiceNotes{width:min(40vw,435px)}
 .choiceNotes .gesture{color:#184258;line-height:1.45;min-height:3.35em}
 .choiceNotes .gesture:empty{display:none}
@@ -949,7 +1039,7 @@ aside h1{font-size:clamp(32px,4vw,47px)}
 /* The two labels occupy one grid cell so the switch never moves. */
 header:has(.portSwitch){grid-template-columns:auto minmax(0,1fr) auto auto}
 .portSwitch{display:grid;place-items:center;white-space:nowrap;padding-inline:.55em;line-height:1.4;min-height:40px;
- background:#154751;color:#ffe3a1;font-weight:600}
+ background:#154751;color:#ffe3a1;font-weight:var(--weight-control)}
 .portSwitch span{grid-area:1/1}
 .portSwitch:active{transform:none}
 .portSwitch span+span,.watchingPort .portSwitch span:first-child{visibility:hidden}
@@ -963,6 +1053,11 @@ header:has(.portSwitch){grid-template-columns:auto minmax(0,1fr) auto auto}
 .watchingPort>:not(main),.watchingPort>:not(main) *{visibility:hidden!important}
 .watchingPort .harbor #sea,.watchingPort .portSwitch{visibility:visible}
 .watchingPort .harbor #sea{position:fixed;inset:0;width:100%;height:100dvh;pointer-events:none}
+/* Keep the entire switch (including its visible child label and key badge) out of the image. */
+html:has(.watchingPort,.openingMenu[hidden]){overflow:hidden}
+body:has(.openingMenu[hidden])>output{visibility:hidden}
+body.portIdle :is(.openingView,.portSwitch){opacity:0;pointer-events:none}
+html:has(>body.portIdle),body.portIdle,body.portIdle *{cursor:none!important}
 
 /* Planning only. The short board keeps all twelve targets in reach without
    borrowing height from settlement, menus or the full-screen harbor. */
@@ -1085,7 +1180,7 @@ main:has(.portSwitch) footer nav>.row:has([data-a="end"]){
   cursor:not-allowed;background:#102e39!important;color:#a6b8b9!important;border-color:#506b70;
   opacity:1;box-shadow:none;transform:none
  }
- &>[data-a="end"]{font-weight:600}
+ &>[data-a="end"]{font-weight:var(--weight-name)}
  &:has(#dutyCount){position:relative;padding-bottom:22px}
 }
 main.awaitingHand .portSwitch{visibility:hidden}
@@ -1150,11 +1245,33 @@ main:has(.portSwitch) .slots button:has(.token) small{
 @media(max-width:430px){
  main:has(.portSwitch) .date:lang(en) small{display:block;margin-left:0}
 }
-@media(max-width:379px){
+@media(max-width:319px),(max-width:379px) and (orientation:landscape){
  main:has(.portSwitch) header:lang(en):has(.languageTools){
   grid-template-columns:minmax(0,1fr) auto;
   .date{grid-row:1/3;align-self:stretch}
   .meters{grid-row:3}
+ }
+}
+/* Keep the day controls in reach. The deal still scrolls the document to nav. */
+@media(orientation:portrait) and (max-width:579px){
+ html:has(.portSwitch){
+  --day-bar:calc(68px + env(safe-area-inset-bottom));
+  scroll-padding-bottom:var(--day-bar)
+ }
+ main:has(.portSwitch){
+  &:has(.fan){--room:clamp(455px,100dvh - var(--day-bar) - 112px,462px + min(24vw,116px))}
+  .notes .turns button{min-width:clamp(40px,11vw,44px);min-height:42px}
+  .harbor .notes:not(.projectNotes) .row{flex-wrap:nowrap}
+  .harbor .notes .row button{min-height:34px;min-width:0;overflow-wrap:anywhere;text-wrap:balance}
+  .harbor .projectNotes .row:has([data-a="renew"]){display:grid;grid-template-columns:minmax(0,1fr) auto;justify-items:end}
+  .harbor .projectNotes.more:lang(zh) .moreNotes{font-size:0}
+  footer nav{padding-bottom:var(--day-bar)}
+  footer nav>.row:has([data-a="end"]):has(#dutyCount){
+   position:fixed;inset:auto 0 0;min-height:var(--day-bar);width:100%;background:#092c39;
+   padding:3px max(5px,(100% - 390px)/2) calc(2px + env(safe-area-inset-bottom));row-gap:2px;
+   &>button{min-height:42px}
+   #dutyCount{position:static;transform:none;grid-area:2/1/3/-1;min-height:1.3em}
+  }
  }
 }
 @media(min-width:851px) and (max-width:1000px) and (height>610px){
@@ -1182,4 +1299,80 @@ main.delegating .slots button:has(.token) small{
  @media(max-width:899px){
   main:is(:has(.portSwitch),.delegating) .slots:lang(ja) button:has(.token){padding-inline:0}
  }
+}
+
+/* One quiet key in the control's lower left. Keep button sizes stable when
+   a native panel takes the keyboard, and keep key names out of accessible text. */
+:where(button,a[href],summary,.fieldKey){position:relative}
+:is([data-hotkey],[data-fast-key],[data-field-key])::before{
+ position:absolute;inset:auto auto 1px 4px;pointer-events:none;
+ font:var(--weight-name) clamp(11px,.72em,13px)/1 var(--ui,sans-serif);
+ letter-spacing:0;white-space:nowrap;text-decoration:none;opacity:.76
+}
+[data-hotkey]::before{content:attr(data-hotkey) / ""}
+[data-fast-key]::before{content:attr(data-fast-key) / ""}
+[data-field-key]::before{content:attr(data-field-key) / ""}
+body:has(.fastLocator[open]) :is([data-hotkey],[data-fast-key],[data-field-key])::before{visibility:hidden}
+/* The key sits outside the text flow. Split the same space above and below the label. */
+main :is(.paper,.drawActions,.playing,.dutyControls,.openLetter) button:not(.languagePick),
+main header button:not(.languagePick),main .harbor .notes>.row button,
+main:has(.portSwitch) footer nav>.row:has([data-a="end"])>button{
+ padding-block:calc((max(2px,.13em) + max(13px,.76em))/2)
+}
+main .deskLetter{padding-bottom:max(14px,.84em)}
+main .openingView::before{left:10px;bottom:2px}
+main :is(summary,a[href]),main .controls .setupChapter summary{padding-inline-start:2.3em}
+main summary::before,main a[href]::before{left:1px;bottom:.28em}
+main .controls>summary{width:fit-content;max-width:100%;margin-inline:auto;padding:.2em 1em;list-style-position:inside}
+main .controls>summary::before{left:1px;bottom:1px}
+main a[href]{display:inline-block;max-width:100%}
+main .fieldKey{display:inline-flex;min-width:0;max-width:100%;vertical-align:middle}
+main .fieldKey :is(input,textarea,select){max-width:100%;padding-inline-start:1.16em}
+main .fieldKey::before{bottom:3px}
+main .fieldKey:has([type=range]){padding-left:1em}
+main .fieldKey input[type=range]{padding-left:0}
+main .setupFoot .fieldKey{width:11em;max-width:56vw}
+main .setupFoot .fieldKey input{width:100%}
+main .setupFoot .fieldKey,.signature .fieldKey{grid-column:1/-1}
+main .rack .hand[data-hotkey]{padding-inline-start:13px}
+main .slots button[data-hotkey]::before{left:4px;bottom:2px;font-size:12px}
+main:has(.portSwitch) .slots button:has(.token)[data-hotkey]{padding-inline-start:15px}
+main .turns button[data-hotkey]::before{font-size:13px;left:2px;bottom:1px}
+main .harbor .pickGuide{padding-bottom:15px}
+main .harbor .pickGuide::before{left:7px;bottom:2px}
+/* Each key follows the exposed lower edge of its back without obscuring the art. */
+main .fan button[data-fast-key]::before{
+ left:1px;bottom:0;transform:translateY(calc(100% + 2px));font-size:11px;
+ color:#ffedbe;text-shadow:0 1px 2px #081e26,0 0 3px #081e26;opacity:1
+}
+@media(max-width:780px),(max-width:899px) and (max-height:610px){
+ main:has(.portSwitch) header button:not(.languagePick),
+ main:has(.portSwitch) .harbor :is(.notes>.row,.drawActions) button{padding-block:6.5px}
+ main:has(.portSwitch) nav .rack .hand[data-hotkey]{padding-inline-start:12px}
+ main:has(.portSwitch) .slots button[data-hotkey]::before{left:2px;bottom:1px;font-size:11px}
+ main:has(.portSwitch) .slots button:has(.token)[data-hotkey]{padding-inline-start:11px}
+}
+@media(max-width:579px){
+ main .setupFoot .fieldKey{flex:1;max-width:12em}
+ main:has(.portSwitch) .slots button:has(.token)[data-hotkey]{padding:1px 2px 12px}
+ main:has(.portSwitch) nav .rack .hand[data-hotkey]{padding:2px 2px 12px}
+}
+.fastLocator{width:min(880px,94vw);max-height:90dvh;padding:12px 16px;background:#fff2d0;color:#173e42;border:3px double #b79455;border-radius:7px;box-shadow:0 6px 25px #0007;text-align:left;line-height:1.3}
+.fastLocator::backdrop{background:#07232b70}
+.fastLocator[open]{display:grid;grid-template-rows:auto minmax(0,1fr)}
+.fastLocator>div:focus{outline:none}
+.fastLocator small{display:block;margin:.35em 0}
+.fastLocator ol{
+ list-style:none;margin:.3em 0 0;padding:0;overflow:auto;overscroll-behavior:contain;
+ display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14em),1fr));gap:3px 9px;align-content:start
+}
+.fastLocator button{
+ display:flex;align-items:baseline;gap:.42em;text-align:left;width:100%;min-height:2.25em;
+ padding:.28em .12em;background:none;border:0;font:inherit;line-height:1.3
+}
+.fastLocator kbd{flex:none;min-width:1.55em;text-align:center;font:inherit}
+.fastLocator li span{min-width:0;overflow-wrap:anywhere;font-size:.9em}
+@media(max-width:480px),(max-height:440px){
+ .fastLocator{padding:7px 9px;max-height:94dvh;font-size:15px}
+ .fastLocator ol{gap:1px}
 }

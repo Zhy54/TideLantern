@@ -24,21 +24,59 @@ html:not(.programArt) .window:has(> :is(img,canvas).illustration)::after {
   pointer-events: none;
 }
 
-/* Stationary direction controls. Only the middle grid row scrolls.
-   Preserve the dedicated portrait and short landscape bays. */
+/* Keep the four choices and the action row in view while the notes scroll. */
 .harbor .notes:has(.turns) .noteHead {
-  flex-wrap: nowrap;
-  align-items: flex-start;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 4px;
 }
 .harbor .notes:has(.turns) .noteHead b {
-  align-self: center;
-  min-width: 0;
   overflow-wrap: anywhere;
 }
+.harbor .turns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
+}
+.harbor .notes .noteHead .turns button {
+  padding: .18em .35em .18em 1.45em;
+  text-align: start;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+.harbor .turns button span { margin-right: .3em }
 .harbor .turns button:active { transform: none }
 @media (min-width: 781px), (min-width: 580px) and (max-height: 610px) {
-  .harbor:not(:has(.fan)) .notes:has(.turns) { height: min(96%, 21em) }
+  .harbor:not(:has(.fan)) .notes:has(.turns) { height: min(96%, 25em) }
 }
 @media (min-width: 900px), (min-width: 781px) and (height > 610px) {
+  /* When the hand and day actions wrap, let the page scroll instead of
+     collapsing the note body between the choices and the action row. */
+  .harbor:has(.turns) { min-height: 240px }
+  .harbor:has(.fan):has(.turns) { min-height: 336px }
   .harbor:has(.fan) .notes:has(.turns) { height: 51% }
+  @container (max-height: 360px) {
+    .harbor:has(.fan) .notes:has(.turns) { height: 55%; max-height: none }
+  }
+}
+@media (min-width: 900px) {
+  .harbor:has(.fan) .notes:has(.turns) .noteHead {
+    grid-template-columns: fit-content(8em) minmax(0, 1fr);
+    gap: .65em;
+  }
+}
+@media (max-width: 579px), (max-width: 780px) and (height > 610px) {
+  main:has(.portSwitch) .harbor:has(.turns) {
+    --read: clamp(206px, 100cqh - var(--fan-room) - 238px, 270px);
+  }
+}
+/* The taller panel leaves less room between the fan and the choices.
+   Keep both labels clear of the square and its corners, even after a turn. */
+@media (max-width: 579px) {
+  .harbor:has(.fan):has(.turns) .stage .reading {
+    :is(strong, .caption) { max-width: max(95%, 10em); padding-inline: .2em }
+    strong { top: auto; bottom: calc(50% + .4 * var(--w)) }
+    .caption { top: calc(50% + .4 * var(--w)); bottom: auto }
+  }
 }

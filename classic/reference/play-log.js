@@ -33,11 +33,11 @@ function opening(c){
     deck:c.deck??D.ROUTES[route].deck});
 }
 const maxBytes=4*1024*1024;
-const formatVersion=2,rulesVersion='1.4-beta.5';
+const formatVersion=2;
 function header(kind,ruleset){
   const {machineVersion,edition}=build;
   return {kind,formatVersion,machineVersion,edition,buildId:machineVersion+'-'+edition,
-    rulesetVersion:ruleset+'-'+rulesVersion};
+    rulesetVersion:ruleset+'-'+machineVersion};
 }
 function operation(op){
   const out=select(op,['type','card','index','newCard','oldCard','choiceId']);
@@ -45,7 +45,16 @@ function operation(op){
   if(op.actions)out.actions=op.actions.map(a=>select(a,['type','card','slot','dir']));
   return out;
 }
-function create(initial,ops,receipts=[],lang='zh'){
+// Optional human-readable ending. It is corroborating evidence only: the
+// reader reconstructs it from confirmed operations, just like day receipts.
+function finalSummary(state,ops){
+  if(state?.phase!=='end'||!state.result)return null;
+  const {season,day,mode,values,goals,result}=state;
+  const last=ops.at(-1)?.type,entry=last==='supply'?state.replacements.at(-1):null;
+  return {season,day,mode,values,goals,result,
+    ...(entry?{supply:select(entry,['story','choiceId','reward','newCard','oldCard'])}:{})};
+}
+function create(initial,ops,receipts=[],lang='zh',finalState){
   const l=Math.max(0,['zh','en','ja'].indexOf(lang)),label=k=>labels[k][l];
   let previous=[],exploring=false,interacted=false,draws=[];
   function day(op,receipt){
@@ -143,7 +152,8 @@ function create(initial,ops,receipts=[],lang='zh'){
     return op;
   });
   const first=opening(initial);
-  return R.clone({...header('replay',first.ruleset),language:lang,config:first,operations});
+  const final=finalSummary(finalState,operations);
+  return R.clone({...header('replay',first.ruleset),language:lang,config:first,operations,...(final?{final}:{})});
 }
 function filename(kind,s,date=new Date()){
   const stamp=date.toISOString().replace(/[-:.]/g,'');
@@ -175,12 +185,20 @@ function actions(list){
   });
 }
 const route=r=>r==='service'||r==='trade';
+function withinOpeningSwaps(c){
+  if(c.ruleset!=='standard')return true;
+  const original=new Set(R.classicOpening(c.seed));
+  return c.deck.filter(id=>!original.has(id)).length<=3;
+}
 function validOpening(c){
   return shape(c,['seed','ruleset','difficulty','season','campaign','route','targets','deck'])&&short(c.seed)&&
     (c.ruleset==='standard'||c.ruleset==='harbor'&&build.edition==='full')&&
     ['easy','medium','hard'].includes(c.difficulty)&&route(c.route)&&typeof c.campaign==='boolean'&&
     index(c.season,R.isHarbor(c)?4:3)&&R.validTargets(c.targets)&&
-    R.validDeck(c.deck,R.isHarbor(c))&&c.deck.every(id=>short(id));
+    R.validDeck(c.deck,R.isHarbor(c))&&c.deck.every(id=>short(id))&&
+    // This is the first opening of a user file, not a later inherited deck.
+    // Independent later-season starts still use the same three-swap picker.
+    withinOpeningSwaps(c);
 }
 function validOperation(o,harbor){
   if(!object(o))return false;
@@ -209,7 +227,8 @@ function replay(file){
     const {config:c,operations:ops,language}=file;
     const expected=header('replay',c?.ruleset);
     if(!same(expected,select(file,Object.keys(expected))))return {ok:false,code:'VERSION'};
-    if(!shape(file,[...Object.keys(expected),'config','operations','language'])||!validOpening(c)||
+    if(!shape(file,[...Object.keys(expected),'config','operations','language'],['final'])||!validOpening(c)||
+       (Object.hasOwn(file,'final')&&!object(file.final))||
        !['zh','en','ja'].includes(language)||!Array.isArray(ops)||ops.length>2048||
        JSON.stringify(file).length>maxBytes||!ops.every(o=>validOperation(o,R.isHarbor(c))))return {ok:false,code:'FORMAT'};
     let state=R.newGame(c),days=0;
@@ -221,7 +240,9 @@ function replay(file){
       if(!result.ok)return {ok:false,code:'OPERATION',index:i};
       receipts.push(receipt(state,result));inputs.push(op);state=result.state;
     }
-    if(!same(create(c,inputs,receipts,language),file))return {ok:false,code:'MISMATCH'};
+    // Old format-2 files lack a final summary; verify both shapes exactly.
+    const final=Object.hasOwn(file,'final')?state:undefined;
+    if(!same(create(c,inputs,receipts,language,final),file))return {ok:false,code:'MISMATCH'};
     return {ok:true,state,initial:R.clone(c),ops:inputs,receipts};
   }catch{return {ok:false,code:'FORMAT'};}
 }

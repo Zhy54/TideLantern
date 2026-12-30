@@ -4,7 +4,8 @@ const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('n
 const R=require('../reference/rules'),S=require('./strategies');
 const entry=fs.readFileSync(path.join(__dirname,'../index.html'),'utf8');
 assert.match(entry,/href="reference\/index\.html"/);
-assert.match(entry,/location\.replace\(['"]reference\/index\.html['"]\)/);
+assert.match(entry,/const target=['"]reference\/index\.html['"];/);
+assert.match(entry,/location\.replace\(target\)/);
 const read=file=>fs.readFileSync(path.join(__dirname,'../reference',file),'utf8');
 const scripts=Array.from(read('index.html').matchAll(/<script src="([^"]+)"/g),m=>new vm.Script(read(m[1]),{filename:m[1]}));
 const build=require('../reference/harbor-build.js');
@@ -13,7 +14,16 @@ assert.deepEqual([edition,build.mode,build.language,build.tools],['quote','stand
 function boot(storage=new Map()){
  const localStorage={getItem:k=>storage.get(k)??null,setItem:(k,v)=>storage.set(k,String(v)),removeItem:k=>storage.delete(k)};
  const listeners=new Map(),classes=new Set();
- let body,markup='',gesture,terms,decision,notes;
+ let body,markup='',gesture,terms,decision,notes,letter;
+ const signature={value:'海羽'},greeting={textContent:''};
+ function element(tag){
+  const el={dataset:{},matches:q=>q===tag,setAttribute(){},add(){},remove(){},addEventListener(){}};
+  if(tag==='dialog')Object.assign(el,{
+   open:false,showModal(){this.open=true},close(){this.open=false;letter=null},
+   querySelector:q=>q==='.letterBody'?{focus(){}}:null,querySelectorAll:()=>[]
+  });
+  return el;
+ }
  function findClass(name){
   const tags=markup.matchAll(/<([a-z][\w-]*)\b[^>]*?\sclass\s*=\s*(["'])(.*?)\2[^>]*>/gi);
   for(const tag of tags)if(tag[3].split(/\s+/).includes(name))return tag;
@@ -35,6 +45,7 @@ function boot(storage=new Map()){
   return node;
  }
  const root={
+  matches:q=>q==='main',
   get innerHTML(){return markup},
   set innerHTML(value){
    markup=value;gesture=undefined;
@@ -61,11 +72,17 @@ function boot(storage=new Map()){
     if(force)classes.add(name);else classes.delete(name);
     return classes.has(name);
    }
-  },append(){},
+  },append(el){if(el.className==='paper portLetter')letter=el},
   addEventListener(type,fn){listeners.set(type,fn)},
-  querySelectorAll:q=>q==='.slots button'?Array.from({length:12},()=>({animate(){},classList:{add(){}},querySelector:()=>({})})):[],
+  querySelectorAll(q){
+   if(q==='.slots button')return Array.from({length:12},()=>({animate(){},classList:{add(){}},querySelector:()=>({})}));
+   if(q.startsWith('[data-a="'))return [this.querySelector(q)].filter(Boolean);
+   return [];
+  },
   querySelector(selector){
-   if(selector==='.paper.deck .sheetBody')return {querySelector:()=>({nextElementSibling:{querySelector:()=>null,firstElementChild:null}})};
+   if(selector==='dialog.portLetter'||selector==='dialog[open]')return letter?.open?letter:null;
+   if(selector==='#letterName'&&letter?.innerHTML.includes('id="letterName"'))return signature;
+   if(selector==='.portLetter [role="status"]'&&letter?.innerHTML.includes('role="status"'))return greeting;
    if(selector==='nav'&&markup.includes('<nav'))return {scrollIntoView({block,behavior}){
     assert.equal(block,'nearest');assert.equal(behavior,'instant');
    }};
@@ -78,7 +95,7 @@ function boot(storage=new Map()){
    if(key){
     const tag=this.innerHTML.split('data-a="'+key+'"')[1]?.split('>')[0];
     if(tag===undefined)return null;
-    return {animate(){},dataset:{a:key},disabled:/\bdisabled\b/.test(tag),focus(){
+    return {animate(){},isConnected:true,style:{},getClientRects:()=>[{}],matches:q=>q.includes(':disabled')&&/\bdisabled\b/.test(tag),dataset:{a:key},disabled:/\bdisabled\b/.test(tag),focus(){
      assert.ok(!this.disabled);document.activeElement=this;
     }};
    }
@@ -102,25 +119,44 @@ function boot(storage=new Map()){
    }
    return null;
   }
- },output={},player={value:'海羽'};
- const document={body:{classList:root.classList},createElement:()=>({dataset:{},setAttribute(){},add(){},remove(){}}),documentElement:{classList:{add(){}},dataset:{},clientWidth:1440,clientHeight:1000},addEventListener(){},querySelector:q=>q==='main'?root:output,getElementById:id=>id==='player'?player:null};
+ },output={};
+ // Keyboard scope queries run on the body. The letter is the fixture's native dialog.
+ const docBody={
+  classList:root.classList,
+  querySelector:q=>q.startsWith('dialog[open]')&&letter?.open?letter:root.querySelector(q),
+  querySelectorAll:q=>q.startsWith('dialog[open]')&&letter?.open?[letter]:root.querySelectorAll(q)
+ };
+ const document={body:docBody,createElement:element,documentElement:{classList:{add(){}},dataset:{},clientWidth:1440,clientHeight:1000},addEventListener(){},querySelector:q=>q==='main'?root:output,getElementById:id=>id==='player'?signature:null};
  document.addEventListener=(type,fn)=>listeners.set('document:'+type,fn);
  const ctx=vm.createContext({addEventListener(){},setInterval(){},clearInterval(){},innerWidth:1440,innerHeight:1000,location:{hash:'',search:''},Option:class {},Image:class {},document,localStorage,TextEncoder,TextDecoder,structuredClone,performance:{now:()=>0},requestAnimationFrame(){},setTimeout(){},clearTimeout(){}});
  // Browser classic scripts expose window properties as global bindings.
 
- // Static DOM fixtures never resize or emit mutation records. This does not check pixels.
+ // Static DOM fixtures never resize or emit mutation records. Pixel checks need a browser.
  ctx.ResizeObserver=class {observe(){} unobserve(){} disconnect(){}};
  ctx.MutationObserver=class {observe(){} disconnect(){} takeRecords(){return []}};
- ctx.getComputedStyle=el=>({translate:el.style.translate||'none'});
+ ctx.getComputedStyle=el=>({translate:el.style.translate||'none',visibility:'visible'});
  Object.assign(ctx,{window:ctx,URLSearchParams});
  for(const script of scripts)script.runInContext(ctx);
- // Drive the real reduced-motion route in Node. Animation timing is out of scope.
+ // Drive the real reduced-motion route in Node. Browser tests cover animated turns.
  const inspect=()=>JSON.parse(vm.runInContext('JSON.stringify({s,plans,page,ops,initial,player,cfg})',ctx));
  assert.equal(ctx.HarborBuild.edition,edition);
+ // Start with an empty profile and use the controls on the first screen.
+ function activeMarkup(){
+  return letter?.open?letter.innerHTML:root.innerHTML.split('<div class="shade">').at(-1);
+ }
+ function openingAction(label){
+  const options=[...activeMarkup().matchAll(/<button\b[^>]*\bdata-a="([^"]+)"[^>]*>([\s\S]*?)<\/button>/g)];
+  const found=options.filter(([,,text])=>text.replace(/<[^>]*>/g,'').includes(label));
+  assert.equal(found.length,1,'Expected one opening button for '+label);
+  return found[0][1];
+ }
+ assert.doesNotMatch(activeMarkup(),/data-a="setupNext"/);
+ for(const label of ['设置','关于','隐藏'])assert.equal(button(openingAction(label)).matches(':disabled'),false);
+ press(openingAction('进入游戏'));
  assert.equal(inspect().page,'setup');
  press('settings','reduce','skip','back');
  function button(a){
-  const html=root.innerHTML.split('<div class="shade">').at(-1);
+  const html=activeMarkup();
   assert.ok(html.includes('data-a="'+a+'"'),a+' missing on '+inspect().page);
   const tag=html.split('data-a="'+a+'"')[1].split('>')[0];
   return {isConnected:true,dataset:{a},closest(){return this},matches:q=>q.includes(':disabled')?/\bdisabled\b/.test(tag):q.includes('.hand')&&a.startsWith('card:')};
@@ -130,7 +166,7 @@ function boot(storage=new Map()){
   if(a.startsWith('key:'))listeners.get('document:keydown')({
    target:root,key:['ArrowUp','ArrowRight','ArrowDown','ArrowLeft'][Number(a.slice(4))],preventDefault(){}
   });
-  else {
+  else{
    const target=button(a);
    assert.equal(target.matches(':disabled'),false,'disabled '+a);
    root.onclick({target});

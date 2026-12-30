@@ -5,8 +5,8 @@ const path = require('node:path');
 const {createHash} = require('node:crypto');
 const root = path.resolve(__dirname, '..');
 const manifest = 'SOURCES.csv';
-const rightsHash = 'c538352cd4bb73202af2b3f71431d603be7d6fcf08273b2ba01f046581af2857';
-const referenceHash = '12e5dd575f3080bd9338d9a874ae3628d59e4906a80b55c1836d2ce5e4f5755f';
+const rightsHash = 'b8582c184e059a3b9bbfde5066c1cb303be259d9895118c9fc9b34bd16347f05';
+const referenceHash = 'eae33a5775c8a92838d2d1cf62e3b7b74696935e1988cdce58002284397b17ea';
 const grant = '有权授予的部分按 RIGHTS.md#project 正式交付条件许可。涉及 OpenAI 输出的部分不得用于开发与 OpenAI 竞争的模型。';
 const sha = bytes => createHash('sha256').update(bytes).digest('hex');
 const check = (ok, why) => { if (!ok) throw Error(why); };
@@ -121,7 +121,7 @@ function delivery(actual, map) {
       if (page === 'starter/index.html') check(resolved.startsWith('starter/'), '起始工程不独立 ' + ref);
     }
   }
-  check(text('index.html').includes("location.replace('reference/index.html')"), '根入口未指向参考实现');
+  check(text('index.html').includes("const target='reference/index.html';") && text('index.html').includes('location.replace(target);'), '根入口未指向参考实现');
   check(text('reference/ui.js').includes('../PLAYTEST.html?from=game'), '说明页入口缺失');
 }
 
