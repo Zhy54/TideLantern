@@ -158,7 +158,7 @@ function create(initial,ops,receipts=[],lang='zh',finalState){
 function filename(kind,s,date=new Date()){
   const stamp=date.toISOString().replace(/[-:.]/g,'');
   const seed=Array.from(s.seed.replace(/[^\p{L}\p{N}_-]/gu,'_')).slice(0,40).join('')||'empty';
-  return ['TideLantern',build.machineVersion,build.edition==='quote'?'Standard':'Full',s.ruleset,
+  return ['TideLantern',build.machineVersion,build.edition==='quote'?'Classic':'Full',s.ruleset,
     R.seasons[s.season].id,'D'+s.day,seed,stamp,kind].join('-')+'.json';
 }
 const object=x=>x!==null&&typeof x==='object'&&!Array.isArray(x);

@@ -2,9 +2,13 @@
 
 《潮灯港》是一款离线单人卡牌经营游戏。你每天要处理三件港务。把牌转向不同方向，可以改变费用、开工日和每日收益。商船到港那天，引航员和货栈能不能同时当班，取决于几天前的安排。
 
-## 下载 1.5 Beta 2 并离线游玩
+## 下载 1.5 并离线游玩
 
-[下载主干源码 ZIP](https://github.com/Zhy54/TideLantern/archive/refs/heads/main.zip)，完整解压，用支持 JavaScript 和 Canvas 2D 的桌面浏览器打开下表中的文件。两个目录都能独立运行，无需安装依赖、编译或启动服务器。
+[经典版 ZIP](https://github.com/Zhy54/TideLantern/releases/download/v1.5/TideLantern-1.5-Classic.zip) · [增强版 ZIP](https://github.com/Zhy54/TideLantern/releases/download/v1.5/TideLantern-1.5-Full.zip) · [发行说明](https://github.com/Zhy54/TideLantern/releases/tag/v1.5)
+
+任选一个游戏包，完整解压后用支持 JavaScript 和 Canvas 2D 的桌面浏览器打开游戏目录最外层的 `index.html`。无需安装依赖、编译或启动服务器。
+
+使用 [1.5 源码归档](https://github.com/Zhy54/TideLantern/archive/refs/tags/v1.5.zip)时，按下表分别打开。经典版目录附完整开发题，增强版目录保留游戏字体的嵌入样式。
 
 | 版本与离线入口 | 从哪里开始 |
 |---|---|
@@ -13,7 +17,7 @@
 
 菜单中可以直接点击，也可按控件左下角的热键定位，用方向键改选，按 Enter 确认。开局选项确认后，再按一次 Enter 开始经营。上桌后选一张牌、选方向、点空位，或拧动牌角再从牌边拖到空位。点「结束本日」查看逐笔结算。
 
-两版各自保存进度。续玩请使用同版本、同版型的存档。[1.4 Beta 5 发行页](https://github.com/Zhy54/TideLantern/releases/tag/v1.4-beta.5)保留旧版游戏包。
+两版各自保存进度。续玩请使用同版本、同版型的存档。
 
 ## 用经典版开展开发与评审
 
@@ -31,7 +35,7 @@ node tests/audit.js
 
 ## 测试与试玩记录
 
-[报告目录](report/README.md)列出 1.5 Beta 2 的菜单、开局和牌桌检查，以及经典版的规则复验。1.4 Beta 5 的[浏览器操作](classic/evidence/browser-status.md)、[双包对照](report/editions.md)和[早期试玩](report/tira.md)按原版本保留。
+[报告目录](report/README.md)列出 1.5 开发期间的菜单、开局和牌桌检查，以及经典版的规则复验。1.4 Beta 5 的[浏览器操作](classic/evidence/browser-status.md)、[双包对照](report/editions.md)和[早期试玩](report/tira.md)按原版本保留。
 
 ## 重建历代经典版
 

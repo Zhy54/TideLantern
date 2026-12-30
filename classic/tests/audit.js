@@ -5,8 +5,8 @@ const path = require('node:path');
 const {createHash} = require('node:crypto');
 const root = path.resolve(__dirname, '..');
 const manifest = 'SOURCES.csv';
-const rightsHash = 'b8582c184e059a3b9bbfde5066c1cb303be259d9895118c9fc9b34bd16347f05';
-const referenceHash = 'eae33a5775c8a92838d2d1cf62e3b7b74696935e1988cdce58002284397b17ea';
+const rightsHash = 'd7f74f64649999fd85dd1fd7467d0b9b7cf073d9024afeeeeec3012aa8ff794c';
+const referenceHash = '4f49eca86de8c05c7d9931784495f2c7a41ccd22458f9ec12f4f9a3f12065a9b';
 const grant = '有权授予的部分按 RIGHTS.md#project 正式交付条件许可。涉及 OpenAI 输出的部分不得用于开发与 OpenAI 竞争的模型。';
 const sha = bytes => createHash('sha256').update(bytes).digest('hex');
 const check = (ok, why) => { if (!ok) throw Error(why); };
@@ -92,7 +92,7 @@ function inventory(actual) {
 
 function delivery(actual, map) {
   const needed = [
-    'README.md','brief.md','trace.csv','rubric.md','index.html','PLAYTEST.html','RIGHTS.md','CHANGES.md',manifest,
+    'README.md','brief.md','trace.csv','rubric.md','index.html','GUIDE.html','RIGHTS.md','CHANGES.md',manifest,
     'starter/index.html','starter/cards.js','starter/classic-data.js','starter/rules.js','starter/starter.js','starter/README.md',
     'reference/index.html','reference/harbor-build.js','reference/rules.js','reference/cards.js','reference/ui.js',
     'tests/run.js','tests/balance.js','tests/audit.js','tests/strategies.js','tests/make-replays.js','tests/ui-smoke.js',
@@ -122,7 +122,7 @@ function delivery(actual, map) {
     }
   }
   check(text('index.html').includes("const target='reference/index.html';") && text('index.html').includes('location.replace(target);'), '根入口未指向参考实现');
-  check(text('reference/ui.js').includes('../PLAYTEST.html?from=game'), '说明页入口缺失');
+  check(text('reference/ui.js').includes('../GUIDE.html?from=game'), '说明页入口缺失');
 }
 
 function trace(map) {

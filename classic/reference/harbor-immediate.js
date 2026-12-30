@@ -1,4 +1,4 @@
-/* 1.4 Beta 5. One-time gains only. Fees remain on the card variant. */
+/* One-time gains only. Fees remain on the card variant. */
 (function(root){
   'use strict';
   const data={

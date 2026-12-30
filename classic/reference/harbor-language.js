@@ -13,7 +13,7 @@ globalThis.HarborLanguage=(()=>{
    const prefs=JSON.parse(localStorage.tide13||'{}');
    localStorage.tide13=JSON.stringify({...prefs,lang})
   }catch{}
-  // Only replace a language fragment; preserve the file path, mode and trial links.
+  // Only replace a language fragment; preserve the file path and mode.
   if(location.hash.startsWith('#lang=')||(!location.hash&&new URLSearchParams(location.search).has('lang'))){
    try{history.replaceState(history.state,'','#lang='+lang)}catch{}
   }

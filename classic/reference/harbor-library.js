@@ -1,4 +1,4 @@
-/* 潮灯港 V1.3 Beta 1 | Standalone event catalogue */
+/* 潮灯港 | Standalone event catalogue */
 (function (root, build) {
   const library = build();
   if (typeof module === 'object' && module.exports) module.exports = library;

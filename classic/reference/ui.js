@@ -1,12 +1,11 @@
 'use strict';
 const build=globalThis.HarborBuild||{};
 const edition=build.edition||globalThis.HarborEdition?.edition||'full';
-const demo=edition==='demo',quote=edition==='quote',full=!demo&&!quote;
+const quote=edition==='quote',full=edition==='full';
 const canvasOnly=build.art==='canvas'||quote;
-const tools=full&&build.tools!==false;
 const cardCanvas=window.HarborCardCanvas;
 const R=HarborRules,D=HarborData,M=D.METRICS,root=document.querySelector('main'),out=document.querySelector('output');
-const embeddedPreview=window.self!==window.top||!!window.labClock;
+const embeddedPreview=window.self!==window.top;
 let prefs={lang:'zh',speed:1,skip:false,reduce:false,muted:false};
 if(embeddedPreview)prefs.muted=true;
 else try{Object.assign(prefs,JSON.parse(localStorage[quote?'tide13.quote':'tide13']||'{}'))}catch{}
@@ -443,13 +442,13 @@ function menu(){
   '<span class="openingIntro">'+setupPhrases(setupText(id+'Intro'))+'</span>'+
   '<span class="openingGoal">'+setupPhrases(setupText(id+'Goals'))+'</span>',false,'openingChoice');
  const choices=quote?
-  '<div class="openingClassic">'+b('demo',t('menuEnter'))+b('settings',t('settings'))+b('about',t('menuInfo'))+'</div>':
-  '<div class="openingModes">'+(demo?go('demo','demoPlay'):game('demo','standard')+game('play','harbor'))+'</div>'+
+  '<div class="openingClassic">'+b('classic',t('menuEnter'))+b('settings',t('settings'))+b('about',t('menuInfo'))+'</div>':
+  '<div class="openingModes">'+game('classic','standard')+game('play','harbor')+'</div>'+
   '<div class="openingTools">'+loadButton()+b('settings',t('settings'))+
   b('about',setupText('menuAbout'))+'</div>';
  return sea+'<aside id="openingMenu" class="openingMenu"'+(page?' inert':'')+'>'+title+choices+
   '<small>'+versionLabel+'</small></aside>'+
-  (!demo&&!page?'<button class="openingView" data-a="menuView" aria-controls="openingMenu" aria-expanded="true"><span>'+setupText('hideMenu')+'</span></button>':'')
+  (!page?'<button class="openingView" data-a="menuView" aria-controls="openingMenu" aria-expanded="true"><span>'+setupText('hideMenu')+'</span></button>':'')
 }
 function toggleOpeningMenu(){
  const button=root.querySelector('.openingView');
@@ -488,8 +487,8 @@ function musicCredit(){
 function credits(){
  const embedded=build.embeddedFonts&&Array.from(document.fonts||[]).some(face=>face.family.includes('Harbor MiSans'));
  return head(t('about'))+'<div tabindex="0" class="credits"><strong>'+t('title')+' · '+versionLabel+'</strong>'+
- (demo?'':'<p><a class="labLink playtestGuide" target="_blank" rel="noopener" href="../PLAYTEST.html?from=game#lang='+prefs.lang+'">'+
-  ({zh:'试玩说明',en:'Playtest guide',ja:'試遊ガイド'})[prefs.lang]+' ↗</a></p>')+
+ '<p><a class="labLink gameGuide" target="_blank" rel="noopener" href="../GUIDE.html?from=game#lang='+prefs.lang+'">'+
+  ({zh:'游戏指南',en:'Game guide',ja:'ゲームガイド'})[prefs.lang]+' ↗</a></p>'+
  '<p>'+t(quote?'canvasCredit':'teamCredit')+'</p><p>'+t(embedded?'typeCredit':'systemCredit')+'</p>'+
  (embedded?
  '<p>'+t('fontDetail')+'</p><p class="row">'+
@@ -560,7 +559,7 @@ function warmOpening(){
 }
 function beginSetup(ruleset,trusted=false){
  openingPlans.clear();fromSeason=false;player='';
- regularCampaign=build.campaign??!demo;
+ regularCampaign=build.campaign??true;
  if(!full)ruleset='standard';
  cfg={season:recommendedSeason(ruleset),campaign:regularCampaign,difficulty:build.difficulty||'easy',ruleset,seed:String(Date.now())};
  if(full&&ruleset==='harbor'&&trusted&&!embeddedPreview)music?.start(cfg.season,'normal');
@@ -613,15 +612,15 @@ function dutyReport(record,forecast=false){
 function controls(){
  const state=s||(settingsFrom==='setup'?cfg:null);
  const setup=[],table=['keyboardTable'];
- if(!demo&&(state||!full))setup.push(state&&R.isHarbor(state)?'keyboardSeasonsHarbor':'keyboardSeasons');
+ if((state||!full))setup.push(state&&R.isHarbor(state)?'keyboardSeasonsHarbor':'keyboardSeasons');
  setup.push('keyboardSetup');
- if(!demo&&state?.season<2)setup.push('keyboardMode');
- if(!demo&&state&&state.season!==3)setup.push('keyboardCustomize');
+ if(state?.season<2)setup.push('keyboardMode');
+ if(state&&state.season!==3)setup.push('keyboardCustomize');
  if(!state)table.push('keyboardUndo');
  if(!state||state.difficulty==='easy'||!R.isHarbor(state)&&state.difficulty==='medium')table.push('keyboardPreview');
  table.push('keyboardFinish');
  const keys=['controlThree',setup];
- if(!demo&&(state?!R.isHarbor(state):!full))keys.push('keyboardOpening');
+ if((state?!R.isHarbor(state):!full))keys.push('keyboardOpening');
  keys.push(table);
  if(state?R.isHarbor(state):full)keys.push(state?'keyboardTake':'keyboardFan');
  if(state&&R.isHarbor(state)){
@@ -637,8 +636,8 @@ function controls(){
   (state?'<details class="controls"><summary>'+setupText('rules')+'</summary>'+openingRules(state)+'</details>':'')
 }
 const localText=k=>HarborSave.text(k,prefs.lang);
-const loadButton=()=>demo?'':b('load',localText('load'));
-const saveButton=()=>demo?'':b('save',localText('save'));
+const loadButton=()=>b('load',localText('load'));
+const saveButton=()=>b('save',localText('save'));
 const splitRestart=()=>ops.some(o=>o.type==='season');
 function retryButton(){
  return b(s.result?.win||splitRestart()?'restartConfirm':'again',localText('retry'),false,'gold')
@@ -675,8 +674,8 @@ function options(){
   head(t('speed'))+choices('speed',[0.5,1,2,4],prefs.speed)+'</div>'+
  (quote?'':choices('lang',['zh','en','ja'],prefs.lang))+summerLesson(s)+
  soundOptions()+controls()+
- row(b('about',t('about')),tools?'<a class="labLink" href="animation-lab.html" target="_blank" rel="noopener">'+t('lab')+' ↗</a>':'')+
- (demo?'':row(s?saveButton():'',loadButton())+'<small>'+localText('help')+'</small>')+
+ row(b('about',t('about')))+
+ row(s?saveButton():'',loadButton())+'<small>'+localText('help')+'</small>'+
  (s?'<p>'+t(s.difficulty)+' · '+t(s.route)+' · '+t('seed')+' · '+esc(s.seed)+'</p>'+row(b('export',t('export')),b('restartConfirm',localText('retry')),b('leave',t('home'))):'')+row(go('back'))
 }
 function setupText(key){return HarborSetupCopy.label(key,prefs.lang)}
@@ -723,13 +722,13 @@ function setup(){
  const portrait='<div class="setupPort"><canvas id="setupArt" aria-hidden="true"></canvas>'+
   '<div id="seasonGuide" aria-live="polite"><strong>'+t(cfg.season)+'</strong><b>'+esc(guide.days)+'</b>'+
    variants('',guide.mood,guide.layout.moods)+'</div></div>';
- const heading='<div class="setupBar">'+head(demo?t('demoPlay'):guide.title)+b('setupBook',guide.rules)+'</div>';
+ const heading='<div class="setupBar">'+head(guide.title)+b('setupBook',guide.rules)+'</div>';
  const firstStep='<div class="setupHint"><p id="typeGuide">'+phrases(guide.type)+'</p></div>';
  const stages=h?[3,0,1,2]:[0,1,2];
  const locked=stages.find(i=>!seasonOpen(cfg.ruleset,i));
- const season=demo?'':field('setupSeason',setupGroup('season','setupSeason',stages,cfg.season,'seasonGuide'),
+ const season=field('setupSeason',setupGroup('season','setupSeason',stages,cfg.season,'seasonGuide'),
   locked===undefined?null:{unlockGuide:setupText('unlock'+locked)});
- const length=demo?'<p class="setupClassic">'+t('demoGuide')+'</p>':field('setupMode',cfg.season<2?
+ const length=field('setupMode',cfg.season<2?
   setupGroup('mode','setupMode',['campaign','single'],cfg.campaign?'campaign':'single','lengthGuide'):'',{lengthGuide:guide.length});
  // Each alternative sizes the same grid cell. Only the current one is visible and accessible.
  const levels=['easy','medium','hard'];
@@ -741,7 +740,7 @@ function setup(){
   '<div id="levelGuide" aria-live="polite" aria-atomic="true">'+guide.rows.map(cell).join('')+'</div>';
  const spring=cfg.season===3;
  const targets=t(cfg.route)+' · '+cfg.targets.map(k=>t(k)).join(prefs.lang==='en'?' / ':'、');
- const plan=demo?'':'<div class="setupOffer"><div class="setupPlan"'+(spring?' inert aria-hidden="true"':'')+'>'+
+ const plan='<div class="setupOffer"><div class="setupPlan"'+(spring?' inert aria-hidden="true"':'')+'>'+
   '<div class="setupHint"><p>'+esc(targets)+'</p><p>'+esc(setupText(h?'harborPlan':'standardPlan'))+'</p></div>'+
   (spring?'<span>'+setupText('customize')+'</span>':b('customize',setupText('customize')))+
   (cfg.route!=='service'?b('offerPlan',setupText('offerPlan')):'')+'</div>'+
@@ -763,7 +762,7 @@ function paintSetupPort(){
 }
 
 function firstDeed(){
- return !demo&&!fromSeason&&cfg.ruleset==='standard'&&!prefs.deedRead
+ return !fromSeason&&cfg.ruleset==='standard'&&!prefs.deedRead
 }
 function signature(){
  const reg=HarborVoices.register(prefs.lang,player);
@@ -785,7 +784,7 @@ function classicLessonKeys(state){
  return state.season===0?['summerJobs','summerTry',...moves,'summerLink']:moves
 }
 function summerLesson(state){
- if(demo||state?.ruleset!=='standard'||state.season!==0)return '';
+ if(state?.ruleset!=='standard'||state.season!==0)return '';
  const lines=classicLessonKeys(state).map(k=>'<p>'+esc(t(k))+'</p>').join('');
  if(page==='settings')return '<details class="arrival summerLesson"><summary>'+t('summerNote')+'</summary>'+lines+'</details>';
  return '<section class="arrival summerLesson"><b>'+t('summerNote')+'</b>'+lines+'</section>'
@@ -1405,7 +1404,7 @@ function render(focus=document.activeElement?.dataset?.a){
  const setupScroll=root.querySelector('.setupRead')?.scrollTop;
  const deckScroll=root.querySelector('.deckOptions')?.scrollTop;
  const sheetScroll=(page==='supply'||page==='deck')&&root.querySelector('.paper.'+page+' .sheetBody')?.scrollTop;
- document.documentElement.lang=prefs.lang;document.title=t('title');
+ document.documentElement.lang=prefs.lang;document.title=t('title')+' · '+versionLabel;
  root.innerHTML=(s?board():menu())+
  (page&&!tabletop()?'<div class="shade"><section class="paper '+page+'"'+(page==='openingConfirm'?' role="dialog" aria-modal="true" aria-label="'+esc(t('openingConfirm'))+'"':'')+'>'+panel()+'</section></div>':'');
  if(sea)root.querySelector('#sea').replaceWith(sea);
@@ -1619,10 +1618,10 @@ function act(key,trusted=false){
  }
  if(page==='peek'&&!['base','dir','twist','flip','return','undo','lang'].includes(k))return;
  if(k==='end'&&((page&&!tabletop())||s?.phase!=='plan'))return;
- if((k==='play'||k==='demo')&&(s||page))return;
+ if((k==='play'||k==='classic')&&(s||page))return;
  switch(k){
  case 'menuView':return toggleOpeningMenu();
- case 'play':case 'demo':beginSetup(k==='demo'?'standard':'harbor',trusted);break;
+ case 'play':case 'classic':beginSetup(k==='classic'?'standard':'harbor',trusted);break;
  case 'settings':
   if(languageUI)restoreSettingsView=languageUI.capture(root);
   settingsFrom=page;page='settings';break;
@@ -1665,10 +1664,10 @@ function act(key,trusted=false){
  case 'quickPlay':toggleQuickPlay();break;
  case 'skip':case 'reduce':delete prefs.quickBefore;prefs[k]=!prefs[k];if(k==='skip'&&prefs.skip)fx?.stop();break;
  case 'season':
-  if(page!=='setup'||demo||!seasonOpen(cfg.ruleset,+x))return;
+  if(page!=='setup'||!seasonOpen(cfg.ruleset,+x))return;
   rememberOpening();setupSeason(+x);applyOpening();break;
  case 'mode':
-  if(page!=='setup'||demo||cfg.season>=2||!['campaign','single'].includes(x))return;
+  if(page!=='setup'||cfg.season>=2||!['campaign','single'].includes(x))return;
   cfg.campaign=x==='campaign';break;
  case 'difficulty':if(page!=='setup'||!['easy','medium','hard'].includes(x))return;cfg.difficulty=x;break;
  case 'randomSeed':{
@@ -2224,7 +2223,7 @@ function keyboardPrimary(){
  case 'peek':return first('flip:'+R.drawView(s).peek.index);
  case 'card':return first('auto','back');
  case 'project':return first('renew','replace','back'); // Review stays explicit; never retire by default.
- case '':return !s?first('demo','play'):root.classList.contains('awaitingHand')?null:keyButtons('.rack .hand')[0]||keyButtons('.fan button')[0]||first('end');
+ case '':return !s?first('classic','play'):root.classList.contains('awaitingHand')?null:keyButtons('.rack .hand')[0]||keyButtons('.fan button')[0]||first('end');
  default:return null
  }
 }
@@ -2274,7 +2273,7 @@ function decorateKeyboard(scope,list,reserved){
   }
   if(el.matches('.languagePick'))markKey(el,'L');
   else if(el.dataset.openingKey)markKey(el,el.dataset.openingKey+' C');
-  else if(a==='demo'||a==='play')markKey(el,a==='demo'?'U':'I');
+  else if(a==='classic'||a==='play')markKey(el,a==='classic'?'U':'I');
   else if(a==='menuView'||a==='harborView')markKey(el,viewingHarbor()||root.querySelector('.openingMenu[hidden]')?'H Escape':'H','H');
   else if(['back','return','cancelOpening','cancelOpeningConfirm'].includes(a))markKey(el,'Escape','Esc');
   else if(['setupNext','confirmOpening','start','keep','continue','finish','seasonNext'].includes(a))markKey(el,'Enter');
@@ -2455,7 +2454,7 @@ function moveMenuFocus(scope,key){
  if(!items.length)return;
  const current=document.activeElement;
  if(!items.includes(current)){
-  fastFocus(items.find(el=>el.dataset.a==='demo')||items[0]);return
+  fastFocus(items.find(el=>el.dataset.a==='classic')||items[0]);return
  }
  const from=current.getBoundingClientRect();
  const horizontal=key==='ArrowLeft'||key==='ArrowRight';
@@ -2688,19 +2687,9 @@ const cardPainter=cardCanvas?.mount(document,{edition:canvasOnly?'quote':'full',
  backOf:id=>R.backFor(s??{ruleset:cfg?.ruleset||'standard'},id).tag,reduced:()=>prefs.reduce});
 // Opening controls can still be hidden during the first font load.
 globalThis.HarborFonts?.onChange(()=>{decorateFastFocus();paint(performance.now())});
-if(demo)beginSetup('standard');
-else if(full&&['#dock-trial','#dock-deal'].includes(location.hash)){
- const trial=R.harborCards.length===37?{seed:'6',index:0}:{seed:'3',index:2};
- cfg={season:3,campaign:true,difficulty:'easy',ruleset:'harbor',seed:trial.seed};
- route('service');start();
- if(location.hash==='#dock-deal')page='draw';
- else{
-  const pick=step({type:'draw',index:trial.index});
-  if(pick){sel=pick.card;page='card'}
- }
-}else{
+{
  const mode=location.search?new URLSearchParams(location.search).get('mode'):location.hash.slice(1);
- if(mode==='standard'||mode==='demo'||full&&mode==='harbor')beginSetup(mode==='harbor'?mode:'standard');
+ if(mode==='standard'||full&&mode==='harbor')beginSetup(mode==='harbor'?mode:'standard');
  else choosingLanguage=full
 }
 render()
